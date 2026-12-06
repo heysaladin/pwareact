@@ -547,7 +547,7 @@ export default function RiReservationPaid() {
                         </div>
                         <div data-n="Container" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",gap:25,justifyContent:"flex-end",alignItems:"center",padding:"0px 8px 0px 8px",boxSizing:"border-box"}}>
                           <div data-n="Button" style={{width:123,height:52,flexShrink:0,position:"relative",borderBottom:"1px solid #384C53",boxSizing:"border-box",overflow:"hidden",display:"flex",flexDirection:"column",justifyContent:"center",alignItems:"flex-end",padding:"0px 0px 8px 0px"}}>
-                            <p data-n="VERIFY IDENTITY" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:12,lineHeight:"normal",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>VERIFY IDENTITY </p>
+                            <p data-n="VERIFY IDENTITY" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:12,lineHeight:"normal",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap",color:"#FFFFFF"}}>VERIFY IDENTITY </p>
                           </div>
                           <img alt="" data-n="Text:margin" src="/tamawal-ceer/svg/261-70300.svg" style={{flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                           <div data-n="Button" style={{height:52,flexShrink:0,position:"relative",borderBottom:"1px solid #384C53",boxSizing:"border-box",display:"flex",flexDirection:"column",justifyContent:"center",alignItems:"center",padding:"0px 0px 8px 0px"}}>
