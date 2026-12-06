@@ -22,6 +22,25 @@ const flows = [
       ['04 · Compare Offers (no reservation)', '/tamawal-ceer/register-interest/04-compare-offers-unpaid'],
     ],
   },
+  {
+    name: 'Flow — Down Payment',
+    screens: [
+      ['01 · Order detail', '/tamawal-ceer/down-payment/01-order-detail'],
+      ['02 · Select your VIN', '/tamawal-ceer/down-payment/02-select-vin'],
+      ['03 · Review order — pay down payment', '/tamawal-ceer/down-payment/03-review-order'],
+      ['03 · Explore estimate (before down payment)', '/tamawal-ceer/down-payment/03-explore-estimate'],
+      ['03 · Indicative offers (before down payment)', '/tamawal-ceer/down-payment/03-indicative-offers'],
+      ['03 · Offer details (before down payment)', '/tamawal-ceer/down-payment/03-offer-details'],
+      ['03 · Compare offers (before down payment)', '/tamawal-ceer/down-payment/03-compare-offers'],
+      ['04 · Thank you — down payment received', '/tamawal-ceer/down-payment/04-thank-you'],
+      ['05 · Explore estimate (after down payment)', '/tamawal-ceer/down-payment/05-explore-estimate'],
+      ['05 · Indicative offers (after down payment)', '/tamawal-ceer/down-payment/05-indicative-offers'],
+      ['05 · Offer details (after down payment)', '/tamawal-ceer/down-payment/05-offer-details'],
+      ['05 · Compare offers (after down payment)', '/tamawal-ceer/down-payment/05-compare-offers'],
+      ['06 · Register interest', '/tamawal-ceer/down-payment/06-register-interest'],
+      ['06 · Interest registered', '/tamawal-ceer/down-payment/06-success'],
+    ],
+  },
 ];
 
 export default function TamawalCeerIndex() {

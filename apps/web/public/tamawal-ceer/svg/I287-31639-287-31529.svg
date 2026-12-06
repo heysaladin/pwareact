@@ -1,0 +1,7 @@
+<svg width="320" height="190" viewBox="0 0 320 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 0H320V178L308 190H0V12L12 0Z" fill="#1E2D34"/>
+<mask id="stroke0_287_31640" fill="white">
+<path d="M12 0H320V178L308 190H0V12L12 0Z"/>
+</mask>
+<path d="M12 0H320V178L308 190H0V12L12 0Z" stroke-width="2" stroke="#DADADA" mask="url(#stroke0_287_31640)"/>
+</svg>
