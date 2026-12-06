@@ -94,10 +94,10 @@ export default function RiReservationPaid({ onExplore }: { onExplore?: () => voi
                     <div data-n="Section" style={{gridRow:"1 / span 1",gridColumn:"1 / span 1",justifySelf:"stretch",alignSelf:"stretch",minWidth:0,minHeight:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",padding:10,boxSizing:"border-box"}}>
                       <div data-n="AppCeerSummaryOrderDetails" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
                         <div data-n="Container" style={{height:41.59,alignSelf:"stretch",flexShrink:0,position:"relative"}}>
-                          <div data-n="Button" style={{position:"absolute",left:0,top:0,width:262,height:30,display:"flex",gap:12,alignItems:"center",boxSizing:"border-box"}}>
+                          <Link href="/tamawal-ceer" data-n="Button" style={{textDecoration:"none",cursor:"pointer",position:"absolute",left:0,top:0,width:262,height:30,display:"flex",gap:12,alignItems:"center",boxSizing:"border-box"}}>
                             <img alt="" data-n="Image (Back)" src="/tamawal-ceer/svg/261-69991.svg" style={{width:30,height:30,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                             <p data-n="Return to Configurator" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:12,lineHeight:"19.2px",color:"#BDBDBD",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Return to Configurator</p>
-                          </div>
+                          </Link>
                         </div>
                         <div data-n="Container" style={{width:563,flexShrink:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",padding:"24px 0px 0px 0px",boxSizing:"border-box"}}>
                           <div data-n="Heading 1" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
@@ -671,14 +671,14 @@ export default function RiReservationPaid({ onExplore }: { onExplore?: () => voi
                             <p data-n="Disclaimer" style={{margin:0,alignSelf:"stretch",flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:13,lineHeight:"20px",color:"#9AA3A7",textAlign:"center"}}>Please note that this submission does not constitute a confirmed reservation. Final volumes, specifications, and terms will be agreed upon following further discussion.</p>
                           </div>
                           <div data-n="Actions" style={{flexShrink:0,position:"relative",overflow:"hidden",display:"flex",gap:20,alignItems:"center",boxSizing:"border-box"}}>
-                            <Link href="/tamawal-ceer/register-interest/01-vehicle-configuration" data-n="Back to home" style={{textDecoration:"none",cursor:"pointer",width:172,height:58,flexShrink:0,position:"relative",display:"flex",justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
+                            <Link href="/tamawal-ceer" data-n="Back to home" style={{textDecoration:"none",cursor:"pointer",width:172,height:58,flexShrink:0,position:"relative",display:"flex",justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
                               <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/261-78274.svg" style={{position:"absolute",left:0,top:0,width:172,height:58,display:"block",maxWidth:"none"}} />
                               <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:12,lineHeight:"normal",letterSpacing:"0.02em",color:"#2A3A41",textTransform:"uppercase",whiteSpace:"nowrap"}}>Back to home</p>
                             </Link>
-                            <div data-n="View my account" style={{width:229,height:56,flexShrink:0,position:"relative",display:"flex",justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
+                            <Link href="/tamawal-ceer/down-payment/order-detail" data-n="View my account" style={{textDecoration:"none",cursor:"pointer",width:229,height:56,flexShrink:0,position:"relative",display:"flex",justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
                               <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/261-78277.svg" style={{position:"absolute",left:0,top:0,width:229,height:56,display:"block",maxWidth:"none"}} />
                               <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:12,lineHeight:"normal",letterSpacing:"0.02em",color:"#DADADA",textTransform:"uppercase",whiteSpace:"nowrap"}}>View my account</p>
-                            </div>
+                            </Link>
                           </div>
                         </div>
                       </div>
@@ -688,8 +688,6 @@ export default function RiReservationPaid({ onExplore }: { onExplore?: () => voi
               </div>
             </div>
             <div data-n="CxPageLayout" style={{height:0,alignSelf:"stretch",flexShrink:0,position:"relative",backgroundColor:"#6C7079"}} />
-            <div data-n="Text" style={{position:"absolute",left:0,top:0,width:1223,height:2,backgroundColor:"#F1F1F1"}} />
-            <div data-n="Text" style={{position:"absolute",left:0,top:0,width:1440,height:2,backgroundColor:"#6C7079"}} />
           </div>
         </div>
       </div>

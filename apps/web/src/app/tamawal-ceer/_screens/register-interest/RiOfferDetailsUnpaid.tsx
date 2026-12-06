@@ -1,9 +1,16 @@
 'use client';
+import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import TamawalCeerShell from '../../_components/TamawalCeerShell';
+import { useRsvAction } from '../../_components/useRsvAction';
 
 // Generated from Figma node 261:72831 (B-2)
-export function RiOfferDetailsUnpaidContent({ onBack }: { onBack?: () => void }) {
+export function RiOfferDetailsUnpaidContent({ onBack, onCompleteReservation, onRegisterInterest }: { onBack?: () => void; onCompleteReservation?: () => void; onRegisterInterest?: () => void }) {
+  const router = useRouter();
+  // Close the overlay and go back to the page underneath (checkout when opened as a standalone route)
+  const completeReservation = onCompleteReservation ?? (() => router.push('/tamawal-ceer/checkout'));
+  const rsv = useRsvAction();
+  const registerInterest = onRegisterInterest ?? (() => router.push('/tamawal-ceer/register-interest/05-register-interest'));
   return (
     <>
           <div data-n="Header" style={{width:1078,marginLeft:1,flexShrink:0,position:"relative",borderBottom:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",gap:32,alignItems:"center",padding:"16px 20px 16px 20px"}}>
@@ -18,7 +25,7 @@ export function RiOfferDetailsUnpaidContent({ onBack }: { onBack?: () => void })
               </div>
             </div>
           </div>
-          <div data-n="Tamawal flow" style={{width:1078,marginLeft:1,flexShrink:0,position:"relative",backgroundColor:"#07141A",border:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",overflow:"hidden",display:"flex",flexDirection:"column",alignItems:"flex-start"}}>
+          <div data-n="Tamawal flow" style={{width:1078,marginLeft:1,flexShrink:0,position:"relative",backgroundColor:"#07141A",border:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",overflow:"clip",display:"flex",flexDirection:"column",alignItems:"flex-start"}}>
             <div data-n="Body" style={{width:1076,marginLeft:1,flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:24,justifyContent:"center",alignItems:"center",padding:"28px 32px 24px 32px",boxSizing:"border-box"}}>
               <div data-n="Page title" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:8,alignItems:"center",boxSizing:"border-box"}}>
                 <p data-n="Offer details" style={{margin:0,alignSelf:"stretch",flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:32,lineHeight:"36px",color:"#DADADA",textTransform:"uppercase",textAlign:"center"}}>Offer details</p>
@@ -145,7 +152,7 @@ export function RiOfferDetailsUnpaidContent({ onBack }: { onBack?: () => void })
                         </div>
                         <p data-n="⃁ 218,880" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:700,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>⃁ 218,880</p>
                       </div>
-                      <div data-n="Indicative monthly" style={{width:274,marginLeft:1,flexShrink:0,position:"relative",backgroundColor:"#DADADA",display:"flex",justifyContent:"space-between",alignItems:"center",padding:"12px 16px 12px 16px",boxSizing:"border-box"}}>
+                      <div data-n="Indicative monthly" style={{width:274,marginLeft:1,flexShrink:0,position:"relative",backgroundColor:"#DADADA",display:"flex",flexDirection:"column",gap:4,alignItems:"flex-start",padding:"12px 16px 12px 16px",boxSizing:"border-box"}}>
                         <p data-n="Indicative monthly payment" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#1D2D33",whiteSpace:"nowrap"}}>Indicative monthly payment</p>
                         <div data-n="value" style={{flexShrink:0,position:"relative",display:"flex",gap:4,alignItems:"baseline",boxSizing:"border-box"}}>
                           <p data-n="⃁ 3,648" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:20,lineHeight:"21px",color:"#1D2D33",whiteSpace:"nowrap"}}>⃁ 3,648</p>
@@ -317,7 +324,7 @@ export function RiOfferDetailsUnpaidContent({ onBack }: { onBack?: () => void })
                 </div>
               </div>
             </div>
-            <div data-n="Footer" style={{width:1076,marginLeft:1,flexShrink:0,position:"relative",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",justifyContent:"space-between",alignItems:"center",padding:"16px 32px 16px 32px"}}>
+            <div data-n="Footer" style={{width:1076,marginLeft:1,flexShrink:0,position:"sticky",bottom:0,backgroundColor:"#07141A",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",justifyContent:"space-between",alignItems:"center",padding:"16px 32px 16px 32px"}}>
               <div data-n="Frame" style={{flexShrink:0,position:"relative",display:"flex",gap:8,alignItems:"center",boxSizing:"border-box"}}>
                 <img alt="" data-n="icon/shield" src="/tamawal-ceer/svg/261-73145.svg" style={{width:16,height:16,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                 <p data-n="Tamawal is licensed and regulated by the Saudi Central Bank (SAMA)." style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.6)",whiteSpace:"nowrap"}}>Tamawal is licensed and regulated by the Saudi Central Bank (SAMA).</p>
@@ -340,7 +347,7 @@ export function RiOfferDetailsUnpaidContent({ onBack }: { onBack?: () => void })
                     </div>
                   </Link>
                 )}
-                <div data-n="Register interest" style={{width:253,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
+                <div role="button" tabIndex={0} onClick={rsv.paid ? registerInterest : completeReservation} onKeyDown={(e) => { if (e.key === 'Enter') (rsv.paid ? registerInterest : completeReservation)(); }} data-n="Register interest" style={{cursor:"pointer",width:253,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
                   <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:253,height:52}}>
                     <div data-n="piece" style={{position:"absolute",left:10,top:0,width:233,height:52,backgroundColor:"#DADADA"}} />
                     <div data-n="piece" style={{position:"absolute",left:0,top:10,width:10,height:42,backgroundColor:"#DADADA"}} />
@@ -349,7 +356,7 @@ export function RiOfferDetailsUnpaidContent({ onBack }: { onBack?: () => void })
                     <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-73151-32-1565.svg" style={{position:"absolute",left:243,top:42,width:10,height:10,display:"block",maxWidth:"none"}} />
                   </div>
                   <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
-                    <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Complete Reservation</p>
+                    <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>{rsv.label}</p>
                   </div>
                   <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I261-73151-32-1558.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                 </div>

@@ -28,8 +28,8 @@ export function RiSuccessContent({ onClose }: { onClose?: () => void }) {
               </div>
             </div>
           </div>
-          <div data-n="Tamawal flow" style={{width:1078,marginLeft:1,flex:"1 0 0",minHeight:0,position:"relative",backgroundColor:"#07141A",border:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",overflow:"hidden",display:"flex",flexDirection:"column",alignItems:"flex-start"}}>
-            <div data-n="Body" style={{width:1076,marginLeft:1,flex:"1 0 0",minHeight:0,position:"relative",display:"flex",flexDirection:"column",gap:30,alignItems:"center",padding:"40px 32px 95px 32px",boxSizing:"border-box"}}>
+          <div data-n="Tamawal flow" style={{width:1078,marginLeft:1,flex:"1 0 auto",position:"relative",backgroundColor:"#07141A",border:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",overflow:"clip",display:"flex",flexDirection:"column",alignItems:"flex-start"}}>
+            <div data-n="Body" style={{width:1076,marginLeft:1,flex:"1 0 auto",position:"relative",display:"flex",flexDirection:"column",gap:30,alignItems:"center",padding:"40px 32px 95px 32px",boxSizing:"border-box"}}>
               <div data-n="Column" style={{width:520,flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:24,alignItems:"center",boxSizing:"border-box"}}>
                 <div data-n="Container" style={{width:120,height:140,flexShrink:0,position:"relative",display:"flex",justifyContent:"center",alignItems:"center",padding:"0px 0px 20px 0px",boxSizing:"border-box"}}>
                   <img alt="" data-n="Container" src="/tamawal-ceer/svg/261-73383.svg" style={{width:70,height:70,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />

@@ -99,10 +99,10 @@ export default function RiCheckout({ onContinue, onExplore }: { onContinue?: () 
                     <div data-n="Section" style={{gridRow:"1 / span 1",gridColumn:"1 / span 1",justifySelf:"stretch",alignSelf:"stretch",minWidth:0,minHeight:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",padding:10,boxSizing:"border-box"}}>
                       <div data-n="AppCeerSummaryOrderDetails" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
                         <div data-n="Container" style={{height:41.59,alignSelf:"stretch",flexShrink:0,position:"relative"}}>
-                          <div data-n="Button" style={{position:"absolute",left:0,top:0,width:262,height:30,display:"flex",gap:12,alignItems:"center",boxSizing:"border-box"}}>
+                          <Link href="/tamawal-ceer" data-n="Button" style={{textDecoration:"none",cursor:"pointer",position:"absolute",left:0,top:0,width:262,height:30,display:"flex",gap:12,alignItems:"center",boxSizing:"border-box"}}>
                             <img alt="" data-n="Image (Back)" src="/tamawal-ceer/svg/261-69012.svg" style={{width:30,height:30,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                             <p data-n="Return to Configurator" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:12,lineHeight:"19.2px",color:"#BDBDBD",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Return to Configurator</p>
-                          </div>
+                          </Link>
                         </div>
                         <div data-n="Container" style={{width:563,flexShrink:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",padding:"24px 0px 0px 0px",boxSizing:"border-box"}}>
                           <div data-n="Heading 1" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
@@ -776,8 +776,6 @@ export default function RiCheckout({ onContinue, onExplore }: { onContinue?: () 
               </div>
             </div>
             <div data-n="CxPageLayout" style={{height:0,alignSelf:"stretch",flexShrink:0,position:"relative",backgroundColor:"#6C7079"}} />
-            <div data-n="Text" style={{position:"absolute",left:0,top:0,width:1223,height:2,backgroundColor:"#F1F1F1"}} />
-            <div data-n="Text" style={{position:"absolute",left:0,top:0,width:1440,height:2,backgroundColor:"#6C7079"}} />
           </div>
         </div>
       </div>

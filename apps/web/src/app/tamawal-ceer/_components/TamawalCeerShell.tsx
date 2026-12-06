@@ -37,11 +37,16 @@ export default function TamawalCeerShell({
 
   return (
     <div data-n="OVERLAY" style={overlayStyle}>
-      {onClose ? (
-        <img alt="" data-n="Header" src={closeIconSrc} onClick={onClose} style={{width:65,height:65,position:"absolute",top:0,right:"100%",display:"block",maxWidth:"none",cursor:"pointer",zIndex:201}} />
-      ) : backHref ? (
-        <Link href={backHref} style={{display:"contents"}}><img alt="" data-n="Header" src={closeIconSrc} style={{width:65,height:65,position:"absolute",top:0,right:"100%",display:"block",maxWidth:"none",zIndex:201}} /></Link>
-      ) : null}
+      {(onClose || backHref) && (
+        // Full-height rail so the close button can stick to the top while the drawer scrolls
+        <div style={{position:"absolute",top:0,bottom:0,right:"100%",width:65,zIndex:201,pointerEvents:"none"}}>
+          {onClose ? (
+            <img alt="" data-n="Header" src={closeIconSrc} onClick={onClose} style={{width:65,height:65,position:"sticky",top:0,display:"block",maxWidth:"none",cursor:"pointer",pointerEvents:"auto"}} />
+          ) : (
+            <Link href={backHref!} style={{display:"contents"}}><img alt="" data-n="Header" src={closeIconSrc} style={{width:65,height:65,position:"sticky",top:0,display:"block",maxWidth:"none",pointerEvents:"auto"}} /></Link>
+          )}
+        </div>
+      )}
       <div data-n="Tamawal flow" style={flowStyle}>
         {children}
       </div>

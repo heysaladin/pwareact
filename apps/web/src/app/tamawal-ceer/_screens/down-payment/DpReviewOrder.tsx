@@ -1,7 +1,13 @@
+'use client';
+
 import Link from 'next/link';
+import { useGlobalSettings } from '@/contexts/GlobalSettingsContext';
 
 // Generated from Figma node 261:79237 (DP · Review order — pay down payment)
 export default function DpReviewOrder() {
+  const { updateSettings } = useGlobalSettings();
+  // Paying the down payment also implies the reservation fee is paid
+  const payDownPayment = () => updateSettings({ rsvPaymentPaid: true, dpPaymentPaid: true });
   return (
     <div data-n="DP · Review order — pay down payment" style={{width:"100%",minHeight:1736,position:"relative",backgroundColor:"#07141A",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
       <div data-n="Container (Order Summary Page)" style={{width:"100%",flexShrink:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"center",boxSizing:"border-box"}}>
@@ -102,7 +108,7 @@ export default function DpReviewOrder() {
                     <div data-n="Section" style={{gridRow:"1 / span 1",gridColumn:"1 / span 1",justifySelf:"stretch",alignSelf:"stretch",minWidth:0,minHeight:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",padding:10,boxSizing:"border-box"}}>
                       <div data-n="AppCeerSummaryOrderDetails" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
                         <div data-n="Container" style={{height:41.59,alignSelf:"stretch",flexShrink:0,position:"relative"}}>
-                          <Link href="/tamawal-ceer/down-payment/02-select-vin" data-n="Button" style={{textDecoration:"none",cursor:"pointer",position:"absolute",left:0,top:0,width:262,height:30,display:"flex",gap:12,alignItems:"center",boxSizing:"border-box"}}>
+                          <Link href="/tamawal-ceer" data-n="Button" style={{textDecoration:"none",cursor:"pointer",position:"absolute",left:0,top:0,width:262,height:30,display:"flex",gap:12,alignItems:"center",boxSizing:"border-box"}}>
                             <img alt="" data-n="Image (Back)" src="/tamawal-ceer/svg/261-79353.svg" style={{width:30,height:30,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                             <p data-n="Return to Configurator" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:12,lineHeight:"19.2px",color:"#BDBDBD",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Return to Configurator</p>
                           </Link>
@@ -733,7 +739,7 @@ export default function DpReviewOrder() {
                                   </div>
                                   <div data-n="Container" style={{width:446,height:88,flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",padding:"20px 0px 0px 0px",boxSizing:"border-box"}}>
                                     <div data-n="Button:margin" style={{flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",padding:"16px 0px 0px 0px",boxSizing:"border-box"}}>
-                                      <Link href="/tamawal-ceer/down-payment/04-thank-you" data-n="Button" style={{textDecoration:"none",cursor:"pointer",height:52,flexShrink:0,position:"relative",backgroundColor:"#DADADA",borderRadius:1,display:"flex",gap:8,alignItems:"center",padding:"0px 24px 0px 24px",boxSizing:"border-box"}}>
+                                      <Link href="/tamawal-ceer/down-payment/thank-you" onClick={payDownPayment} data-n="Button" style={{textDecoration:"none",cursor:"pointer",height:52,flexShrink:0,position:"relative",backgroundColor:"#DADADA",borderRadius:1,display:"flex",gap:8,alignItems:"center",padding:"0px 24px 0px 24px",boxSizing:"border-box"}}>
                                         <p data-n="Pay down payment" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:12,lineHeight:"normal",letterSpacing:"1px",color:"#1D2D33",textAlign:"center",whiteSpace:"nowrap"}}>Pay down payment</p>
                                         <img alt="" data-n="Icon" src="/tamawal-ceer/svg/261-80734.svg" style={{width:12,height:8,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                                       </Link>
@@ -811,8 +817,6 @@ export default function DpReviewOrder() {
               </div>
             </div>
             <div data-n="CxPageLayout" style={{height:0,alignSelf:"stretch",flexShrink:0,position:"relative",backgroundColor:"#6C7079"}} />
-            <div data-n="Text" style={{position:"absolute",left:0,top:0,width:1223,height:2,backgroundColor:"#F1F1F1"}} />
-            <div data-n="Text" style={{position:"absolute",left:0,top:0,width:1440,height:2,backgroundColor:"#6C7079"}} />
           </div>
         </div>
       </div>

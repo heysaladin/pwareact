@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import FlowLink from '../../_components/FlowLink';
 
 // Generated from Figma node 261:79818 (DP · Thank you — down payment received)
 export default function DpThankYou() {
@@ -95,10 +96,10 @@ export default function DpThankYou() {
                     <div data-n="Section" style={{gridRow:"1 / span 1",gridColumn:"1 / span 1",justifySelf:"stretch",alignSelf:"stretch",minWidth:0,minHeight:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",padding:10,boxSizing:"border-box"}}>
                       <div data-n="AppCeerSummaryOrderDetails" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
                         <div data-n="Container" style={{height:41.59,alignSelf:"stretch",flexShrink:0,position:"relative"}}>
-                          <div data-n="Button" style={{position:"absolute",left:0,top:0,width:262,height:30,display:"flex",gap:12,alignItems:"center",boxSizing:"border-box"}}>
+                          <Link href="/tamawal-ceer" data-n="Button" style={{textDecoration:"none",cursor:"pointer",position:"absolute",left:0,top:0,width:262,height:30,display:"flex",gap:12,alignItems:"center",boxSizing:"border-box"}}>
                             <img alt="" data-n="Image (Back)" src="/tamawal-ceer/svg/261-79934.svg" style={{width:30,height:30,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                             <p data-n="Return to Configurator" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:12,lineHeight:"19.2px",color:"#BDBDBD",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Return to Configurator</p>
-                          </div>
+                          </Link>
                         </div>
                         <div data-n="Container" style={{width:563,flexShrink:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",padding:"24px 0px 0px 0px",boxSizing:"border-box"}}>
                           <div data-n="Heading 1" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
@@ -650,10 +651,10 @@ export default function DpThankYou() {
                                         <img alt="" data-n="icon/info" src="/tamawal-ceer/svg/261-80365.svg" style={{width:14,height:14,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                                       </div>
                                     </div>
-                                    <Link href="/tamawal-ceer/down-payment/05-explore-estimate" data-n="Button" style={{textDecoration:"none",cursor:"pointer",flexShrink:0,position:"relative",backgroundColor:"#006B4F",display:"flex",gap:8,alignItems:"center",padding:"8px 12px 8px 12px",boxSizing:"border-box"}}>
+                                    <FlowLink href="/tamawal-ceer/down-payment/05-explore-estimate" data-n="Button" style={{textDecoration:"none",cursor:"pointer",flexShrink:0,position:"relative",backgroundColor:"#006B4F",display:"flex",gap:8,alignItems:"center",padding:"8px 12px 8px 12px",boxSizing:"border-box"}}>
                                       <p data-n="Explore" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:12,lineHeight:"normal",letterSpacing:"1px",color:"#DADADA",textAlign:"center",whiteSpace:"nowrap"}}>Explore</p>
                                       <img alt="" data-n="Icon" src="/tamawal-ceer/svg/261-80371.svg" style={{width:12,height:8,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                                    </Link>
+                                    </FlowLink>
                                   </div>
                                   <div data-n="Trust info" style={{alignSelf:"stretch",flexShrink:0,position:"relative",overflow:"hidden",display:"flex",flexDirection:"column",gap:10,alignItems:"flex-start",boxSizing:"border-box"}}>
                                     <div data-n="Info / CEER partner" style={{flexShrink:0,position:"relative",overflow:"hidden",display:"flex",gap:10,alignItems:"center",boxSizing:"border-box"}}>
@@ -682,11 +683,11 @@ export default function DpThankYou() {
                             <p data-n="Disclaimer" style={{margin:0,alignSelf:"stretch",flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:13,lineHeight:"20px",color:"#9AA3A7",textAlign:"center"}}>You can track your order, payments and delivery status anytime from My account.</p>
                           </div>
                           <div data-n="Actions" style={{flexShrink:0,position:"relative",overflow:"hidden",display:"flex",gap:20,alignItems:"center",boxSizing:"border-box"}}>
-                            <Link href="/tamawal-ceer/down-payment/01-order-detail" data-n="Back to home" style={{textDecoration:"none",cursor:"pointer",width:172,height:58,flexShrink:0,position:"relative",display:"flex",justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
+                            <Link href="/tamawal-ceer/down-payment/order-detail" data-n="Back to home" style={{textDecoration:"none",cursor:"pointer",width:172,height:58,flexShrink:0,position:"relative",display:"flex",justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
                               <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/261-80435.svg" style={{position:"absolute",left:0,top:0,width:172,height:58,display:"block",maxWidth:"none"}} />
                               <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:12,lineHeight:"normal",letterSpacing:"0.02em",color:"#2A3A41",textTransform:"uppercase",whiteSpace:"nowrap"}}>Back to home</p>
                             </Link>
-                            <Link href="/tamawal-ceer/down-payment/01-order-detail" data-n="View my account" style={{textDecoration:"none",cursor:"pointer",width:229,height:56,flexShrink:0,position:"relative",display:"flex",justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
+                            <Link href="/tamawal-ceer/down-payment/order-detail" data-n="View my account" style={{textDecoration:"none",cursor:"pointer",width:229,height:56,flexShrink:0,position:"relative",display:"flex",justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
                               <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/261-80438.svg" style={{position:"absolute",left:0,top:0,width:229,height:56,display:"block",maxWidth:"none"}} />
                               <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:12,lineHeight:"normal",letterSpacing:"0.02em",color:"#DADADA",textTransform:"uppercase",whiteSpace:"nowrap"}}>View my account</p>
                             </Link>
@@ -699,8 +700,6 @@ export default function DpThankYou() {
               </div>
             </div>
             <div data-n="CxPageLayout" style={{height:0,alignSelf:"stretch",flexShrink:0,position:"relative",backgroundColor:"#6C7079"}} />
-            <div data-n="Text" style={{position:"absolute",left:0,top:0,width:1223,height:2,backgroundColor:"#F1F1F1"}} />
-            <div data-n="Text" style={{position:"absolute",left:0,top:0,width:1440,height:2,backgroundColor:"#6C7079"}} />
           </div>
         </div>
       </div>

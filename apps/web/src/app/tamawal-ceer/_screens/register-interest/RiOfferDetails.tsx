@@ -1,6 +1,8 @@
 'use client';
+import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import TamawalCeerShell from '../../_components/TamawalCeerShell';
+import { useRsvAction } from '../../_components/useRsvAction';
 
 // Generated from Figma node 261:72131 (B-2)
 export default function RiOfferDetails() {
@@ -13,7 +15,11 @@ export default function RiOfferDetails() {
   );
 }
 
-export function RiOfferDetailsContent({ onBack, onRegisterInterest }: { onBack?: () => void; onRegisterInterest?: () => void }) {
+export function RiOfferDetailsContent({ onBack, onRegisterInterest, onCompleteReservation }: { onBack?: () => void; onRegisterInterest?: () => void; onCompleteReservation?: () => void }) {
+  const rsv = useRsvAction();
+  const router = useRouter();
+  // Reservation not paid yet: close the overlay / go back to checkout to complete it
+  const completeReservation = onCompleteReservation ?? (() => router.push('/tamawal-ceer/checkout'));
   return (
     <>
           <div data-n="Header" style={{width:1078,marginLeft:1,flexShrink:0,position:"relative",borderBottom:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",gap:32,alignItems:"center",padding:"16px 20px 16px 20px"}}>
@@ -28,7 +34,7 @@ export function RiOfferDetailsContent({ onBack, onRegisterInterest }: { onBack?:
               </div>
             </div>
           </div>
-          <div data-n="Tamawal flow" style={{width:1078,marginLeft:1,flexShrink:0,position:"relative",backgroundColor:"#07141A",border:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",overflow:"hidden",display:"flex",flexDirection:"column",alignItems:"flex-start"}}>
+          <div data-n="Tamawal flow" style={{width:1078,marginLeft:1,flexShrink:0,position:"relative",backgroundColor:"#07141A",border:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",overflow:"clip",display:"flex",flexDirection:"column",alignItems:"flex-start"}}>
             <div data-n="Body" style={{width:1076,marginLeft:1,flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:24,justifyContent:"center",alignItems:"center",padding:"28px 32px 24px 32px",boxSizing:"border-box"}}>
               <div data-n="Page title" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:8,alignItems:"center",boxSizing:"border-box"}}>
                 <p data-n="Offer details" style={{margin:0,alignSelf:"stretch",flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:32,lineHeight:"36px",color:"#DADADA",textTransform:"uppercase",textAlign:"center"}}>Offer details</p>
@@ -155,7 +161,7 @@ export function RiOfferDetailsContent({ onBack, onRegisterInterest }: { onBack?:
                         </div>
                         <p data-n="⃁ 218,880" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:700,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>⃁ 218,880</p>
                       </div>
-                      <div data-n="Indicative monthly" style={{width:274,marginLeft:1,flexShrink:0,position:"relative",backgroundColor:"#DADADA",display:"flex",justifyContent:"space-between",alignItems:"center",padding:"12px 16px 12px 16px",boxSizing:"border-box"}}>
+                      <div data-n="Indicative monthly" style={{width:274,marginLeft:1,flexShrink:0,position:"relative",backgroundColor:"#DADADA",display:"flex",flexDirection:"column",gap:4,alignItems:"flex-start",padding:"12px 16px 12px 16px",boxSizing:"border-box"}}>
                         <p data-n="Indicative monthly payment" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#1D2D33",whiteSpace:"nowrap"}}>Indicative monthly payment</p>
                         <div data-n="value" style={{flexShrink:0,position:"relative",display:"flex",gap:4,alignItems:"baseline",boxSizing:"border-box"}}>
                           <p data-n="⃁ 3,648" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:20,lineHeight:"21px",color:"#1D2D33",whiteSpace:"nowrap"}}>⃁ 3,648</p>
@@ -351,7 +357,7 @@ export function RiOfferDetailsContent({ onBack, onRegisterInterest }: { onBack?:
                   </Link>
                 )}
                 {onRegisterInterest ? (
-                  <a data-n="Register interest" onClick={onRegisterInterest} style={{textDecoration:"none",cursor:"pointer",width:253,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
+                  <a data-n="Register interest" onClick={rsv.paid ? onRegisterInterest : completeReservation} style={{textDecoration:"none",cursor:"pointer",width:253,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
                     <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:253,height:52}}>
                       <div data-n="piece" style={{position:"absolute",left:10,top:0,width:233,height:52,backgroundColor:"#DADADA"}} />
                       <div data-n="piece" style={{position:"absolute",left:0,top:10,width:10,height:42,backgroundColor:"#DADADA"}} />
@@ -360,12 +366,12 @@ export function RiOfferDetailsContent({ onBack, onRegisterInterest }: { onBack?:
                       <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-72451-32-1565.svg" style={{position:"absolute",left:243,top:42,width:10,height:10,display:"block",maxWidth:"none"}} />
                     </div>
                     <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
-                      <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Register interest</p>
+                      <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>{rsv.label}</p>
                     </div>
                     <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I261-72451-32-1558.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                   </a>
                 ) : (
-                  <Link href="/tamawal-ceer/register-interest/05-register-interest" data-n="Register interest" style={{textDecoration:"none",cursor:"pointer",width:253,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
+                  <Link href={rsv.paid ? '/tamawal-ceer/register-interest/05-register-interest' : '/tamawal-ceer/checkout'} data-n="Register interest" style={{textDecoration:"none",cursor:"pointer",width:253,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
                     <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:253,height:52}}>
                       <div data-n="piece" style={{position:"absolute",left:10,top:0,width:233,height:52,backgroundColor:"#DADADA"}} />
                       <div data-n="piece" style={{position:"absolute",left:0,top:10,width:10,height:42,backgroundColor:"#DADADA"}} />
@@ -374,7 +380,7 @@ export function RiOfferDetailsContent({ onBack, onRegisterInterest }: { onBack?:
                       <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-72451-32-1565.svg" style={{position:"absolute",left:243,top:42,width:10,height:10,display:"block",maxWidth:"none"}} />
                     </div>
                     <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
-                      <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Register interest</p>
+                      <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>{rsv.label}</p>
                     </div>
                     <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I261-72451-32-1558.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                   </Link>

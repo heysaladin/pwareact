@@ -1,11 +1,37 @@
+'use client';
+
 import Link from 'next/link';
 import TamawalCeerShell from '../../_components/TamawalCeerShell';
+import { useDpAction } from '../../_components/useDpAction';
+import CompareWidget, { CompareToggle, useCompareSelection } from '../../_components/CompareWidget';
+import DetailsBar, { type DetailsBarAssets } from '../../_components/DetailsBar';
+
+const DETAILS_ASSETS: DetailsBarAssets = {
+  tiles: ["/tamawal-ceer/svg/I286-25863-99-77222.svg", "/tamawal-ceer/svg/I286-25863-99-77231.svg", "/tamawal-ceer/svg/I286-25863-99-77240.svg", "/tamawal-ceer/svg/I286-25863-99-77249.svg", "/tamawal-ceer/svg/I286-25863-99-77259.svg"],
+  sar: ["/tamawal-ceer/svg/I286-25863-105-31789.svg", "/tamawal-ceer/svg/I286-25863-105-31823.svg", "/tamawal-ceer/svg/I286-25863-105-31837.svg"],
+  edit: "/tamawal-ceer/svg/I286-25863-99-77267.svg",
+};
+
+
+const LOGOS: Record<string, string> = {
+  "SNB": "/tamawal-ceer/png/I286-25870-198-127209.png",
+  "Alinma": "/tamawal-ceer/png/I286-25871-198-127209.png",
+  "SAB": "/tamawal-ceer/png/I286-25872-198-127279.png",
+  "ANB": "/tamawal-ceer/png/I286-25873-198-127279.png",
+  "Albilad": "/tamawal-ceer/png/I286-25874-198-127279.png",
+};
+const INITIAL_COMPARE = ["SNB", "Alinma"];
+const CHECK_ICON = "/tamawal-ceer/svg/I286-25870-198-127259.svg";
+const COMPARE_ICON = "/tamawal-ceer/svg/I286-25872-198-127329.svg";
+
 
 // Generated from Figma node 286:25803 (B-2)
 export default function DpOffersBefore() {
+  const dp = useDpAction();
+  const cmp = useCompareSelection(INITIAL_COMPARE);
   return (
     <div data-n="B-2" style={{width:1440,minHeight:960,position:"relative",backgroundColor:"#3E4551",display:"flex",gap:16,justifyContent:"flex-end",alignItems:"flex-start",boxSizing:"border-box"}}>
-      <TamawalCeerShell closeIconSrc="/tamawal-ceer/svg/286-25805.svg" backHref="/tamawal-ceer/down-payment/03-review-order">
+      <TamawalCeerShell closeIconSrc="/tamawal-ceer/svg/286-25805.svg" backHref="/tamawal-ceer/down-payment/review-order">
           <div data-n="Header" style={{width:1078,marginLeft:1,flexShrink:0,position:"relative",borderBottom:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",gap:32,alignItems:"center",padding:"16px 20px 16px 20px"}}>
             <img alt="" data-n="Tamawal logo" src="/tamawal-ceer/svg/286-25815.svg" style={{flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
             <div data-n="Frame 427322800" style={{flex:"1 0 0",minWidth:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"center",boxSizing:"border-box"}}>
@@ -29,63 +55,7 @@ export default function DpOffersBefore() {
                 <p data-n="Lead" style={{margin:0,alignSelf:"stretch",flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"rgba(189,189,189,0.6)"}}>Based on the details you provided, here are financing options for your EXOBOT SUV. Compare and pick the one that suits you best.</p>
               </div>
             </div>
-            <div data-n="Details bar" style={{alignSelf:"stretch",flexShrink:0,position:"relative",backgroundColor:"#0F1D22",display:"flex",justifyContent:"space-between",alignItems:"center",padding:"15px 20px 15px 20px",boxSizing:"border-box"}}>
-              <div data-n="Items" style={{flexShrink:0,position:"relative",display:"flex",gap:14,alignItems:"center",boxSizing:"border-box"}}>
-                <div data-n="Item/Product type" style={{flexShrink:0,position:"relative",display:"flex",gap:10,alignItems:"center",boxSizing:"border-box"}}>
-                  <img alt="" data-n="Icon tile" src="/tamawal-ceer/svg/I286-25863-99-77222.svg" style={{width:36,height:36,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                  <div data-n="Text" style={{flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:2,alignItems:"flex-start",boxSizing:"border-box"}}>
-                    <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.6)",whiteSpace:"nowrap"}}>Product type</p>
-                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Balloon</p>
-                  </div>
-                </div>
-                <div data-n="Divider" style={{width:1,height:36,flexShrink:0,position:"relative",backgroundColor:"rgba(189,189,189,0.2)"}} />
-                <div data-n="Item/Monthly salary" style={{flexShrink:0,position:"relative",display:"flex",gap:10,alignItems:"center",boxSizing:"border-box"}}>
-                  <img alt="" data-n="Icon tile" src="/tamawal-ceer/svg/I286-25863-99-77231.svg" style={{width:36,height:36,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                  <div data-n="Text" style={{flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:2,alignItems:"flex-start",boxSizing:"border-box"}}>
-                    <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.6)",whiteSpace:"nowrap"}}>Monthly salary</p>
-                    <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
-                      <img alt="" data-n="Icon/SAR" src="/tamawal-ceer/svg/I286-25863-105-31789.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                      <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>25,000</p>
-                    </div>
-                  </div>
-                </div>
-                <div data-n="Divider" style={{width:1,height:36,flexShrink:0,position:"relative",backgroundColor:"rgba(189,189,189,0.2)"}} />
-                <div data-n="Item/Commitments" style={{flexShrink:0,position:"relative",display:"flex",gap:10,alignItems:"center",boxSizing:"border-box"}}>
-                  <img alt="" data-n="Icon tile" src="/tamawal-ceer/svg/I286-25863-99-77240.svg" style={{width:36,height:36,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                  <div data-n="Text" style={{flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:2,alignItems:"flex-start",boxSizing:"border-box"}}>
-                    <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.6)",whiteSpace:"nowrap"}}>Commitments</p>
-                    <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
-                      <img alt="" data-n="Icon/SAR" src="/tamawal-ceer/svg/I286-25863-105-31823.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                      <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>3,500</p>
-                    </div>
-                  </div>
-                </div>
-                <div data-n="Divider" style={{width:1,height:36,flexShrink:0,position:"relative",backgroundColor:"rgba(189,189,189,0.2)"}} />
-                <div data-n="Item/Down payment" style={{flexShrink:0,position:"relative",display:"flex",gap:10,alignItems:"center",boxSizing:"border-box"}}>
-                  <img alt="" data-n="Icon tile" src="/tamawal-ceer/svg/I286-25863-99-77249.svg" style={{width:36,height:36,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                  <div data-n="Text" style={{flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:2,alignItems:"flex-start",boxSizing:"border-box"}}>
-                    <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.6)",whiteSpace:"nowrap"}}>Down payment</p>
-                    <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
-                      <p data-n="SAR prefix" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>20% ·</p>
-                      <img alt="" data-n="Icon/SAR" src="/tamawal-ceer/svg/I286-25863-105-31837.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                      <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>45,750</p>
-                    </div>
-                  </div>
-                </div>
-                <div data-n="Divider" style={{width:1,height:36,flexShrink:0,position:"relative",backgroundColor:"rgba(189,189,189,0.2)"}} />
-                <div data-n="Item/Term" style={{flexShrink:0,position:"relative",display:"flex",gap:10,alignItems:"center",boxSizing:"border-box"}}>
-                  <img alt="" data-n="Icon tile" src="/tamawal-ceer/svg/I286-25863-99-77259.svg" style={{width:36,height:36,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                  <div data-n="Text" style={{flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:2,alignItems:"flex-start",boxSizing:"border-box"}}>
-                    <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.6)",whiteSpace:"nowrap"}}>Term</p>
-                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>60 months</p>
-                  </div>
-                </div>
-              </div>
-              <div data-n="Edit details" style={{flexShrink:0,position:"relative",display:"flex",gap:6,alignItems:"center",boxSizing:"border-box"}}>
-                <img alt="" data-n="Icon/Edit" src="/tamawal-ceer/svg/I286-25863-99-77267.svg" style={{width:14,height:14,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Edit details</p>
-              </div>
-            </div>
+            <DetailsBar assets={DETAILS_ASSETS} />
             <div data-n="List header" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"center",boxSizing:"border-box"}}>
               <p data-n="Count" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:16,lineHeight:"22px",color:"#DADADA",whiteSpace:"nowrap"}}>24 preliminary offers</p>
               <div data-n="Sort" style={{flexShrink:0,position:"relative",display:"flex",gap:6,alignItems:"center",boxSizing:"border-box"}}>
@@ -175,14 +145,11 @@ export default function DpOffersBefore() {
                       <p data-n="View offer details" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",textDecoration:"underline",whiteSpace:"nowrap"}}>View offer details</p>
                       <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I286-25870-198-127257.svg" style={{width:14,height:14,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                     </Link>
-                    <div data-n="Compare button" style={{height:44,flexShrink:0,position:"relative",backgroundColor:"#16252B",border:"1px solid #DADADA",boxSizing:"border-box",display:"flex",gap:8,justifyContent:"center",alignItems:"center",padding:"0px 16px 0px 16px"}}>
-                      <img alt="" data-n="Icon/Check" src="/tamawal-ceer/svg/I286-25870-198-127259.svg" style={{width:16,height:16,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                      <p data-n="Compare label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Compared</p>
-                    </div>
-                    <Link href="/tamawal-ceer/down-payment/03-review-order" data-n="Register interest" style={{textDecoration:"none",cursor:"pointer",height:44,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 16px 12px 16px",boxSizing:"border-box"}}>
-                      <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/I286-25870-198-127261-32-1560.svg" style={{position:"absolute",left:0,top:0,width:197,height:44,display:"block",maxWidth:"none"}} />
+                    <CompareToggle selection={cmp} id="SNB" checkIcon={CHECK_ICON} compareIcon={COMPARE_ICON} />
+                    <Link href={dp.href} data-n="Register interest" style={{textDecoration:"none",cursor:"pointer",height:44,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 16px 12px 16px",boxSizing:"border-box"}}>
+                      <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:"100%",height:44,backgroundColor:"#DADADA",clipPath:"polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px)"}} />
                       <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
-                        <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#0F1D22",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Pay down payment</p>
+                        <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#0F1D22",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>{dp.label}</p>
                       </div>
                       <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I286-25870-198-127261-32-1558.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                     </Link>
@@ -270,14 +237,11 @@ export default function DpOffersBefore() {
                       <p data-n="View offer details" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",textDecoration:"underline",whiteSpace:"nowrap"}}>View offer details</p>
                       <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I286-25871-198-127257.svg" style={{width:14,height:14,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                     </Link>
-                    <div data-n="Compare button" style={{height:44,flexShrink:0,position:"relative",backgroundColor:"#16252B",border:"1px solid #DADADA",boxSizing:"border-box",display:"flex",gap:8,justifyContent:"center",alignItems:"center",padding:"0px 16px 0px 16px"}}>
-                      <img alt="" data-n="Icon/Check" src="/tamawal-ceer/svg/I286-25871-198-127259.svg" style={{width:16,height:16,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                      <p data-n="Compare label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Compared</p>
-                    </div>
-                    <Link href="/tamawal-ceer/down-payment/03-review-order" data-n="Register interest" style={{textDecoration:"none",cursor:"pointer",height:44,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 16px 12px 16px",boxSizing:"border-box"}}>
-                      <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/I286-25871-198-127261-32-1560.svg" style={{position:"absolute",left:0,top:0,width:197,height:44,display:"block",maxWidth:"none"}} />
+                    <CompareToggle selection={cmp} id="Alinma" checkIcon={CHECK_ICON} compareIcon={COMPARE_ICON} />
+                    <Link href={dp.href} data-n="Register interest" style={{textDecoration:"none",cursor:"pointer",height:44,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 16px 12px 16px",boxSizing:"border-box"}}>
+                      <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:"100%",height:44,backgroundColor:"#DADADA",clipPath:"polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px)"}} />
                       <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
-                        <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#0F1D22",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Pay down payment</p>
+                        <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#0F1D22",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>{dp.label}</p>
                       </div>
                       <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I286-25871-198-127261-32-1558.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                     </Link>
@@ -365,14 +329,11 @@ export default function DpOffersBefore() {
                       <p data-n="View offer details" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",textDecoration:"underline",whiteSpace:"nowrap"}}>View offer details</p>
                       <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I286-25872-198-127327.svg" style={{width:14,height:14,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                     </Link>
-                    <div data-n="Compare button" style={{height:44,flexShrink:0,position:"relative",border:"1px solid #DADADA",boxSizing:"border-box",display:"flex",gap:8,justifyContent:"center",alignItems:"center",padding:"0px 16px 0px 16px"}}>
-                      <img alt="" data-n="Icon/Compare" src="/tamawal-ceer/svg/I286-25872-198-127329.svg" style={{width:16,height:16,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                      <p data-n="Compare label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Compare</p>
-                    </div>
-                    <Link href="/tamawal-ceer/down-payment/03-review-order" data-n="Register interest" style={{textDecoration:"none",cursor:"pointer",height:44,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 16px 12px 16px",boxSizing:"border-box"}}>
-                      <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/I286-25872-198-127331-32-1560.svg" style={{position:"absolute",left:0,top:0,width:197,height:44,display:"block",maxWidth:"none"}} />
+                    <CompareToggle selection={cmp} id="SAB" checkIcon={CHECK_ICON} compareIcon={COMPARE_ICON} />
+                    <Link href={dp.href} data-n="Register interest" style={{textDecoration:"none",cursor:"pointer",height:44,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 16px 12px 16px",boxSizing:"border-box"}}>
+                      <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:"100%",height:44,backgroundColor:"#DADADA",clipPath:"polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px)"}} />
                       <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
-                        <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#0F1D22",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Pay down payment</p>
+                        <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#0F1D22",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>{dp.label}</p>
                       </div>
                       <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I286-25872-198-127331-32-1558.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                     </Link>
@@ -460,14 +421,11 @@ export default function DpOffersBefore() {
                       <p data-n="View offer details" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",textDecoration:"underline",whiteSpace:"nowrap"}}>View offer details</p>
                       <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I286-25873-198-127327.svg" style={{width:14,height:14,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                     </Link>
-                    <div data-n="Compare button" style={{height:44,flexShrink:0,position:"relative",border:"1px solid #DADADA",boxSizing:"border-box",display:"flex",gap:8,justifyContent:"center",alignItems:"center",padding:"0px 16px 0px 16px"}}>
-                      <img alt="" data-n="Icon/Compare" src="/tamawal-ceer/svg/I286-25873-198-127329.svg" style={{width:16,height:16,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                      <p data-n="Compare label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Compare</p>
-                    </div>
-                    <Link href="/tamawal-ceer/down-payment/03-review-order" data-n="Register interest" style={{textDecoration:"none",cursor:"pointer",height:44,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 16px 12px 16px",boxSizing:"border-box"}}>
-                      <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/I286-25873-198-127331-32-1560.svg" style={{position:"absolute",left:0,top:0,width:197,height:44,display:"block",maxWidth:"none"}} />
+                    <CompareToggle selection={cmp} id="ANB" checkIcon={CHECK_ICON} compareIcon={COMPARE_ICON} />
+                    <Link href={dp.href} data-n="Register interest" style={{textDecoration:"none",cursor:"pointer",height:44,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 16px 12px 16px",boxSizing:"border-box"}}>
+                      <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:"100%",height:44,backgroundColor:"#DADADA",clipPath:"polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px)"}} />
                       <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
-                        <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#0F1D22",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Pay down payment</p>
+                        <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#0F1D22",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>{dp.label}</p>
                       </div>
                       <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I286-25873-198-127331-32-1558.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                     </Link>
@@ -555,14 +513,11 @@ export default function DpOffersBefore() {
                       <p data-n="View offer details" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",textDecoration:"underline",whiteSpace:"nowrap"}}>View offer details</p>
                       <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I286-25874-198-127327.svg" style={{width:14,height:14,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                     </Link>
-                    <div data-n="Compare button" style={{height:44,flexShrink:0,position:"relative",border:"1px solid #DADADA",boxSizing:"border-box",display:"flex",gap:8,justifyContent:"center",alignItems:"center",padding:"0px 16px 0px 16px"}}>
-                      <img alt="" data-n="Icon/Compare" src="/tamawal-ceer/svg/I286-25874-198-127329.svg" style={{width:16,height:16,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                      <p data-n="Compare label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Compare</p>
-                    </div>
-                    <Link href="/tamawal-ceer/down-payment/03-review-order" data-n="Register interest" style={{textDecoration:"none",cursor:"pointer",height:44,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 16px 12px 16px",boxSizing:"border-box"}}>
-                      <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/I286-25874-198-127331-32-1560.svg" style={{position:"absolute",left:0,top:0,width:197,height:44,display:"block",maxWidth:"none"}} />
+                    <CompareToggle selection={cmp} id="Albilad" checkIcon={CHECK_ICON} compareIcon={COMPARE_ICON} />
+                    <Link href={dp.href} data-n="Register interest" style={{textDecoration:"none",cursor:"pointer",height:44,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 16px 12px 16px",boxSizing:"border-box"}}>
+                      <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:"100%",height:44,backgroundColor:"#DADADA",clipPath:"polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px)"}} />
                       <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
-                        <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#0F1D22",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Pay down payment</p>
+                        <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#0F1D22",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>{dp.label}</p>
                       </div>
                       <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I286-25874-198-127331-32-1558.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                     </Link>
@@ -591,7 +546,8 @@ export default function DpOffersBefore() {
               </div>
             </div>
           </div>
-          <div data-n="Footer" style={{width:1078,marginLeft:1,flexShrink:0,position:"relative",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",gap:24,alignItems:"center",padding:"24px 32px 24px 32px"}}>
+          <CompareWidget selection={cmp} logos={LOGOS} href="/tamawal-ceer/down-payment/03-compare-offers" />
+          <div data-n="Footer" style={{width:1078,marginLeft:1,flexShrink:0,position:"sticky",bottom:0,backgroundColor:"#07141A",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",gap:24,alignItems:"center",padding:"24px 32px 24px 32px"}}>
             <p data-n="Disclaimer" style={{margin:0,flex:"1 0 0",minWidth:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.6)"}}>Preliminary offers are based on the details you entered. <br/>Final offers are confirmed after identity verification.</p>
             <div data-n="Actions" style={{flexShrink:0,position:"relative",overflow:"hidden",display:"flex",gap:16,alignItems:"flex-start",boxSizing:"border-box"}}>
               <Link href="/tamawal-ceer/down-payment/03-explore-estimate" data-n="Secondary" style={{textDecoration:"none",cursor:"pointer",width:200,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
@@ -604,27 +560,6 @@ export default function DpOffersBefore() {
             </div>
           </div>
       </TamawalCeerShell>
-      <div data-n="Compare widget (floating)" style={{position:"absolute",left:1080,top:680,width:320,height:155,boxShadow:"0px 12px 32px 0px rgba(0,0,0,0.45)",display:"flex",flexDirection:"column",gap:12,alignItems:"flex-start",padding:16,boxSizing:"border-box"}}>
-        <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/I287-31605-287-31511.svg" style={{position:"absolute",left:0,top:0,width:320,height:155,display:"block",maxWidth:"none"}} />
-        <div data-n="Header" style={{alignSelf:"stretch",flexShrink:0,position:"relative",overflow:"hidden",display:"flex",justifyContent:"space-between",alignItems:"center",boxSizing:"border-box"}}>
-          <p data-n="Title" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:11,lineHeight:"normal",letterSpacing:"0.06em",color:"#DADADA",textTransform:"uppercase",whiteSpace:"nowrap"}}>Compare offers</p>
-          <p data-n="Count" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:11,lineHeight:"normal",color:"#7D8B91",whiteSpace:"nowrap"}}>2 / 4 selected</p>
-        </div>
-        <div data-n="Slots" style={{alignSelf:"stretch",flexShrink:0,position:"relative",overflow:"hidden",display:"flex",gap:8,alignItems:"flex-start",boxSizing:"border-box"}}>
-          <img alt="" data-n="Slot / Filled" src="/tamawal-ceer/png/I287-31605-287-31500.png" style={{height:32,flex:"1 0 0",minWidth:0,position:"relative",display:"block",maxWidth:"none"}} />
-          <img alt="" data-n="Slot / Filled" src="/tamawal-ceer/png/I287-31605-287-31502.png" style={{height:32,flex:"1 0 0",minWidth:0,position:"relative",display:"block",maxWidth:"none"}} />
-          <div data-n="Slot / Empty" style={{height:32,flex:"1 0 0",minWidth:0,position:"relative",border:"1px dashed #DADADA",boxSizing:"border-box",overflow:"hidden",display:"flex",justifyContent:"center",alignItems:"center"}}>
-            <p data-n="+" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"normal",color:"#7D8B91",whiteSpace:"nowrap"}}>+</p>
-          </div>
-          <div data-n="Slot / Empty" style={{height:32,flex:"1 0 0",minWidth:0,position:"relative",border:"1px dashed #DADADA",boxSizing:"border-box",overflow:"hidden",display:"flex",justifyContent:"center",alignItems:"center"}}>
-            <p data-n="+" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"normal",color:"#7D8B91",whiteSpace:"nowrap"}}>+</p>
-          </div>
-        </div>
-        <Link href="/tamawal-ceer/down-payment/03-compare-offers" data-n="Compare button" style={{textDecoration:"none",cursor:"pointer",height:44,alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
-          <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/I287-31605-287-31510.svg" style={{position:"absolute",left:0,top:0,width:288,height:44,display:"block",maxWidth:"none"}} />
-          <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"normal",letterSpacing:"0.04em",color:"#0F1C22",textTransform:"uppercase",whiteSpace:"nowrap"}}>Compare (2) →</p>
-        </Link>
-      </div>
     </div>
   );
 }

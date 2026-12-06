@@ -10,7 +10,7 @@ import { RiSuccessContent } from '../_screens/register-interest/RiSuccess';
 
 type Step = 'preliminary-search' | 'indicative-offers' | 'offer-details' | 'compare-offers' | 'register-interest' | 'success';
 
-function CloseConfirmPopup({ onContinue, onClose }: { onContinue: () => void; onClose: () => void }) {
+export function CloseConfirmPopup({ onContinue, onClose }: { onContinue: () => void; onClose: () => void }) {
   return (
     <div style={{position:"fixed",inset:0,zIndex:300,display:"flex",alignItems:"center",justifyContent:"center",backgroundColor:"rgba(0,0,0,0.6)"}}>
       <div data-n="Container" style={{width:640,backgroundColor:"#07141A",display:"flex",flexDirection:"column",gap:40,alignItems:"center",justifyContent:"center",padding:64,boxSizing:"border-box",position:"relative"}}>
@@ -48,9 +48,9 @@ export default function RegisterInterestFlow({ onClose }: { onClose?: () => void
       <div data-n="D" className="ceer-fade-in" style={{width:"100%",minHeight:"100vh",position:"relative",backgroundColor:"rgba(0,0,0,0.4)",display:"flex",gap:16,justifyContent:"flex-end",alignItems:"flex-start",boxSizing:"border-box"}}>
         <TamawalCeerShell closeIconSrc="/tamawal-ceer/svg/261-71935.svg" onClose={onClose ? handleClose : undefined} minHeight>
           {step === 'preliminary-search' && <RiPreliminarySearchContent onNext={go('indicative-offers')} />}
-          {step === 'indicative-offers' && <RiIndicativeOffersContent onBack={go('preliminary-search')} onOfferDetails={go('offer-details')} onRegisterInterest={go('register-interest')} onCompare={go('compare-offers')} />}
-          {step === 'offer-details' && <RiOfferDetailsContent onBack={go('indicative-offers')} onRegisterInterest={go('register-interest')} />}
-          {step === 'compare-offers' && <RiCompareOffersContent onBack={go('indicative-offers')} onRegisterInterest={go('register-interest')} />}
+          {step === 'indicative-offers' && <RiIndicativeOffersContent onBack={go('preliminary-search')} onOfferDetails={go('offer-details')} onRegisterInterest={go('register-interest')} onCompare={go('compare-offers')} onCompleteReservation={onClose} />}
+          {step === 'offer-details' && <RiOfferDetailsContent onBack={go('indicative-offers')} onRegisterInterest={go('register-interest')} onCompleteReservation={onClose} />}
+          {step === 'compare-offers' && <RiCompareOffersContent onBack={go('indicative-offers')} onRegisterInterest={go('register-interest')} onCompleteReservation={onClose} />}
           {step === 'register-interest' && <RiRegisterInterestContent onBack={go('indicative-offers')} onSubmit={go('success')} />}
           {step === 'success' && <RiSuccessContent onClose={onClose} />}
         </TamawalCeerShell>
