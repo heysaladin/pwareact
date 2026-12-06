@@ -224,7 +224,6 @@ export default function DpRegisterInterest() {
               </Link>
             </div>
           </div>
-        </div>
       </TamawalCeerShell>
     </div>
   );

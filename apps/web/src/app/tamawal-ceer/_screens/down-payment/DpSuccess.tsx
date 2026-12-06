@@ -102,7 +102,6 @@ export default function DpSuccess() {
               </div>
             </div>
           </div>
-        </div>
       </TamawalCeerShell>
     </div>
   );

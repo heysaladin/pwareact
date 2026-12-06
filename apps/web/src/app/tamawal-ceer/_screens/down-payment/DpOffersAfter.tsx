@@ -1072,7 +1072,6 @@ export default function DpOffersAfter() {
               </Link>
             </div>
           </div>
-        </div>
       </TamawalCeerShell>
       <div data-n="Compare widget (floating)" style={{position:"absolute",left:1080,top:645,width:320,height:190,boxShadow:"0px 12px 32px 0px rgba(0,0,0,0.45)",display:"flex",flexDirection:"column",gap:12,alignItems:"flex-start",padding:16,boxSizing:"border-box"}}>
         <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/I287-31639-287-31529.svg" style={{position:"absolute",left:0,top:0,width:320,height:190,display:"block",maxWidth:"none"}} />
