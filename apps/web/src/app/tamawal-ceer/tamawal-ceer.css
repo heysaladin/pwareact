@@ -1,0 +1,16 @@
+@font-face { font-family: "CEER_Text"; src: url("/fonts/ceer-v2/CEER_Text-Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "CEER_Text"; src: url("/fonts/ceer-v2/CEER_Text-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "CEER_Text"; src: url("/fonts/ceer-v2/CEER_Text-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "CEER_Headline"; src: url("/fonts/ceer-v2/CEER_Headline-Light.ttf") format("truetype"); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: "CEER_Headline"; src: url("/fonts/ceer-v2/CEER_Headline-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "CEER_Headline"; src: url("/fonts/ceer-v2/CEER_Headline-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
+
+.tamawal-ceer {
+  --font-ceer-text: "CEER_Text", sans-serif;
+  --font-ceer-headline: "CEER_Headline", sans-serif;
+  min-width: 1440px;
+}
+.tamawal-ceer-screen {
+  width: 1440px;
+  margin: 0 auto;
+}
