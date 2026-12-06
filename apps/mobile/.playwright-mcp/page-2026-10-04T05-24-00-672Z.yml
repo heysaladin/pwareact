@@ -1,0 +1,11 @@
+- generic [active] [ref=f13e1]:
+  - generic [ref=f13e4]:
+    - generic [ref=f13e5]: 9:41
+    - generic [ref=f13e17]:
+      - button [ref=f13e18]
+      - img "Tamweel" [ref=f13e21]
+    - generic [ref=f13e26]:
+      - paragraph [ref=f13e27]: Point camera at the vehicle
+      - paragraph [ref=f13e28]: Make sure the full car is visible in frame
+    - button [ref=f13e30]
+  - alert [ref=f13e34]

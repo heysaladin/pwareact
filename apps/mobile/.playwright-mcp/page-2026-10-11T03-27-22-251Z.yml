@@ -1,0 +1,18 @@
+- generic [ref=f3e1]:
+  - iframe [active] [ref=f3e4]:
+    - generic [ref=f4e144]:
+      - generic [ref=f4e145]: 9:41
+      - button [ref=f4e162] [cursor=pointer]
+      - generic [ref=f4e165]:
+        - heading "Do you have a car selected?" [level=1] [ref=f4e166]
+        - generic [ref=f4e167]:
+          - button [ref=f4e168] [cursor=pointer]:
+            - generic [ref=f4e170]:
+              - paragraph [ref=f4e171]: Yes, I have a car
+              - paragraph [ref=f4e172]: Enter vehicle details
+          - button [ref=f4e183] [cursor=pointer]:
+            - generic [ref=f4e185]:
+              - paragraph [ref=f4e186]: Not yet
+              - paragraph [ref=f4e187]: Show me my budget and financing options
+      - button "Continue" [disabled] [ref=f4e198] [cursor=pointer]
+  - alert [ref=f3e5]

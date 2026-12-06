@@ -1,0 +1,41 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]: 9:41
+    - generic [ref=e20]:
+      - button [ref=e21] [cursor=pointer]
+      - generic [ref=e24]: Car Details
+  - generic [ref=e25]:
+    - img "MG ZS" [ref=e27]
+    - generic [ref=e28]:
+      - button [ref=e29] [cursor=pointer]
+      - button [ref=e30] [cursor=pointer]
+      - button [ref=e31] [cursor=pointer]
+      - button [ref=e32] [cursor=pointer]
+    - generic [ref=e33]:
+      - paragraph [ref=e34]: MG
+      - paragraph [ref=e35]: ZS Luxury 1.5T
+    - paragraph [ref=e37]: The MG ZS Luxury 1.5T is a feature-rich compact SUV designed for everyday comfort and urban convenience. With its turbocharged engine, automatic transmission, and premium interior, it delivers a smooth ride while offering excellent value for money in its class.
+    - generic [ref=e38]:
+      - paragraph [ref=e39]: Specifications
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - generic [ref=e42]: Engine
+          - generic [ref=e43]: 1.5L Turbo 4-Cylinder
+        - generic [ref=e44]:
+          - generic [ref=e45]: Transmission
+          - generic [ref=e46]: 7-Speed Automatic
+        - generic [ref=e47]:
+          - generic [ref=e48]: Fuel Economy
+          - generic [ref=e49]: 14.5 km/L
+        - generic [ref=e50]:
+          - generic [ref=e51]: Seating
+          - generic [ref=e52]: 5 Passengers
+        - generic [ref=e53]:
+          - generic [ref=e54]: Warranty
+          - generic [ref=e55]: 5 Years / 150,000 km
+    - generic [ref=e58]:
+      - paragraph [ref=e59]: Dealer available
+      - generic [ref=e60]:
+        - img "Al Wallan Trading Company" [ref=e61]
+        - img "Almajdouie" [ref=e62]
+  - button "See offers" [ref=e65] [cursor=pointer]

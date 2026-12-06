@@ -1,0 +1,32 @@
+- generic [active] [ref=f30e1]:
+  - iframe [ref=f30e2]:
+    - generic [ref=f31e3]:
+      - generic [ref=f31e4]:
+        - generic [ref=f31e5]: 9:41
+        - generic [ref=f31e21]:
+          - generic [ref=f31e22]:
+            - img "User" [ref=f31e24]
+            - generic [ref=f31e33]: 99,999
+          - img "Tamawal" [ref=f31e34]
+          - generic [ref=f31e35]:
+            - button "عربي" [ref=f31e36] [cursor=pointer]
+            - generic [ref=f31e37]: 99+
+        - generic [ref=f31e41]:
+          - generic [ref=f31e43] [cursor=pointer]:
+            - img "Real Estate Loan" [ref=f31e47]
+            - paragraph [ref=f31e49]: Real Estate Loan
+          - generic [ref=f31e51] [cursor=pointer]:
+            - img "Personal Loan" [ref=f31e55]
+            - paragraph [ref=f31e57]: Personal Loan
+          - generic [ref=f31e59]:
+            - img "Car/EV Loan" [ref=f31e63]
+            - paragraph [ref=f31e65]: Car/EV Loan
+          - generic [ref=f31e67] [cursor=pointer]:
+            - img "Cards Loan" [ref=f31e71]
+            - paragraph [ref=f31e73]: Cards Loan
+      - generic [ref=f31e75]:
+        - heading "Discover potential products" [level=2] [ref=f31e76]
+        - paragraph [ref=f31e77]: Start discovering potential products that fit your needs and situation from Tamawal
+        - button "Start Discovery" [ref=f31e78] [cursor=pointer]
+      - button "Search" [ref=f31e80] [cursor=pointer]
+  - alert [ref=f30e3]

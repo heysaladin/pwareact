@@ -1,0 +1,156 @@
+- iframe [ref=f26e2]:
+  - generic [ref=f27e3]:
+    - generic [ref=f27e4]:
+      - generic [ref=f27e5]: 9:41
+      - generic [ref=f27e20]:
+        - button [ref=f27e21] [cursor=pointer]
+        - generic [ref=f27e22]: Car Details
+    - generic [ref=f27e23]:
+      - img "Foxtron Model B" [ref=f27e28]
+      - generic [ref=f27e29]:
+        - button [ref=f27e30] [cursor=pointer]
+        - button [ref=f27e32] [cursor=pointer]
+        - button [ref=f27e34] [cursor=pointer]
+        - button [ref=f27e36] [cursor=pointer]
+      - generic [ref=f27e38]:
+        - generic [ref=f27e39]:
+          - generic [ref=f27e40]: CEER
+          - generic [ref=f27e41]: .
+          - generic [ref=f27e42]: "2026"
+        - paragraph [ref=f27e43]: Foxtron Model B
+        - generic [ref=f27e44]:
+          - generic [ref=f27e45]: Car price
+          - generic [ref=f27e46]: 69,900
+      - generic [ref=f27e50]:
+        - generic [ref=f27e51]: 5 Seats
+        - generic [ref=f27e53]: Automatic
+        - generic [ref=f27e55]: Electric
+        - generic [ref=f27e57]: Sedan
+      - button "Space Gray (275)" [ref=f27e60] [cursor=pointer]:
+        - generic [ref=f27e63]:
+          - generic [ref=f27e64]: Space Gray
+          - generic [ref=f27e65]: (275)
+      - generic [ref=f27e68]:
+        - generic [ref=f27e69]:
+          - generic [ref=f27e70]:
+            - generic [ref=f27e71]: Loan amount up to
+            - generic [ref=f27e72]: 99,999,999.99
+          - generic [ref=f27e77]:
+            - generic [ref=f27e78]:
+              - button [ref=f27e79] [cursor=pointer]
+              - generic [ref=f27e80]: APR from
+            - generic [ref=f27e81]: 99.99%
+        - generic [ref=f27e82]: Based on 10% down payment, 60 months
+      - generic [ref=f27e85]:
+        - button "Offers (5)" [ref=f27e86] [cursor=pointer]
+        - button "Car details" [ref=f27e87] [cursor=pointer]
+      - generic [ref=f27e88]:
+        - generic [ref=f27e89]:
+          - generic [ref=f27e90]: Preliminary offers
+          - button "Change" [ref=f27e91] [cursor=pointer]
+        - paragraph [ref=f27e95]: You may be eligible for 6 of 6 Products for Car/EV Loan
+        - generic [ref=f27e96]:
+          - generic [ref=f27e97]:
+            - paragraph [ref=f27e100]: CEER Foxtron Model B - Car/EV Financing
+            - generic [ref=f27e102]:
+              - img "Bank AlBilad" [ref=f27e105]
+              - generic [ref=f27e106]:
+                - generic [ref=f27e107]: APR from
+                - generic [ref=f27e109]: 99.99%
+            - generic [ref=f27e110]:
+              - generic [ref=f27e111]:
+                - generic [ref=f27e112]: Loan amount up to
+                - generic [ref=f27e113]: 99,999,999.99
+              - generic [ref=f27e118]:
+                - generic [ref=f27e119]: Loan period for
+                - generic [ref=f27e120]: 999 month
+            - generic [ref=f27e121]:
+              - generic [ref=f27e122]: "0.0"
+              - button "Tamawal" [ref=f27e124] [cursor=pointer]
+            - generic [ref=f27e125]:
+              - button "Compare" [ref=f27e126] [cursor=pointer]
+              - button [ref=f27e128] [cursor=pointer]
+              - button [ref=f27e129] [cursor=pointer]
+          - generic [ref=f27e130]:
+            - paragraph [ref=f27e133]: CEER Foxtron Model B - Car/EV Financing
+            - generic [ref=f27e135]:
+              - img "SNB الأهلي" [ref=f27e138]
+              - generic [ref=f27e139]:
+                - generic [ref=f27e140]: APR from
+                - generic [ref=f27e142]: 99.99%
+            - generic [ref=f27e143]:
+              - generic [ref=f27e144]:
+                - generic [ref=f27e145]: Loan amount up to
+                - generic [ref=f27e146]: 99,999,999.99
+              - generic [ref=f27e151]:
+                - generic [ref=f27e152]: Loan period for
+                - generic [ref=f27e153]: 999 month
+            - generic [ref=f27e154]:
+              - generic [ref=f27e155]: "0.0"
+              - button "Tamawal" [ref=f27e157] [cursor=pointer]
+            - generic [ref=f27e158]:
+              - button "Compare" [ref=f27e159] [cursor=pointer]
+              - button [ref=f27e161] [cursor=pointer]
+              - button [ref=f27e162] [cursor=pointer]
+          - generic [ref=f27e163]:
+            - paragraph [ref=f27e166]: CEER Foxtron Model B - Car/EV Financing
+            - generic [ref=f27e171]:
+              - generic [ref=f27e172]: APR from
+              - generic [ref=f27e174]: 99.99%
+            - generic [ref=f27e175]:
+              - generic [ref=f27e176]:
+                - generic [ref=f27e177]: Loan amount up to
+                - generic [ref=f27e178]: 99,999,999.99
+              - generic [ref=f27e183]:
+                - generic [ref=f27e184]: Loan period for
+                - generic [ref=f27e185]: 999 month
+            - generic [ref=f27e186]:
+              - generic [ref=f27e187]: "0.0"
+              - button "Tamawal" [ref=f27e189] [cursor=pointer]
+            - generic [ref=f27e190]:
+              - button "Compare" [ref=f27e191] [cursor=pointer]
+              - button [ref=f27e193] [cursor=pointer]
+              - button [ref=f27e194] [cursor=pointer]
+          - generic [ref=f27e195]:
+            - paragraph [ref=f27e198]: CEER Foxtron Model B - Car/EV Financing
+            - generic [ref=f27e200]:
+              - img "Riyad Bank" [ref=f27e203]
+              - generic [ref=f27e204]:
+                - generic [ref=f27e205]: APR from
+                - generic [ref=f27e207]: 99.99%
+            - generic [ref=f27e208]:
+              - generic [ref=f27e209]:
+                - generic [ref=f27e210]: Loan amount up to
+                - generic [ref=f27e211]: 99,999,999.99
+              - generic [ref=f27e216]:
+                - generic [ref=f27e217]: Loan period for
+                - generic [ref=f27e218]: 999 month
+            - generic [ref=f27e219]:
+              - generic [ref=f27e220]: "0.0"
+              - button "Tamawal" [ref=f27e222] [cursor=pointer]
+            - generic [ref=f27e223]:
+              - button "Compare" [ref=f27e224] [cursor=pointer]
+              - button [ref=f27e226] [cursor=pointer]
+              - button [ref=f27e227] [cursor=pointer]
+          - generic [ref=f27e228]:
+            - paragraph [ref=f27e231]: CEER Foxtron Model B - Car/EV Financing
+            - generic [ref=f27e233]:
+              - img "SAB" [ref=f27e236]
+              - generic [ref=f27e237]:
+                - generic [ref=f27e238]: APR from
+                - generic [ref=f27e240]: 99.99%
+            - generic [ref=f27e241]:
+              - generic [ref=f27e242]:
+                - generic [ref=f27e243]: Loan amount up to
+                - generic [ref=f27e244]: 99,999,999.99
+              - generic [ref=f27e249]:
+                - generic [ref=f27e250]: Loan period for
+                - generic [ref=f27e251]: 999 month
+            - generic [ref=f27e252]:
+              - generic [ref=f27e253]: "0.0"
+              - button "Tamawal" [ref=f27e255] [cursor=pointer]
+            - generic [ref=f27e256]:
+              - button "Compare" [ref=f27e257] [cursor=pointer]
+              - button [ref=f27e259] [cursor=pointer]
+              - button [ref=f27e260] [cursor=pointer]
+    - button "See offers (5)" [ref=f27e264] [cursor=pointer]

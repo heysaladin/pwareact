@@ -1,0 +1,613 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - banner [ref=f2e3]:
+      - img "Tamawal" [ref=f2e4]
+      - generic [ref=f2e5]:
+        - button "عربي" [ref=f2e6]
+        - button "Switch to dark mode" [ref=f2e7]
+        - button [ref=f2e10]
+        - button "MM AB Mohammed Mahdi Alinma Bank" [ref=f2e16]:
+          - generic [ref=f2e17]:
+            - generic [ref=f2e18]:
+              - generic [ref=f2e19]: MM
+              - generic [ref=f2e20]: AB
+            - generic [ref=f2e21]:
+              - generic [ref=f2e22]: Mohammed Mahdi
+              - generic [ref=f2e23]: Alinma Bank
+    - main [ref=f2e27]:
+      - generic [ref=f2e28]:
+        - generic [ref=f2e29]: Operations Dashboard
+        - generic [ref=f2e32]:
+          - button "January 01, 2026, 02:00 AM → March 11, 2026, 01:00 PM" [ref=f2e33]
+          - button "KPIs" [ref=f2e37]
+      - generic [ref=f2e44]:
+        - generic [ref=f2e45]:
+          - paragraph [ref=f2e46]: Total Amount Received
+          - paragraph [ref=f2e47]:
+            - img "SAR" [ref=f2e48]
+            - text: 4,536,054.60
+        - generic [ref=f2e51]:
+          - paragraph [ref=f2e52]: Total Orders
+          - paragraph [ref=f2e53]: "33"
+        - generic [ref=f2e54]:
+          - paragraph [ref=f2e55]: SLA Breached
+          - paragraph [ref=f2e56]: "8"
+        - generic [ref=f2e57]:
+          - paragraph [ref=f2e58]: Critical / High
+          - paragraph [ref=f2e59]: "10"
+        - generic [ref=f2e60]:
+          - paragraph [ref=f2e61]: New Queue
+          - paragraph [ref=f2e62]: "6"
+        - generic [ref=f2e63]:
+          - paragraph [ref=f2e64]: Avg AI Score
+          - paragraph [ref=f2e65]: "80"
+      - generic [ref=f2e66]:
+        - generic [ref=f2e67]:
+          - paragraph [ref=f2e68]: Quick Insights
+          - generic [ref=f2e69]:
+            - generic [ref=f2e70]:
+              - generic [ref=f2e71]:
+                - generic [ref=f2e72]: Order Statuses
+                - button "Clear" [ref=f2e75]
+              - generic [ref=f2e80]:
+                - button "16 Servicing SAR 177,508.40" [ref=f2e81]:
+                  - generic [ref=f2e82]: "16"
+                  - generic [ref=f2e83]: Servicing
+                  - generic [ref=f2e84]:
+                    - img "SAR" [ref=f2e85]
+                    - text: 177,508.40
+                - button "18 Denied SAR 219,048.60" [ref=f2e88]:
+                  - generic [ref=f2e89]: "18"
+                  - generic [ref=f2e90]: Denied
+                  - generic [ref=f2e91]:
+                    - img "SAR" [ref=f2e92]
+                    - text: 219,048.60
+                - button "104 Cancelled SAR 3,243,072.90" [ref=f2e95]:
+                  - generic [ref=f2e96]: "104"
+                  - generic [ref=f2e97]: Cancelled
+                  - generic [ref=f2e98]:
+                    - img "SAR" [ref=f2e99]
+                    - text: 3,243,072.90
+                - button "25 Not eligible SAR 123,456.00" [ref=f2e102]:
+                  - generic [ref=f2e103]: "25"
+                  - generic [ref=f2e104]: Not eligible
+                  - generic [ref=f2e105]:
+                    - img "SAR" [ref=f2e106]
+                    - text: 123,456.00
+                - button "35 Rejected SAR 465,960.60" [ref=f2e109]:
+                  - generic [ref=f2e110]: "35"
+                  - generic [ref=f2e111]: Rejected
+                  - generic [ref=f2e112]:
+                    - img "SAR" [ref=f2e113]
+                    - text: 465,960.60
+                - button "1 In review SAR 307,008.10" [ref=f2e116]:
+                  - generic [ref=f2e117]: "1"
+                  - generic [ref=f2e118]: In review
+                  - generic [ref=f2e119]:
+                    - img "SAR" [ref=f2e120]
+                    - text: 307,008.10
+            - generic [ref=f2e123]:
+              - generic [ref=f2e124]:
+                - generic [ref=f2e125]: Product Types
+                - button "Clear" [ref=f2e130]
+              - generic [ref=f2e135]:
+                - button "178 Personal Loan SAR 3,918,774.60" [ref=f2e136]:
+                  - generic [ref=f2e137]: "178"
+                  - generic [ref=f2e138]: Personal Loan
+                  - generic [ref=f2e139]:
+                    - img "SAR" [ref=f2e140]
+                    - text: 3,918,774.60
+                - button "125 Car Loan SAR 3,918,774.60" [ref=f2e143]:
+                  - generic [ref=f2e144]: "125"
+                  - generic [ref=f2e145]: Car Loan
+                  - generic [ref=f2e146]:
+                    - img "SAR" [ref=f2e147]
+                    - text: 3,918,774.60
+                - button "39 Real Estate SAR 3,918,774.60" [ref=f2e150]:
+                  - generic [ref=f2e151]: "39"
+                  - generic [ref=f2e152]: Real Estate
+                  - generic [ref=f2e153]:
+                    - img "SAR" [ref=f2e154]
+                    - text: 3,918,774.60
+                - button "64 Card Financing SAR 3,918,774.60" [ref=f2e157]:
+                  - generic [ref=f2e158]: "64"
+                  - generic [ref=f2e159]: Card Financing
+                  - generic [ref=f2e160]:
+                    - img "SAR" [ref=f2e161]
+                    - text: 3,918,774.60
+            - generic [ref=f2e164]:
+              - generic [ref=f2e165]:
+                - generic [ref=f2e166]: Providers
+                - button "Clear" [ref=f2e172]
+              - generic [ref=f2e177]:
+                - textbox "Search provider..." [ref=f2e179]
+                - button "69 SAB SAB SAR 3,918,774.60" [ref=f2e180]:
+                  - generic [ref=f2e181]: "69"
+                  - generic [ref=f2e182]:
+                    - img "SAB" [ref=f2e183]
+                    - text: SAB
+                  - generic [ref=f2e184]:
+                    - img "SAR" [ref=f2e185]
+                    - text: 3,918,774.60
+                - button "38 Alahli Alahli SAR 3,918,774.60" [ref=f2e188]:
+                  - generic [ref=f2e189]: "38"
+                  - generic [ref=f2e190]:
+                    - img "Alahli" [ref=f2e191]
+                    - text: Alahli
+                  - generic [ref=f2e192]:
+                    - img "SAR" [ref=f2e193]
+                    - text: 3,918,774.60
+                - button "24 Albilad Albilad SAR 3,918,774.60" [ref=f2e196]:
+                  - generic [ref=f2e197]: "24"
+                  - generic [ref=f2e198]:
+                    - img "Albilad" [ref=f2e199]
+                    - text: Albilad
+                  - generic [ref=f2e200]:
+                    - img "SAR" [ref=f2e201]
+                    - text: 3,918,774.60
+                - button "16 Alrajhi Alrajhi SAR 3,918,774.60" [ref=f2e204]:
+                  - generic [ref=f2e205]: "16"
+                  - generic [ref=f2e206]:
+                    - img "Alrajhi" [ref=f2e207]
+                    - text: Alrajhi
+                  - generic [ref=f2e208]:
+                    - img "SAR" [ref=f2e209]
+                    - text: 3,918,774.60
+                - button "20 Al Jabr Al Jabr SAR 3,918,774.60" [ref=f2e212]:
+                  - generic [ref=f2e213]: "20"
+                  - generic [ref=f2e214]:
+                    - generic [ref=f2e215]: Al Jabr
+                    - text: Al Jabr
+                  - generic [ref=f2e216]:
+                    - img "SAR" [ref=f2e217]
+                    - text: 3,918,774.60
+        - generic [ref=f2e220]:
+          - generic [ref=f2e222]:
+            - generic [ref=f2e223]:
+              - heading "Orders" [level=2] [ref=f2e224]
+              - generic [ref=f2e225]:
+                - generic [ref=f2e226]:
+                  - button "Board" [ref=f2e227]
+                  - button "Table" [ref=f2e233]
+                - button "Columns" [ref=f2e237]
+            - generic [ref=f2e241]:
+              - button [ref=f2e243]:
+                - img "Mustofa Abdel Aziz AlOtaiby" [ref=f2e245]
+              - textbox "Search by Order ID, Customer Details, Product Details, Loan Amount..." [ref=f2e249]
+              - button "Filter" [ref=f2e255]
+          - table [ref=f2e261]:
+            - rowgroup [ref=f2e262]:
+              - row [ref=f2e263]:
+                - columnheader [ref=f2e264]
+                - columnheader "Order ID" [ref=f2e265]
+                - columnheader "Order Status" [ref=f2e266]
+                - columnheader "Priority" [ref=f2e267]
+                - columnheader "SLA • Escalation in." [ref=f2e268]
+                - columnheader "AI Score" [ref=f2e269]
+                - columnheader "Customer Details" [ref=f2e270]
+                - columnheader "Product Details" [ref=f2e271]
+                - columnheader "Loan Amount" [ref=f2e272]
+            - rowgroup [ref=f2e273]:
+              - row [ref=f2e274]:
+                - cell [ref=f2e275]:
+                  - button [ref=f2e276]
+                - 'cell "PLN-1079 Created: March 03, 2026, 01:00 PM Updated: March 04, 2026, 02:30 PM" [ref=f2e279]':
+                  - generic [ref=f2e280]:
+                    - generic [ref=f2e281]: PLN-1079
+                    - generic [ref=f2e282]: "Created: March 03, 2026, 01:00 PM"
+                    - generic [ref=f2e283]: "Updated: March 04, 2026, 02:30 PM"
+                - cell "Pending" [ref=f2e284]
+                - cell "CRITICAL" [ref=f2e286]
+                - cell "45m left Escalation in 0h 45m" [ref=f2e288]:
+                  - generic [ref=f2e289]:
+                    - generic [ref=f2e290]: 45m left
+                    - generic [ref=f2e293]: Escalation in 0h 45m
+                - cell "22" [ref=f2e294]
+                - cell "Hana Abdulrahman Al-Harbi 1072214567 • +966555443322 hana.harbi@example.com" [ref=f2e298]:
+                  - generic [ref=f2e299]:
+                    - generic [ref=f2e300]: Hana Abdulrahman Al-Harbi
+                    - generic [ref=f2e301]:
+                      - generic [ref=f2e302]: "1072214567"
+                      - generic [ref=f2e306]: •
+                      - generic [ref=f2e307]: "+966555443322"
+                    - generic [ref=f2e310]: hana.harbi@example.com
+                - cell "Buyout Debt Repayment Product منتج سداد الديون عن طريق شراء الأصول" [ref=f2e314]:
+                  - generic [ref=f2e315]:
+                    - generic [ref=f2e316]: Buyout Debt Repayment Product
+                    - generic [ref=f2e317]: منتج سداد الديون عن طريق شراء الأصول
+                - 'cell "SAR 195,000.0 APR: 5.50% Mgmt: SAR 1,800.00 Brokerage: SAR 1,600.00" [ref=f2e318]':
+                  - generic [ref=f2e319]:
+                    - generic [ref=f2e320]:
+                      - img "SAR" [ref=f2e321]
+                      - text: 195,000.0
+                    - generic [ref=f2e324]: "APR: 5.50%"
+                    - generic [ref=f2e325]:
+                      - text: "Mgmt:"
+                      - img "SAR" [ref=f2e326]
+                      - text: 1,800.00
+                    - generic [ref=f2e329]:
+                      - text: "Brokerage:"
+                      - img "SAR" [ref=f2e330]
+                      - text: 1,600.00
+              - row [ref=f2e333]:
+                - cell [ref=f2e334]:
+                  - button [ref=f2e335]
+                - 'cell "PLN-1074 Created: March 08, 2026, 02:00 PM Updated: March 09, 2026, 03:00 PM" [ref=f2e338]':
+                  - generic [ref=f2e339]:
+                    - generic [ref=f2e340]: PLN-1074
+                    - generic [ref=f2e341]: "Created: March 08, 2026, 02:00 PM"
+                    - generic [ref=f2e342]: "Updated: March 09, 2026, 03:00 PM"
+                - cell "Pending" [ref=f2e343]
+                - cell "CRITICAL" [ref=f2e345]
+                - cell "1h left Escalation in 1h 05m" [ref=f2e347]:
+                  - generic [ref=f2e348]:
+                    - generic [ref=f2e349]: 1h left
+                    - generic [ref=f2e352]: Escalation in 1h 05m
+                - cell "31" [ref=f2e353]
+                - cell "Khalid Ibrahim Nasser 1063391847 • +966598765432 khalid.nasser@example.com" [ref=f2e357]:
+                  - generic [ref=f2e358]:
+                    - generic [ref=f2e359]: Khalid Ibrahim Nasser
+                    - generic [ref=f2e360]:
+                      - generic [ref=f2e361]: "1063391847"
+                      - generic [ref=f2e365]: •
+                      - generic [ref=f2e366]: "+966598765432"
+                    - generic [ref=f2e369]: khalid.nasser@example.com
+                - cell "Car Finance Product منتج تمويل السيارات" [ref=f2e373]:
+                  - generic [ref=f2e374]:
+                    - generic [ref=f2e375]: Car Finance Product
+                    - generic [ref=f2e376]: منتج تمويل السيارات
+                - 'cell "SAR 90,000.0 APR: 6.25% Mgmt: SAR 890.00 Brokerage: SAR 750.00" [ref=f2e377]':
+                  - generic [ref=f2e378]:
+                    - generic [ref=f2e379]:
+                      - img "SAR" [ref=f2e380]
+                      - text: 90,000.0
+                    - generic [ref=f2e383]: "APR: 6.25%"
+                    - generic [ref=f2e384]:
+                      - text: "Mgmt:"
+                      - img "SAR" [ref=f2e385]
+                      - text: "890.00"
+                    - generic [ref=f2e388]:
+                      - text: "Brokerage:"
+                      - img "SAR" [ref=f2e389]
+                      - text: "750.00"
+              - row [ref=f2e392]:
+                - cell [ref=f2e393]:
+                  - button [ref=f2e394]
+                - 'cell "PLN-1072 Created: March 10, 2026, 10:00 AM Updated: March 11, 2026, 09:00 AM" [ref=f2e397]':
+                  - generic [ref=f2e398]:
+                    - generic [ref=f2e399]: PLN-1072
+                    - generic [ref=f2e400]: "Created: March 10, 2026, 10:00 AM"
+                    - generic [ref=f2e401]: "Updated: March 11, 2026, 09:00 AM"
+                - cell "Under Review" [ref=f2e402]
+                - cell "HIGH" [ref=f2e404]
+                - cell "3h left Escalation in 3h 15m" [ref=f2e406]:
+                  - generic [ref=f2e407]:
+                    - generic [ref=f2e408]: 3h left
+                    - generic [ref=f2e411]: Escalation in 3h 15m
+                - cell "72" [ref=f2e412]
+                - cell "Ahmed Al-Rashidi 1074502311 • +966512345678 ahmed.rashidi@example.com" [ref=f2e416]:
+                  - generic [ref=f2e417]:
+                    - generic [ref=f2e418]: Ahmed Al-Rashidi
+                    - generic [ref=f2e419]:
+                      - generic [ref=f2e420]: "1074502311"
+                      - generic [ref=f2e424]: •
+                      - generic [ref=f2e425]: "+966512345678"
+                    - generic [ref=f2e428]: ahmed.rashidi@example.com
+                - cell "Personal Finance Product منتج التمويل الشخصي" [ref=f2e432]:
+                  - generic [ref=f2e433]:
+                    - generic [ref=f2e434]: Personal Finance Product
+                    - generic [ref=f2e435]: منتج التمويل الشخصي
+                - 'cell "SAR 150,000.0 APR: 3.99% Mgmt: SAR 1,500.00 Brokerage: SAR 1,200.00" [ref=f2e436]':
+                  - generic [ref=f2e437]:
+                    - generic [ref=f2e438]:
+                      - img "SAR" [ref=f2e439]
+                      - text: 150,000.0
+                    - generic [ref=f2e442]: "APR: 3.99%"
+                    - generic [ref=f2e443]:
+                      - text: "Mgmt:"
+                      - img "SAR" [ref=f2e444]
+                      - text: 1,500.00
+                    - generic [ref=f2e447]:
+                      - text: "Brokerage:"
+                      - img "SAR" [ref=f2e448]
+                      - text: 1,200.00
+              - row [ref=f2e451]:
+                - cell [ref=f2e452]:
+                  - button [ref=f2e453]
+                - 'cell "PLN-1077 Created: March 05, 2026, 03:00 PM Updated: March 06, 2026, 04:00 PM" [ref=f2e456]':
+                  - generic [ref=f2e457]:
+                    - generic [ref=f2e458]: PLN-1077
+                    - generic [ref=f2e459]: "Created: March 05, 2026, 03:00 PM"
+                    - generic [ref=f2e460]: "Updated: March 06, 2026, 04:00 PM"
+                - cell "Under Review" [ref=f2e461]
+                - cell "HIGH" [ref=f2e463]
+                - cell "5h left Escalation in 5h 20m" [ref=f2e465]:
+                  - generic [ref=f2e466]:
+                    - generic [ref=f2e467]: 5h left
+                    - generic [ref=f2e470]: Escalation in 5h 20m
+                - cell "47" [ref=f2e471]
+                - cell "Reem Saad Al-Zahrani 1089990011 • +966577889900 reem.zahrani@example.com" [ref=f2e475]:
+                  - generic [ref=f2e476]:
+                    - generic [ref=f2e477]: Reem Saad Al-Zahrani
+                    - generic [ref=f2e478]:
+                      - generic [ref=f2e479]: "1089990011"
+                      - generic [ref=f2e483]: •
+                      - generic [ref=f2e484]: "+966577889900"
+                    - generic [ref=f2e487]: reem.zahrani@example.com
+                - cell "Home Finance Product منتج تمويل المنازل" [ref=f2e491]:
+                  - generic [ref=f2e492]:
+                    - generic [ref=f2e493]: Home Finance Product
+                    - generic [ref=f2e494]: منتج تمويل المنازل
+                - 'cell "SAR 680,000.0 APR: 4.75% Mgmt: SAR 6,200.00 Brokerage: SAR 5,100.00" [ref=f2e495]':
+                  - generic [ref=f2e496]:
+                    - generic [ref=f2e497]:
+                      - img "SAR" [ref=f2e498]
+                      - text: 680,000.0
+                    - generic [ref=f2e501]: "APR: 4.75%"
+                    - generic [ref=f2e502]:
+                      - text: "Mgmt:"
+                      - img "SAR" [ref=f2e503]
+                      - text: 6,200.00
+                    - generic [ref=f2e506]:
+                      - text: "Brokerage:"
+                      - img "SAR" [ref=f2e507]
+                      - text: 5,100.00
+              - row [ref=f2e510]:
+                - cell [ref=f2e511]:
+                  - button [ref=f2e512]
+                - 'cell "PLN-1076 Created: March 06, 2026, 11:30 AM Updated: March 07, 2026, 01:00 PM" [ref=f2e515]':
+                  - generic [ref=f2e516]:
+                    - generic [ref=f2e517]: PLN-1076
+                    - generic [ref=f2e518]: "Created: March 06, 2026, 11:30 AM"
+                    - generic [ref=f2e519]: "Updated: March 07, 2026, 01:00 PM"
+                - cell "Rejected" [ref=f2e520]
+                - cell "MEDIUM" [ref=f2e522]
+                - cell "8h left Escalation in 8h 30m" [ref=f2e524]:
+                  - generic [ref=f2e525]:
+                    - generic [ref=f2e526]: 8h left
+                    - generic [ref=f2e529]: Escalation in 8h 30m
+                - cell "61" [ref=f2e530]
+                - cell "Faisal Turki Al-Ghamdi 1054438271 • +966533221100 faisal.ghamdi@example.com" [ref=f2e534]:
+                  - generic [ref=f2e535]:
+                    - generic [ref=f2e536]: Faisal Turki Al-Ghamdi
+                    - generic [ref=f2e537]:
+                      - generic [ref=f2e538]: "1054438271"
+                      - generic [ref=f2e542]: •
+                      - generic [ref=f2e543]: "+966533221100"
+                    - generic [ref=f2e546]: faisal.ghamdi@example.com
+                - cell "Personal Finance Product منتج التمويل الشخصي" [ref=f2e550]:
+                  - generic [ref=f2e551]:
+                    - generic [ref=f2e552]: Personal Finance Product
+                    - generic [ref=f2e553]: منتج التمويل الشخصي
+                - 'cell "SAR 75,000.0 APR: 7.00% Mgmt: SAR 700.00 Brokerage: SAR 600.00" [ref=f2e554]':
+                  - generic [ref=f2e555]:
+                    - generic [ref=f2e556]:
+                      - img "SAR" [ref=f2e557]
+                      - text: 75,000.0
+                    - generic [ref=f2e560]: "APR: 7.00%"
+                    - generic [ref=f2e561]:
+                      - text: "Mgmt:"
+                      - img "SAR" [ref=f2e562]
+                      - text: "700.00"
+                    - generic [ref=f2e565]:
+                      - text: "Brokerage:"
+                      - img "SAR" [ref=f2e566]
+                      - text: "600.00"
+              - row [ref=f2e569]:
+                - cell [ref=f2e570]:
+                  - button [ref=f2e571]
+                - 'cell "PLN-1073 Created: March 09, 2026, 08:30 AM Updated: March 10, 2026, 11:00 AM" [ref=f2e574]':
+                  - generic [ref=f2e575]:
+                    - generic [ref=f2e576]: PLN-1073
+                    - generic [ref=f2e577]: "Created: March 09, 2026, 08:30 AM"
+                    - generic [ref=f2e578]: "Updated: March 10, 2026, 11:00 AM"
+                - cell "Approved" [ref=f2e579]
+                - cell "MEDIUM" [ref=f2e581]
+                - cell "10h left Escalation in 10h 00m" [ref=f2e583]:
+                  - generic [ref=f2e584]:
+                    - generic [ref=f2e585]: 10h left
+                    - generic [ref=f2e588]: Escalation in 10h 00m
+                - cell "55" [ref=f2e589]
+                - cell "Sara Mohammed Al-Otaibi 1085771234 • +966501112233 sara.otaibi@example.com" [ref=f2e593]:
+                  - generic [ref=f2e594]:
+                    - generic [ref=f2e595]: Sara Mohammed Al-Otaibi
+                    - generic [ref=f2e596]:
+                      - generic [ref=f2e597]: "1085771234"
+                      - generic [ref=f2e601]: •
+                      - generic [ref=f2e602]: "+966501112233"
+                    - generic [ref=f2e605]: sara.otaibi@example.com
+                - cell "Home Finance Product منتج تمويل المنازل" [ref=f2e609]:
+                  - generic [ref=f2e610]:
+                    - generic [ref=f2e611]: Home Finance Product
+                    - generic [ref=f2e612]: منتج تمويل المنازل
+                - 'cell "SAR 500,000.0 APR: 5.10% Mgmt: SAR 4,800.00 Brokerage: SAR 3,500.00" [ref=f2e613]':
+                  - generic [ref=f2e614]:
+                    - generic [ref=f2e615]:
+                      - img "SAR" [ref=f2e616]
+                      - text: 500,000.0
+                    - generic [ref=f2e619]: "APR: 5.10%"
+                    - generic [ref=f2e620]:
+                      - text: "Mgmt:"
+                      - img "SAR" [ref=f2e621]
+                      - text: 4,800.00
+                    - generic [ref=f2e624]:
+                      - text: "Brokerage:"
+                      - img "SAR" [ref=f2e625]
+                      - text: 3,500.00
+              - row [ref=f2e628]:
+                - cell [ref=f2e629]:
+                  - button [ref=f2e630]
+                - 'cell "PLN-1080 Created: March 02, 2026, 10:00 AM Updated: March 03, 2026, 11:00 AM" [ref=f2e633]':
+                  - generic [ref=f2e634]:
+                    - generic [ref=f2e635]: PLN-1080
+                    - generic [ref=f2e636]: "Created: March 02, 2026, 10:00 AM"
+                    - generic [ref=f2e637]: "Updated: March 03, 2026, 11:00 AM"
+                - cell "Under Review" [ref=f2e638]
+                - cell "MEDIUM" [ref=f2e640]
+                - cell "12h left Escalation in 12h 00m" [ref=f2e642]:
+                  - generic [ref=f2e643]:
+                    - generic [ref=f2e644]: 12h left
+                    - generic [ref=f2e647]: Escalation in 12h 00m
+                - cell "78" [ref=f2e648]
+                - cell "Tariq Saeed Al-Dosari 1058881234 • +966511223344 tariq.dosari@example.com" [ref=f2e652]:
+                  - generic [ref=f2e653]:
+                    - generic [ref=f2e654]: Tariq Saeed Al-Dosari
+                    - generic [ref=f2e655]:
+                      - generic [ref=f2e656]: "1058881234"
+                      - generic [ref=f2e660]: •
+                      - generic [ref=f2e661]: "+966511223344"
+                    - generic [ref=f2e664]: tariq.dosari@example.com
+                - cell "Personal Finance Product منتج التمويل الشخصي" [ref=f2e668]:
+                  - generic [ref=f2e669]:
+                    - generic [ref=f2e670]: Personal Finance Product
+                    - generic [ref=f2e671]: منتج التمويل الشخصي
+                - 'cell "SAR 60,000.0 APR: 4.25% Mgmt: SAR 580.00 Brokerage: SAR 490.00" [ref=f2e672]':
+                  - generic [ref=f2e673]:
+                    - generic [ref=f2e674]:
+                      - img "SAR" [ref=f2e675]
+                      - text: 60,000.0
+                    - generic [ref=f2e678]: "APR: 4.25%"
+                    - generic [ref=f2e679]:
+                      - text: "Mgmt:"
+                      - img "SAR" [ref=f2e680]
+                      - text: "580.00"
+                    - generic [ref=f2e683]:
+                      - text: "Brokerage:"
+                      - img "SAR" [ref=f2e684]
+                      - text: "490.00"
+              - row [ref=f2e687]:
+                - cell [ref=f2e688]:
+                  - button [ref=f2e689]
+                - 'cell "PLN-1071 Created: March 11, 2026, 01:00 PM Updated: March 12, 2026, 02:00 PM" [ref=f2e692]':
+                  - generic [ref=f2e693]:
+                    - generic [ref=f2e694]: PLN-1071
+                    - generic [ref=f2e695]: "Created: March 11, 2026, 01:00 PM"
+                    - generic [ref=f2e696]: "Updated: March 12, 2026, 02:00 PM"
+                - cell "Pending" [ref=f2e697]
+                - cell "LOW" [ref=f2e699]
+                - cell "22h left Escalation in 22h 43m" [ref=f2e701]:
+                  - generic [ref=f2e702]:
+                    - generic [ref=f2e703]: 22h left
+                    - generic [ref=f2e706]: Escalation in 22h 43m
+                - cell "93" [ref=f2e707]
+                - cell "Mustafa Barakat Adhi 1074404649 • +966586868658 mustafa.barakat@gmail.com" [ref=f2e711]:
+                  - generic [ref=f2e712]:
+                    - generic [ref=f2e713]: Mustafa Barakat Adhi
+                    - generic [ref=f2e714]:
+                      - generic [ref=f2e715]: "1074404649"
+                      - generic [ref=f2e719]: •
+                      - generic [ref=f2e720]: "+966586868658"
+                    - generic [ref=f2e723]: mustafa.barakat@gmail.com
+                - cell "Buyout Debt Repayment Product منتج سداد الديون عن طريق شراء الأصول" [ref=f2e727]:
+                  - generic [ref=f2e728]:
+                    - generic [ref=f2e729]: Buyout Debt Repayment Product
+                    - generic [ref=f2e730]: منتج سداد الديون عن طريق شراء الأصول
+                - 'cell "SAR 234,732.5 APR: 4.45% Mgmt: SAR 2,190.49 Brokerage: SAR 2,190.49" [ref=f2e731]':
+                  - generic [ref=f2e732]:
+                    - generic [ref=f2e733]:
+                      - img "SAR" [ref=f2e734]
+                      - text: 234,732.5
+                    - generic [ref=f2e737]: "APR: 4.45%"
+                    - generic [ref=f2e738]:
+                      - text: "Mgmt:"
+                      - img "SAR" [ref=f2e739]
+                      - text: 2,190.49
+                    - generic [ref=f2e742]:
+                      - text: "Brokerage:"
+                      - img "SAR" [ref=f2e743]
+                      - text: 2,190.49
+              - row [ref=f2e746]:
+                - cell [ref=f2e747]:
+                  - button [ref=f2e748]
+                - 'cell "PLN-1078 Created: March 04, 2026, 08:00 AM Updated: March 05, 2026, 09:00 AM" [ref=f2e751]':
+                  - generic [ref=f2e752]:
+                    - generic [ref=f2e753]: PLN-1078
+                    - generic [ref=f2e754]: "Created: March 04, 2026, 08:00 AM"
+                    - generic [ref=f2e755]: "Updated: March 05, 2026, 09:00 AM"
+                - cell "Approved" [ref=f2e756]
+                - cell "LOW" [ref=f2e758]
+                - cell "25h left Escalation in 25h 00m" [ref=f2e760]:
+                  - generic [ref=f2e761]:
+                    - generic [ref=f2e762]: 25h left
+                    - generic [ref=f2e765]: Escalation in 25h 00m
+                - cell "95" [ref=f2e766]
+                - cell "Omar Hassan Al-Qahtani 1067772233 • +966544332211 omar.qahtani@example.com" [ref=f2e770]:
+                  - generic [ref=f2e771]:
+                    - generic [ref=f2e772]: Omar Hassan Al-Qahtani
+                    - generic [ref=f2e773]:
+                      - generic [ref=f2e774]: "1067772233"
+                      - generic [ref=f2e778]: •
+                      - generic [ref=f2e779]: "+966544332211"
+                    - generic [ref=f2e782]: omar.qahtani@example.com
+                - cell "Car Finance Product منتج تمويل السيارات" [ref=f2e786]:
+                  - generic [ref=f2e787]:
+                    - generic [ref=f2e788]: Car Finance Product
+                    - generic [ref=f2e789]: منتج تمويل السيارات
+                - 'cell "SAR 110,000.0 APR: 3.75% Mgmt: SAR 1,050.00 Brokerage: SAR 900.00" [ref=f2e790]':
+                  - generic [ref=f2e791]:
+                    - generic [ref=f2e792]:
+                      - img "SAR" [ref=f2e793]
+                      - text: 110,000.0
+                    - generic [ref=f2e796]: "APR: 3.75%"
+                    - generic [ref=f2e797]:
+                      - text: "Mgmt:"
+                      - img "SAR" [ref=f2e798]
+                      - text: 1,050.00
+                    - generic [ref=f2e801]:
+                      - text: "Brokerage:"
+                      - img "SAR" [ref=f2e802]
+                      - text: "900.00"
+              - row [ref=f2e805]:
+                - cell [ref=f2e806]:
+                  - button [ref=f2e807]
+                - 'cell "PLN-1075 Created: March 07, 2026, 09:00 AM Updated: March 08, 2026, 10:15 AM" [ref=f2e810]':
+                  - generic [ref=f2e811]:
+                    - generic [ref=f2e812]: PLN-1075
+                    - generic [ref=f2e813]: "Created: March 07, 2026, 09:00 AM"
+                    - generic [ref=f2e814]: "Updated: March 08, 2026, 10:15 AM"
+                - cell "Completed" [ref=f2e815]
+                - cell "LOW" [ref=f2e817]
+                - cell "30h left Escalation in 30h 00m" [ref=f2e819]:
+                  - generic [ref=f2e820]:
+                    - generic [ref=f2e821]: 30h left
+                    - generic [ref=f2e824]: Escalation in 30h 00m
+                - cell "88" [ref=f2e825]
+                - cell "Noura Abdullah Al-Shammari 1076661122 • +966566554433 noura.shammari@example.com" [ref=f2e829]:
+                  - generic [ref=f2e830]:
+                    - generic [ref=f2e831]: Noura Abdullah Al-Shammari
+                    - generic [ref=f2e832]:
+                      - generic [ref=f2e833]: "1076661122"
+                      - generic [ref=f2e837]: •
+                      - generic [ref=f2e838]: "+966566554433"
+                    - generic [ref=f2e841]: noura.shammari@example.com
+                - cell "Buyout Debt Repayment Product منتج سداد الديون عن طريق شراء الأصول" [ref=f2e845]:
+                  - generic [ref=f2e846]:
+                    - generic [ref=f2e847]: Buyout Debt Repayment Product
+                    - generic [ref=f2e848]: منتج سداد الديون عن طريق شراء الأصول
+                - 'cell "SAR 320,000.0 APR: 4.00% Mgmt: SAR 3,200.00 Brokerage: SAR 2,800.00" [ref=f2e849]':
+                  - generic [ref=f2e850]:
+                    - generic [ref=f2e851]:
+                      - img "SAR" [ref=f2e852]
+                      - text: 320,000.0
+                    - generic [ref=f2e855]: "APR: 4.00%"
+                    - generic [ref=f2e856]:
+                      - text: "Mgmt:"
+                      - img "SAR" [ref=f2e857]
+                      - text: 3,200.00
+                    - generic [ref=f2e860]:
+                      - text: "Brokerage:"
+                      - img "SAR" [ref=f2e861]
+                      - text: 2,800.00
+          - generic [ref=f2e865]:
+            - generic [ref=f2e866]:
+              - generic [ref=f2e867]: Show
+              - generic [ref=f2e868]: "10"
+            - generic [ref=f2e874]:
+              - button [ref=f2e875]
+              - button "1" [ref=f2e878]
+              - button "2" [ref=f2e882]
+              - button "..." [ref=f2e886]
+              - button "49" [ref=f2e890]
+              - button "50" [ref=f2e894]
+              - button [ref=f2e898]
+  - alert [ref=f2e901]

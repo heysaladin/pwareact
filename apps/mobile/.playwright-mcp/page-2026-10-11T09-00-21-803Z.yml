@@ -1,0 +1,79 @@
+- generic [active] [ref=e1]:
+  - iframe [ref=e4]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - generic [ref=f1e5]: 9:41
+        - generic [ref=f1e20]:
+          - button [ref=f1e21] [cursor=pointer]
+          - generic [ref=f1e24]: Car offers
+      - generic [ref=f1e26]:
+        - generic [ref=f1e27]: Find your car
+        - generic [ref=f1e28]:
+          - generic [ref=f1e29]: Change
+          - button [ref=f1e30] [cursor=pointer]
+      - generic [ref=f1e33]:
+        - paragraph [ref=f1e35]:
+          - text: You may be eligible for
+          - generic [ref=f1e36]: 3 Cars
+        - generic [ref=f1e43]:
+          - generic [ref=f1e44]:
+            - img "Spacestar MT" [ref=f1e46]
+            - generic [ref=f1e47]:
+              - generic [ref=f1e48]:
+                - paragraph [ref=f1e49]: Mitsubishi Spacestar MT 2024
+                - generic [ref=f1e50]:
+                  - generic [ref=f1e51]: XLE 2.5L
+                  - generic [ref=f1e52]: ·
+                  - generic [ref=f1e53]: NEW
+                  - generic [ref=f1e54]: ·
+                  - generic [ref=f1e58]: 122,000
+              - button [ref=f1e59] [cursor=pointer]
+            - generic [ref=f1e62]:
+              - generic [ref=f1e63]:
+                - paragraph [ref=f1e64]: Installment from
+                - generic [ref=f1e65]:
+                  - generic [ref=f1e69]: 1,850.00
+                  - generic [ref=f1e70]: /month
+              - button [ref=f1e71] [cursor=pointer]
+              - button "See offers" [ref=f1e74] [cursor=pointer]
+          - generic [ref=f1e75]:
+            - img "Camry" [ref=f1e77]
+            - generic [ref=f1e78]:
+              - generic [ref=f1e79]:
+                - paragraph [ref=f1e80]: Toyota Camry 2024
+                - generic [ref=f1e81]:
+                  - generic [ref=f1e82]: XLE 2.5L
+                  - generic [ref=f1e83]: ·
+                  - generic [ref=f1e84]: NEW
+                  - generic [ref=f1e85]: ·
+                  - generic [ref=f1e89]: 122,000
+              - button [ref=f1e90] [cursor=pointer]
+            - generic [ref=f1e93]:
+              - generic [ref=f1e94]:
+                - paragraph [ref=f1e95]: Installment from
+                - generic [ref=f1e96]:
+                  - generic [ref=f1e100]: 1,850.00
+                  - generic [ref=f1e101]: /month
+              - button [ref=f1e102] [cursor=pointer]
+              - button "See offers" [ref=f1e105] [cursor=pointer]
+          - generic [ref=f1e106]:
+            - img "Camry" [ref=f1e108]
+            - generic [ref=f1e109]:
+              - generic [ref=f1e110]:
+                - paragraph [ref=f1e111]: Toyota Camry 2024
+                - generic [ref=f1e112]:
+                  - generic [ref=f1e113]: XLE 2.5L
+                  - generic [ref=f1e114]: ·
+                  - generic [ref=f1e115]: NEW
+                  - generic [ref=f1e116]: ·
+                  - generic [ref=f1e120]: 122,000
+              - button [ref=f1e121] [cursor=pointer]
+            - generic [ref=f1e124]:
+              - generic [ref=f1e125]:
+                - paragraph [ref=f1e126]: Installment from
+                - generic [ref=f1e127]:
+                  - generic [ref=f1e131]: 1,850.00
+                  - generic [ref=f1e132]: /month
+              - button [ref=f1e133] [cursor=pointer]
+              - button "See offers" [ref=f1e136] [cursor=pointer]
+  - alert [ref=e5]

@@ -1,0 +1,33 @@
+- generic [active] [ref=e1]:
+  - iframe [ref=e4]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e4]: 9:41
+      - generic [ref=f1e19]:
+        - button [ref=f1e20] [cursor=pointer]
+        - heading "Vehicle Details" [level=1] [ref=f1e23]
+      - generic [ref=f1e24]:
+        - generic [ref=f1e25]:
+          - generic [ref=f1e26]: Is this a new car?
+          - generic [ref=f1e27]:
+            - button "Yes, New Car" [ref=f1e28] [cursor=pointer]
+            - button "No, Used Car" [ref=f1e29] [cursor=pointer]
+        - generic [ref=f1e30]:
+          - generic [ref=f1e31]: Type of car *
+          - button "Select type" [ref=f1e32] [cursor=pointer]
+        - generic [ref=f1e36]:
+          - generic [ref=f1e37]: Brand *
+          - button "Select brand" [ref=f1e38] [cursor=pointer]
+        - generic [ref=f1e42]:
+          - generic [ref=f1e43]: Model *
+          - button "Select model" [ref=f1e44] [cursor=pointer]
+        - generic [ref=f1e48]:
+          - generic [ref=f1e49]: Year *
+          - button "Select year" [ref=f1e50] [cursor=pointer]
+        - generic [ref=f1e54]:
+          - generic [ref=f1e55]: Trim (Optional)
+          - button "Select trim" [ref=f1e56] [cursor=pointer]
+        - generic [ref=f1e60]:
+          - generic [ref=f1e61]: Vehicle Price *
+          - textbox "0" [ref=f1e66]
+      - button "Continue" [ref=f1e68] [cursor=pointer]
+  - alert [ref=e5]

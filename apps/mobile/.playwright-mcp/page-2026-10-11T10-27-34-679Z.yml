@@ -1,0 +1,32 @@
+- generic [active] [ref=f2e1]:
+  - iframe [ref=f2e4]:
+    - generic [ref=f3e3]:
+      - generic [ref=f3e4]:
+        - generic [ref=f3e5]: 9:41
+        - generic [ref=f3e21]:
+          - generic [ref=f3e22]:
+            - generic [ref=f3e23]: 99,999
+            - img "User" [ref=f3e25]
+          - img "Tamawal" [ref=f3e34]
+          - generic [ref=f3e35]:
+            - button "English" [ref=f3e36] [cursor=pointer]
+            - generic [ref=f3e37]: 99+
+        - generic [ref=f3e41]:
+          - generic [ref=f3e42] [cursor=pointer]:
+            - img "قرض العقار" [ref=f3e47]
+            - paragraph [ref=f3e48]: قرض العقار
+          - generic [ref=f3e49] [cursor=pointer]:
+            - img "قرض شخصي" [ref=f3e54]
+            - paragraph [ref=f3e55]: قرض شخصي
+          - generic [ref=f3e56]:
+            - img "قرض السيارة" [ref=f3e61]
+            - paragraph [ref=f3e62]: قرض السيارة
+          - generic [ref=f3e63] [cursor=pointer]:
+            - img "قرض البطاقات" [ref=f3e68]
+            - paragraph [ref=f3e69]: قرض البطاقات
+      - generic [ref=f3e71]:
+        - heading "اكتشف المنتجات المحتملة" [level=2] [ref=f3e72]
+        - paragraph [ref=f3e73]: ابدأ باكتشاف المنتجات المحتملة التي تناسب احتياجاتك وظروفك من تمول
+        - button "ابدأ الاكتشاف" [ref=f3e74] [cursor=pointer]
+      - button "بحث" [ref=f3e76] [cursor=pointer]
+  - alert [ref=f2e5]

@@ -1,0 +1,117 @@
+- generic [active] [ref=e1]:
+  - iframe [ref=e4]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - generic [ref=f1e5]: 9:41
+        - generic [ref=f1e20]:
+          - button [ref=f1e21] [cursor=pointer]
+          - generic [ref=f1e24]: Tamawal offers
+          - button [ref=f1e25] [cursor=pointer]
+        - generic [ref=f1e30]: Register interest offers
+      - generic [ref=f1e36]:
+        - generic [ref=f1e37]: Preliminary search
+        - button "Change" [ref=f1e38] [cursor=pointer]
+      - generic [ref=f1e43]:
+        - generic [ref=f1e44]:
+          - paragraph [ref=f1e45]: You may be eligible for 6 of 6 Products for Personal loans
+          - generic [ref=f1e46]:
+            - button [ref=f1e47] [cursor=pointer]
+            - button [ref=f1e50] [cursor=pointer]
+        - generic [ref=f1e53]:
+          - generic [ref=f1e54]:
+            - generic [ref=f1e55]:
+              - paragraph [ref=f1e56]: New Car Loan
+              - button [ref=f1e57] [cursor=pointer]
+            - generic [ref=f1e60]:
+              - generic [ref=f1e61]:
+                - generic [ref=f1e62]: BA
+                - generic [ref=f1e64]: Bank AlBilad
+              - generic [ref=f1e65]:
+                - generic [ref=f1e66]: APR from
+                - generic [ref=f1e71]: 3.49%
+            - generic [ref=f1e72]:
+              - generic [ref=f1e73]:
+                - paragraph [ref=f1e74]: Loan amount up to
+                - generic [ref=f1e75]: 150,000
+              - generic [ref=f1e80]:
+                - paragraph [ref=f1e81]: Loan period for
+                - generic [ref=f1e82]: 60 month
+            - generic [ref=f1e83]:
+              - generic [ref=f1e84]: "0.0"
+              - button "Tamawal" [ref=f1e98] [cursor=pointer]
+            - generic [ref=f1e99]:
+              - button "Compare" [ref=f1e100] [cursor=pointer]
+              - button [ref=f1e105] [cursor=pointer]
+          - generic [ref=f1e108]:
+            - generic [ref=f1e109]:
+              - paragraph [ref=f1e110]: Spacestar MT Diesel Loan
+              - button [ref=f1e111] [cursor=pointer]
+            - generic [ref=f1e114]:
+              - generic [ref=f1e115]:
+                - generic [ref=f1e116]: BA
+                - generic [ref=f1e118]: Bank AlBilad
+              - generic [ref=f1e119]:
+                - generic [ref=f1e120]: APR from
+                - generic [ref=f1e125]: 3.99%
+            - generic [ref=f1e126]:
+              - generic [ref=f1e127]:
+                - paragraph [ref=f1e128]: Loan amount up to
+                - generic [ref=f1e129]: 99,999,999.99
+              - generic [ref=f1e134]:
+                - paragraph [ref=f1e135]: Loan period for
+                - generic [ref=f1e136]: 999 month
+            - generic [ref=f1e137]:
+              - generic [ref=f1e138]: "0.0"
+              - button "Tamawal" [ref=f1e152] [cursor=pointer]
+            - generic [ref=f1e153]:
+              - button "Compare" [ref=f1e154] [cursor=pointer]
+              - button [ref=f1e159] [cursor=pointer]
+          - generic [ref=f1e162]:
+            - generic [ref=f1e163]:
+              - paragraph [ref=f1e164]: Microfinance for Employee & their Family Daily Needs
+              - button [ref=f1e165] [cursor=pointer]
+            - generic [ref=f1e168]:
+              - generic [ref=f1e169]:
+                - generic [ref=f1e170]: BA
+                - generic [ref=f1e172]: Bank AlBilad
+              - generic [ref=f1e173]:
+                - generic [ref=f1e174]: APR from
+                - generic [ref=f1e179]: 99.99%
+            - generic [ref=f1e180]:
+              - generic [ref=f1e181]:
+                - paragraph [ref=f1e182]: Loan amount up to
+                - generic [ref=f1e183]: 99,999,999.99
+              - generic [ref=f1e188]:
+                - paragraph [ref=f1e189]: Loan period for
+                - generic [ref=f1e190]: 999 month
+            - generic [ref=f1e191]:
+              - generic [ref=f1e192]: "0.0"
+              - button "Tamawal" [ref=f1e206] [cursor=pointer]
+            - generic [ref=f1e207]:
+              - button "Compare" [ref=f1e208] [cursor=pointer]
+              - button [ref=f1e213] [cursor=pointer]
+          - generic [ref=f1e216]:
+            - generic [ref=f1e217]:
+              - paragraph [ref=f1e218]: Car Murabaha Finance
+              - button [ref=f1e219] [cursor=pointer]
+            - generic [ref=f1e222]:
+              - generic [ref=f1e223]:
+                - generic [ref=f1e224]: AR
+                - generic [ref=f1e226]: Al Rajhi Bank
+              - generic [ref=f1e227]:
+                - generic [ref=f1e228]: APR from
+                - generic [ref=f1e233]: 2.99%
+            - generic [ref=f1e234]:
+              - generic [ref=f1e235]:
+                - paragraph [ref=f1e236]: Loan amount up to
+                - generic [ref=f1e237]: 200,000
+              - generic [ref=f1e242]:
+                - paragraph [ref=f1e243]: Loan period for
+                - generic [ref=f1e244]: 84 month
+            - generic [ref=f1e245]:
+              - generic [ref=f1e246]: "4.5"
+              - button "Tamawal" [ref=f1e260] [cursor=pointer]
+            - generic [ref=f1e261]:
+              - button "Compare" [ref=f1e262] [cursor=pointer]
+              - button [ref=f1e267] [cursor=pointer]
+  - alert [ref=e5]

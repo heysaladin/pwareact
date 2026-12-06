@@ -1,0 +1,62 @@
+- generic [active] [ref=f4e1]:
+  - iframe [ref=f4e4]:
+    - generic [ref=f5e3]:
+      - generic [ref=f5e4]:
+        - generic [ref=f5e5]: 9:41
+        - generic [ref=f5e21]:
+          - generic [ref=f5e22]:
+            - img "User" [ref=f5e24]
+            - generic [ref=f5e33]: 99,999
+          - img "Tamawal" [ref=f5e34]
+          - generic [ref=f5e35]:
+            - button "عربي" [ref=f5e36] [cursor=pointer]
+            - generic [ref=f5e37]: 99+
+        - generic [ref=f5e41]:
+          - generic [ref=f5e42]:
+            - img "تمويل عقاري" [ref=f5e47]
+            - paragraph [ref=f5e48]: تمويل عقاري
+          - generic [ref=f5e49]:
+            - img "تمويل شخصي" [ref=f5e54]
+            - paragraph [ref=f5e55]: تمويل شخصي
+          - generic [ref=f5e56]:
+            - img "تمويل سيارات" [ref=f5e61]
+            - paragraph [ref=f5e62]: تمويل سيارات
+      - generic [ref=f5e63]:
+        - generic [ref=f5e64]:
+          - button "تموّل الآن" [ref=f5e65] [cursor=pointer]
+          - button "الاهتمام" [ref=f5e66] [cursor=pointer]
+          - button "المفضلة" [ref=f5e67] [cursor=pointer]
+          - button "الحفظ" [ref=f5e68] [cursor=pointer]
+          - button "التأهيل" [ref=f5e69] [cursor=pointer]
+        - generic [ref=f5e71]:
+          - generic [ref=f5e73]:
+            - paragraph [ref=f5e74]: تمويل أصغر لتلبية احتياجات الموظفين ...
+            - img [ref=f5e77]:
+              - generic [ref=f5e80]: Bank AlBilad
+          - generic [ref=f5e84]:
+            - generic [ref=f5e85]:
+              - paragraph [ref=f5e86]: قسط شهري من
+              - generic [ref=f5e87]: 99,999.99
+            - generic [ref=f5e91]:
+              - paragraph [ref=f5e92]: معدل سنوي (APR) من
+              - generic [ref=f5e93]:
+                - img [ref=f5e94]:
+                  - generic [ref=f5e96]: i
+                - generic [ref=f5e97]: "%99.99"
+          - generic [ref=f5e98]:
+            - generic [ref=f5e99]: وفرت
+            - generic [ref=f5e100]:
+              - generic [ref=f5e101]: 9,999.99
+              - generic [ref=f5e103]: "-86%"
+          - generic [ref=f5e105]:
+            - generic [ref=f5e106]: "5.0"
+            - generic [ref=f5e110]:
+              - button [ref=f5e111] [cursor=pointer]
+              - button "تفاصيل" [ref=f5e114] [cursor=pointer]
+      - generic [ref=f5e118]:
+        - button "المجلدات" [ref=f5e119] [cursor=pointer]
+        - button "التذاكر" [ref=f5e122] [cursor=pointer]
+        - button "بحث" [ref=f5e125] [cursor=pointer]
+        - button "المستندات" [ref=f5e129] [cursor=pointer]
+        - button "الرئيسية" [ref=f5e132] [cursor=pointer]
+  - alert [ref=f4e5]

@@ -1,0 +1,98 @@
+- generic [ref=f2e1]:
+  - iframe [active] [ref=f2e4]:
+    - generic [ref=f3e3]:
+      - generic [ref=f3e4]:
+        - generic [ref=f3e5]: 9:41
+        - generic [ref=f3e20]:
+          - generic [ref=f3e21]: تفاصيل السيارة
+          - button [ref=f3e22] [cursor=pointer]
+      - generic [ref=f3e23]:
+        - img "Foxtron Model B" [ref=f3e26]
+        - generic [ref=f3e27]:
+          - button [ref=f3e28] [cursor=pointer]
+          - button [ref=f3e29] [cursor=pointer]
+          - button [ref=f3e30] [cursor=pointer]
+          - button [ref=f3e31] [cursor=pointer]
+        - generic [ref=f3e32]:
+          - generic [ref=f3e33]:
+            - generic [ref=f3e34]: CEER
+            - generic [ref=f3e35]: .
+            - generic [ref=f3e36]: "2026"
+          - paragraph [ref=f3e37]: Foxtron Model B
+          - generic [ref=f3e38]:
+            - generic [ref=f3e39]: سعر السيارة
+            - generic [ref=f3e40]:
+              - img "SAR" [ref=f3e41]
+              - text: 69,900
+        - generic [ref=f3e44]:
+          - generic [ref=f3e45]: 5 مقاعد
+          - generic [ref=f3e47]: تلقائي
+          - generic [ref=f3e49]: كهربائي
+          - generic [ref=f3e51]: سيارة سيدان
+        - generic [ref=f3e57]:
+          - generic [ref=f3e58]: (275)
+          - generic [ref=f3e59]: رمادي
+        - generic [ref=f3e61]:
+          - generic [ref=f3e62]:
+            - generic [ref=f3e63]:
+              - generic [ref=f3e64]:
+                - generic [ref=f3e65]: معدل سنوي(APR) من
+                - button [ref=f3e66] [cursor=pointer]
+              - generic [ref=f3e67]: 99.99%
+            - generic [ref=f3e68]:
+              - generic [ref=f3e69]: مبلغ القرض يصل إلى
+              - generic [ref=f3e70]:
+                - img "SAR" [ref=f3e71]
+                - generic [ref=f3e74]: 99,999,999.99
+          - generic [ref=f3e75]: مرتكز على دفعة أولى بنسبة 10% و60 شهراً
+        - generic [ref=f3e77]:
+          - button "عروض (5)" [ref=f3e78] [cursor=pointer]
+          - button "تفاصيل السيارة" [active] [ref=f3e79] [cursor=pointer]
+        - generic [ref=f3e277]:
+          - paragraph [ref=f3e279]: تُعد "فوكسترون موديل بي" (Foxtron Model B) سيارة سيدان مدمجة كهربائية بالكامل، صممتها شركة "بينينفارينا" (Pininfarina) وبُنيت على منصة "إم آي إتش" (MIH) الخاصة بشركة "فوكسترون". وتعتمد السيارة على بطارية ليثيوم فوسفات الحديد (LFP) بسعة 57.7 كيلوواط/ساعة، تمنح طراز المحرك الواحد مدى يصل إلى 516 كيلومتراً، بينما يولد طراز المحركين المزود بنظام الدفع الكلي (AWD) قوة تصل إلى 400 حصان، ويتمكن من التسارع من 0 إلى 100 كم/ساعة في غضون 3.9 ثانية.
+          - generic [ref=f3e280]:
+            - paragraph [ref=f3e281]: تحديد
+            - generic [ref=f3e282]:
+              - generic [ref=f3e283]:
+                - generic [ref=f3e284]: 1.2L 4-Cylinder Diesel
+                - generic [ref=f3e285]: محرك
+              - generic [ref=f3e286]:
+                - generic [ref=f3e287]: يدوي 5-Speed
+                - generic [ref=f3e288]: الانتقال
+              - generic [ref=f3e289]:
+                - generic [ref=f3e290]: 18.5 km/L
+                - generic [ref=f3e291]: كفاءة استهلاك الوقود
+              - generic [ref=f3e292]:
+                - generic [ref=f3e293]: 5 الركاب
+                - generic [ref=f3e294]: المقاعد
+              - generic [ref=f3e295]:
+                - generic [ref=f3e296]: 5 Years / 100,000 km
+                - generic [ref=f3e297]: ضمان
+          - generic [ref=f3e298]:
+            - button "سمات" [ref=f3e299] [cursor=pointer]
+            - generic [ref=f3e303]:
+              - paragraph [ref=f3e304]: هذه هي المواصفات المعتمدة من الشركة المصنعة لهذا الطراز؛ يرجى التحقق من التفاصيل عند معاينة المركبة. لا تتضمن القائمة أدناه أي خيارات إضافية تمت إضافتها إلى المركبة أو أي تعديلات أُجريت عليها.
+              - paragraph [ref=f3e305]: آخر
+              - paragraph [ref=f3e307]: عجلات من السبائك الخفيفة مقاس 45.7 سم (18 بوصة) بتصميم خماسي الأذرع المزدوجة
+              - paragraph [ref=f3e312]: دعم قطني رباعي الاتجاهات
+              - paragraph [ref=f3e317]: 7G-DCT
+              - paragraph [ref=f3e322]: نظام المساعدة النشط في الكبح
+              - paragraph [ref=f3e327]: نظام المساعدة النشط في الركن مع خاصية PARKTRONIC
+          - button "ضمان" [ref=f3e332] [cursor=pointer]
+          - button "مواصفة" [ref=f3e337] [cursor=pointer]
+          - generic [ref=f3e341]:
+            - generic [ref=f3e342]: مُكَمِّلات
+            - generic [ref=f3e344]:
+              - button [ref=f3e345] [cursor=pointer]
+              - generic [ref=f3e346]: لم يتم اختيار أي شيء
+            - generic [ref=f3e347]:
+              - generic [ref=f3e348]: "#4413 - #3,178.94"
+              - generic [ref=f3e349]: ·
+              - generic [ref=f3e350]: يتوفر 20
+          - generic [ref=f3e352]:
+            - paragraph [ref=f3e353]: متوفر لدى الوكلاء
+            - generic [ref=f3e354]:
+              - button [ref=f3e355] [cursor=pointer]
+              - button [ref=f3e356] [cursor=pointer]
+          - button "عرض العروض (5)" [ref=f3e358] [cursor=pointer]
+  - alert [ref=f2e5]: Tamawal

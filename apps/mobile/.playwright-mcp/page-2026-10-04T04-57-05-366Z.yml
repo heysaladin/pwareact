@@ -1,0 +1,62 @@
+- generic [active] [ref=f6e1]:
+  - iframe [ref=f6e4]:
+    - generic [ref=f7e3]:
+      - generic [ref=f7e4]:
+        - generic [ref=f7e5]: 9:41
+        - generic [ref=f7e21]:
+          - generic [ref=f7e22]:
+            - img "User" [ref=f7e24]
+            - generic [ref=f7e33]: 99,999
+          - img "Tamawal" [ref=f7e34]
+          - generic [ref=f7e35]:
+            - button "عربي" [ref=f7e36] [cursor=pointer]
+            - generic [ref=f7e37]: 99+
+        - generic [ref=f7e41]:
+          - generic [ref=f7e42] [cursor=pointer]:
+            - img "تمويل عقاري" [ref=f7e47]
+            - paragraph [ref=f7e48]: تمويل عقاري
+          - generic [ref=f7e49]:
+            - img "تمويل شخصي" [ref=f7e54]
+            - paragraph [ref=f7e55]: تمويل شخصي
+          - generic [ref=f7e56] [cursor=pointer]:
+            - img "تمويل سيارات" [ref=f7e61]
+            - paragraph [ref=f7e62]: تمويل سيارات
+      - generic [ref=f7e63]:
+        - generic [ref=f7e64]:
+          - button "تموّل الآن" [ref=f7e65] [cursor=pointer]
+          - button "الاهتمام" [ref=f7e66] [cursor=pointer]
+          - button "المفضلة" [ref=f7e67] [cursor=pointer]
+          - button "الحفظ" [ref=f7e68] [cursor=pointer]
+          - button "التأهيل" [ref=f7e69] [cursor=pointer]
+        - generic [ref=f7e71]:
+          - generic [ref=f7e73]:
+            - paragraph [ref=f7e74]: تمويل أصغر لتلبية احتياجات الموظفين ...
+            - img [ref=f7e77]:
+              - generic [ref=f7e80]: Bank AlBilad
+          - generic [ref=f7e84]:
+            - generic [ref=f7e85]:
+              - paragraph [ref=f7e86]: قسط شهري من
+              - generic [ref=f7e87]: 99,999.99
+            - generic [ref=f7e91]:
+              - paragraph [ref=f7e92]: معدل سنوي (APR) من
+              - generic [ref=f7e93]:
+                - img [ref=f7e94]:
+                  - generic [ref=f7e96]: i
+                - generic [ref=f7e97]: "%99.99"
+          - generic [ref=f7e98]:
+            - generic [ref=f7e99]: وفرت
+            - generic [ref=f7e100]:
+              - generic [ref=f7e101]: 9,999.99
+              - generic [ref=f7e103]: "-86%"
+          - generic [ref=f7e105]:
+            - generic [ref=f7e106]: "5.0"
+            - generic [ref=f7e110]:
+              - button [ref=f7e111] [cursor=pointer]
+              - button "تفاصيل" [ref=f7e114] [cursor=pointer]
+      - generic [ref=f7e118]:
+        - button "المجلدات" [ref=f7e119] [cursor=pointer]
+        - button "التذاكر" [ref=f7e122] [cursor=pointer]
+        - button "بحث" [ref=f7e125] [cursor=pointer]
+        - button "المستندات" [ref=f7e129] [cursor=pointer]
+        - button "الرئيسية" [ref=f7e132] [cursor=pointer]
+  - alert [ref=f6e5]

@@ -1,0 +1,65 @@
+- generic [active] [ref=f5e1]:
+  - iframe [ref=f5e4]:
+    - generic [ref=f6e3]:
+      - generic [ref=f6e4]:
+        - generic [ref=f6e5]: 9:41
+        - generic [ref=f6e21]:
+          - generic [ref=f6e22]:
+            - img "User" [ref=f6e24]
+            - generic [ref=f6e33]: 99,999
+          - img "Tamawal" [ref=f6e34]
+          - generic [ref=f6e35]:
+            - button "عربي" [ref=f6e36] [cursor=pointer]
+            - generic [ref=f6e37]: 99+
+        - generic [ref=f6e41]:
+          - generic [ref=f6e42] [cursor=pointer]:
+            - img "تمويل عقاري" [ref=f6e47]
+            - paragraph [ref=f6e48]: تمويل عقاري
+          - generic [ref=f6e49]:
+            - img "تمويل شخصي" [ref=f6e54]
+            - paragraph [ref=f6e55]: تمويل شخصي
+          - generic [ref=f6e56] [cursor=pointer]:
+            - img "تمويل سيارات" [ref=f6e61]
+            - paragraph [ref=f6e62]: تمويل سيارات
+          - generic [ref=f6e63] [cursor=pointer]:
+            - img "تمويل بطاقات" [ref=f6e68]
+            - paragraph [ref=f6e69]: تمويل بطاقات
+      - generic [ref=f6e70]:
+        - generic [ref=f6e71]:
+          - button "تموّل الآن" [ref=f6e72] [cursor=pointer]
+          - button "الاهتمام" [ref=f6e73] [cursor=pointer]
+          - button "المفضلة" [ref=f6e74] [cursor=pointer]
+          - button "الحفظ" [ref=f6e75] [cursor=pointer]
+          - button "التأهيل" [ref=f6e76] [cursor=pointer]
+        - generic [ref=f6e78]:
+          - generic [ref=f6e80]:
+            - paragraph [ref=f6e81]: تمويل أصغر لتلبية احتياجات الموظفين ...
+            - img [ref=f6e84]:
+              - generic [ref=f6e87]: Bank AlBilad
+          - generic [ref=f6e91]:
+            - generic [ref=f6e92]:
+              - paragraph [ref=f6e93]: قسط شهري من
+              - generic [ref=f6e94]: 99,999.99
+            - generic [ref=f6e98]:
+              - paragraph [ref=f6e99]: معدل سنوي (APR) من
+              - generic [ref=f6e100]:
+                - img [ref=f6e101]:
+                  - generic [ref=f6e103]: i
+                - generic [ref=f6e104]: "%99.99"
+          - generic [ref=f6e105]:
+            - generic [ref=f6e106]: وفرت
+            - generic [ref=f6e107]:
+              - generic [ref=f6e108]: 9,999.99
+              - generic [ref=f6e110]: "-86%"
+          - generic [ref=f6e112]:
+            - generic [ref=f6e113]: "5.0"
+            - generic [ref=f6e117]:
+              - button [ref=f6e118] [cursor=pointer]
+              - button "تفاصيل" [ref=f6e121] [cursor=pointer]
+      - generic [ref=f6e125]:
+        - button "المجلدات" [ref=f6e126] [cursor=pointer]
+        - button "التذاكر" [ref=f6e129] [cursor=pointer]
+        - button "بحث" [ref=f6e132] [cursor=pointer]
+        - button "المستندات" [ref=f6e136] [cursor=pointer]
+        - button "الرئيسية" [ref=f6e139] [cursor=pointer]
+  - alert [ref=f5e5]

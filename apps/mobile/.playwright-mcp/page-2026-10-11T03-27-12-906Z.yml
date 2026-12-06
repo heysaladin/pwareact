@@ -1,0 +1,27 @@
+- generic [ref=f3e1]:
+  - iframe [active] [ref=f3e4]:
+    - generic [ref=f4e95]:
+      - generic [ref=f4e96]: 9:41
+      - generic [ref=f4e116]:
+        - heading "Find your best loan" [level=2] [ref=f4e117]
+        - generic [ref=f4e118]:
+          - generic [ref=f4e119]: Salary *
+          - generic [ref=f4e120]:
+            - textbox "0" [ref=f4e123]: 12,000
+            - generic [ref=f4e124]: Monthly
+        - generic [ref=f4e125]:
+          - generic [ref=f4e126]: Do you have active loans? *
+          - generic [ref=f4e127]:
+            - button "Yes" [ref=f4e128] [cursor=pointer]
+            - button "No" [ref=f4e129] [cursor=pointer]
+        - generic [ref=f4e130]:
+          - paragraph [ref=f4e131]: You may be eligible to take a loan up to
+          - generic [ref=f4e132]: 183,552
+          - paragraph [ref=f4e136]:
+            - text: for
+            - strong [ref=f4e137]: 60 Months
+        - button "Tamawal" [ref=f4e138] [cursor=pointer]
+      - generic [ref=f4e139]:
+        - button [ref=f4e140] [cursor=pointer]
+        - paragraph [ref=f4e143]: Search
+  - alert [ref=f3e5]
