@@ -1,12 +1,21 @@
+'use client';
 import Link from 'next/link';
+import TamawalCeerShell from '../../_components/TamawalCeerShell';
 
 // Generated from Figma node 261:72452 (B-2)
 export default function RiCompareOffers() {
   return (
     <div data-n="B-2" style={{width:1440,minHeight:960,position:"relative",backgroundColor:"#3E4551",display:"flex",gap:16,justifyContent:"flex-end",alignItems:"flex-start",boxSizing:"border-box"}}>
-      <div data-n="OVERLAY" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",boxSizing:"border-box"}}>
-        <Link href="/tamawal-ceer/register-interest/02-reservation-paid" style={{display:"contents"}}><img alt="" data-n="Header" src="/tamawal-ceer/svg/261-72454.svg" style={{width:65,height:65,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} /></Link>
-        <div data-n="Tamawal flow" style={{width:1080,alignSelf:"stretch",flexShrink:0,position:"relative",backgroundColor:"#07141A",border:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",flexDirection:"column",alignItems:"flex-start"}}>
+      <TamawalCeerShell closeIconSrc="/tamawal-ceer/svg/261-72454.svg" backHref="/tamawal-ceer/register-interest/02-reservation-paid" stretch={true}>
+          <RiCompareOffersContent />
+      </TamawalCeerShell>
+    </div>
+  );
+}
+
+export function RiCompareOffersContent({ onBack, onRegisterInterest }: { onBack?: () => void; onRegisterInterest?: () => void }) {
+  return (
+    <>
           <div data-n="Header" style={{width:1078,marginLeft:1,flexShrink:0,position:"relative",borderBottom:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",gap:32,alignItems:"center",padding:"16px 20px 16px 20px"}}>
             <img alt="" data-n="Tamawal logo" src="/tamawal-ceer/svg/261-72464.svg" style={{flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
             <div data-n="Frame 427322800" style={{flex:"1 0 0",minWidth:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"center",boxSizing:"border-box"}}>
@@ -67,7 +76,7 @@ export default function RiCompareOffers() {
                     </div>
                   </div>
                 </div>
-                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"relative",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
+                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"sticky",bottom:0,backgroundColor:"#07141A",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
                   <div data-n="Frame" style={{width:240,flexShrink:0,position:"relative",display:"flex",alignItems:"center",padding:"10px 16px 10px 16px",boxSizing:"border-box"}}>
                     <p data-n="APR (fixed)" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>APR (fixed)</p>
                   </div>
@@ -84,7 +93,7 @@ export default function RiCompareOffers() {
                     <p data-n="5.59%" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>5.59%</p>
                   </div>
                 </div>
-                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"relative",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
+                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"sticky",bottom:0,backgroundColor:"#07141A",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
                   <div data-n="Frame" style={{width:240,flexShrink:0,position:"relative",display:"flex",alignItems:"center",padding:"10px 16px 10px 16px",boxSizing:"border-box"}}>
                     <p data-n="Monthly payment" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Monthly payment</p>
                   </div>
@@ -101,7 +110,7 @@ export default function RiCompareOffers() {
                     <p data-n="⃁ 3,712" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:16,lineHeight:"22px",color:"#DADADA",whiteSpace:"nowrap"}}>⃁ 3,712</p>
                   </div>
                 </div>
-                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"relative",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
+                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"sticky",bottom:0,backgroundColor:"#07141A",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
                   <div data-n="Frame" style={{width:240,flexShrink:0,position:"relative",display:"flex",alignItems:"center",padding:"10px 16px 10px 16px",boxSizing:"border-box"}}>
                     <p data-n="Total payable" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Total payable</p>
                   </div>
@@ -118,7 +127,7 @@ export default function RiCompareOffers() {
                     <p data-n="⃁ 222,720" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>⃁ 222,720</p>
                   </div>
                 </div>
-                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"relative",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
+                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"sticky",bottom:0,backgroundColor:"#07141A",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
                   <div data-n="Frame" style={{width:240,flexShrink:0,position:"relative",display:"flex",alignItems:"center",padding:"10px 16px 10px 16px",boxSizing:"border-box"}}>
                     <p data-n="Amount to finance" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Amount to finance</p>
                   </div>
@@ -135,7 +144,7 @@ export default function RiCompareOffers() {
                     <p data-n="⃁ 183,000" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>⃁ 183,000</p>
                   </div>
                 </div>
-                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"relative",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
+                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"sticky",bottom:0,backgroundColor:"#07141A",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
                   <div data-n="Frame" style={{width:240,flexShrink:0,position:"relative",display:"flex",alignItems:"center",padding:"10px 16px 10px 16px",boxSizing:"border-box"}}>
                     <p data-n="Tenure" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Tenure</p>
                   </div>
@@ -152,7 +161,7 @@ export default function RiCompareOffers() {
                     <p data-n="60 months" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>60 months</p>
                   </div>
                 </div>
-                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"relative",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
+                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"sticky",bottom:0,backgroundColor:"#07141A",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
                   <div data-n="Frame" style={{width:240,flexShrink:0,position:"relative",display:"flex",alignItems:"center",padding:"10px 16px 10px 16px",boxSizing:"border-box"}}>
                     <p data-n="Processing fee" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Processing fee</p>
                   </div>
@@ -169,7 +178,7 @@ export default function RiCompareOffers() {
                     <p data-n="⃁ 0" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>⃁ 0</p>
                   </div>
                 </div>
-                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"relative",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
+                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"sticky",bottom:0,backgroundColor:"#07141A",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
                   <div data-n="Frame" style={{width:240,flexShrink:0,position:"relative",display:"flex",alignItems:"center",padding:"10px 16px 10px 16px",boxSizing:"border-box"}}>
                     <p data-n="Early settlement" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Early settlement</p>
                   </div>
@@ -198,7 +207,7 @@ export default function RiCompareOffers() {
                     </div>
                   </div>
                 </div>
-                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"relative",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
+                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"sticky",bottom:0,backgroundColor:"#07141A",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
                   <div data-n="Frame" style={{width:240,flexShrink:0,position:"relative",display:"flex",alignItems:"center",padding:"10px 16px 10px 16px",boxSizing:"border-box"}}>
                     <p data-n="Free comprehensive insurance" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Free comprehensive insurance</p>
                   </div>
@@ -227,7 +236,7 @@ export default function RiCompareOffers() {
                     </div>
                   </div>
                 </div>
-                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"relative",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
+                <div data-n="Frame" style={{width:1010,marginLeft:1,flexShrink:0,position:"sticky",bottom:0,backgroundColor:"#07141A",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",alignItems:"center"}}>
                   <div data-n="Frame" style={{width:240,flexShrink:0,position:"relative",display:"flex",alignItems:"center",padding:"10px 16px 10px 16px",boxSizing:"border-box"}}>
                     <p data-n="Customer rating" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Customer rating</p>
                   </div>
@@ -258,40 +267,70 @@ export default function RiCompareOffers() {
                 </div>
               </div>
             </div>
-            <div data-n="Footer" style={{width:1076,marginLeft:1,flexShrink:0,position:"relative",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",justifyContent:"space-between",alignItems:"center",padding:"16px 32px 16px 32px"}}>
+            <div data-n="Footer" style={{width:1076,marginLeft:1,flexShrink:0,position:"sticky",bottom:0,backgroundColor:"#07141A",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",justifyContent:"space-between",alignItems:"center",padding:"16px 32px 16px 32px"}}>
               <p data-n="Back to offers" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Back to offers</p>
               <div data-n="Frame" style={{flexShrink:0,position:"relative",display:"flex",gap:12,alignItems:"center",boxSizing:"border-box"}}>
-                <Link href="/tamawal-ceer/register-interest/04-indicative-offers" data-n="Save comparison" style={{textDecoration:"none",cursor:"pointer",width:220,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
-                  <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:220,height:52}}>
-                    <div data-n="piece" style={{position:"absolute",left:10,top:0,width:200,height:52,backgroundColor:"#DADADA"}} />
-                    <div data-n="piece" style={{position:"absolute",left:0,top:10,width:10,height:42,backgroundColor:"#DADADA"}} />
-                    <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-72711-32-1563.svg" style={{position:"absolute",left:0,top:0,width:10,height:10,display:"block",maxWidth:"none"}} />
-                    <div data-n="piece" style={{position:"absolute",left:210,top:0,width:10,height:42,backgroundColor:"#DADADA"}} />
-                    <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-72711-32-1565.svg" style={{position:"absolute",left:210,top:42,width:10,height:10,display:"block",maxWidth:"none"}} />
-                  </div>
-                  <img alt="" data-n="Arrow-Left" src="/tamawal-ceer/svg/I261-72711-260-113107.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                  <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
-                    <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Back to offers</p>
-                  </div>
-                </Link>
-                <Link href="/tamawal-ceer/register-interest/05-register-interest" data-n="Create order" style={{textDecoration:"none",cursor:"pointer",width:253,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
-                  <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:253,height:52}}>
-                    <div data-n="piece" style={{position:"absolute",left:10,top:0,width:233,height:52,backgroundColor:"#DADADA"}} />
-                    <div data-n="piece" style={{position:"absolute",left:0,top:10,width:10,height:42,backgroundColor:"#DADADA"}} />
-                    <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-72712-32-1563.svg" style={{position:"absolute",left:0,top:0,width:10,height:10,display:"block",maxWidth:"none"}} />
-                    <div data-n="piece" style={{position:"absolute",left:243,top:0,width:10,height:42,backgroundColor:"#DADADA"}} />
-                    <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-72712-32-1565.svg" style={{position:"absolute",left:243,top:42,width:10,height:10,display:"block",maxWidth:"none"}} />
-                  </div>
-                  <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
-                    <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Register interest</p>
-                  </div>
-                  <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I261-72712-32-1558.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                </Link>
+                {onBack ? (
+                  <a data-n="Save comparison" onClick={onBack} style={{textDecoration:"none",cursor:"pointer",width:220,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
+                    <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:220,height:52}}>
+                      <div data-n="piece" style={{position:"absolute",left:10,top:0,width:200,height:52,backgroundColor:"#DADADA"}} />
+                      <div data-n="piece" style={{position:"absolute",left:0,top:10,width:10,height:42,backgroundColor:"#DADADA"}} />
+                      <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-72711-32-1563.svg" style={{position:"absolute",left:0,top:0,width:10,height:10,display:"block",maxWidth:"none"}} />
+                      <div data-n="piece" style={{position:"absolute",left:210,top:0,width:10,height:42,backgroundColor:"#DADADA"}} />
+                      <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-72711-32-1565.svg" style={{position:"absolute",left:210,top:42,width:10,height:10,display:"block",maxWidth:"none"}} />
+                    </div>
+                    <img alt="" data-n="Arrow-Left" src="/tamawal-ceer/svg/I261-72711-260-113107.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
+                    <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
+                      <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Back to offers</p>
+                    </div>
+                  </a>
+                ) : (
+                  <Link href="/tamawal-ceer/register-interest/04-indicative-offers" data-n="Save comparison" style={{textDecoration:"none",cursor:"pointer",width:220,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
+                    <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:220,height:52}}>
+                      <div data-n="piece" style={{position:"absolute",left:10,top:0,width:200,height:52,backgroundColor:"#DADADA"}} />
+                      <div data-n="piece" style={{position:"absolute",left:0,top:10,width:10,height:42,backgroundColor:"#DADADA"}} />
+                      <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-72711-32-1563.svg" style={{position:"absolute",left:0,top:0,width:10,height:10,display:"block",maxWidth:"none"}} />
+                      <div data-n="piece" style={{position:"absolute",left:210,top:0,width:10,height:42,backgroundColor:"#DADADA"}} />
+                      <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-72711-32-1565.svg" style={{position:"absolute",left:210,top:42,width:10,height:10,display:"block",maxWidth:"none"}} />
+                    </div>
+                    <img alt="" data-n="Arrow-Left" src="/tamawal-ceer/svg/I261-72711-260-113107.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
+                    <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
+                      <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Back to offers</p>
+                    </div>
+                  </Link>
+                )}
+                {onRegisterInterest ? (
+                  <a data-n="Create order" onClick={onRegisterInterest} style={{textDecoration:"none",cursor:"pointer",width:253,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
+                    <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:253,height:52}}>
+                      <div data-n="piece" style={{position:"absolute",left:10,top:0,width:233,height:52,backgroundColor:"#DADADA"}} />
+                      <div data-n="piece" style={{position:"absolute",left:0,top:10,width:10,height:42,backgroundColor:"#DADADA"}} />
+                      <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-72712-32-1563.svg" style={{position:"absolute",left:0,top:0,width:10,height:10,display:"block",maxWidth:"none"}} />
+                      <div data-n="piece" style={{position:"absolute",left:243,top:0,width:10,height:42,backgroundColor:"#DADADA"}} />
+                      <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-72712-32-1565.svg" style={{position:"absolute",left:243,top:42,width:10,height:10,display:"block",maxWidth:"none"}} />
+                    </div>
+                    <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
+                      <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Register interest</p>
+                    </div>
+                    <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I261-72712-32-1558.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
+                  </a>
+                ) : (
+                  <Link href="/tamawal-ceer/register-interest/05-register-interest" data-n="Create order" style={{textDecoration:"none",cursor:"pointer",width:253,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
+                    <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:253,height:52}}>
+                      <div data-n="piece" style={{position:"absolute",left:10,top:0,width:233,height:52,backgroundColor:"#DADADA"}} />
+                      <div data-n="piece" style={{position:"absolute",left:0,top:10,width:10,height:42,backgroundColor:"#DADADA"}} />
+                      <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-72712-32-1563.svg" style={{position:"absolute",left:0,top:0,width:10,height:10,display:"block",maxWidth:"none"}} />
+                      <div data-n="piece" style={{position:"absolute",left:243,top:0,width:10,height:42,backgroundColor:"#DADADA"}} />
+                      <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-72712-32-1565.svg" style={{position:"absolute",left:243,top:42,width:10,height:10,display:"block",maxWidth:"none"}} />
+                    </div>
+                    <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
+                      <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Register interest</p>
+                    </div>
+                    <img alt="" data-n="Icon/Arrow" src="/tamawal-ceer/svg/I261-72712-32-1558.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
+                  </Link>
+                )}
               </div>
             </div>
           </div>
-        </div>
-      </div>
-    </div>
+    </>
   );
 }

@@ -1,7 +1,7 @@
-import RiPreliminarySearch from '../../_screens/register-interest/RiPreliminarySearch';
+import RegisterInterestFlow from '../../_components/RegisterInterestFlow';
 
-export const metadata = { title: "03 \u00b7 Preliminary Search \u00b7 Tamawal \u00d7 CEER" };
+export const metadata = { title: "03 · Preliminary Search · Tamawal × CEER" };
 
 export default function Page() {
-  return <RiPreliminarySearch />;
+  return <RegisterInterestFlow />;
 }

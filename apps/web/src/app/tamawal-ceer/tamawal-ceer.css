@@ -28,6 +28,14 @@ body:has(.tamawal-ceer) {
   animation: ceerFadeIn 0.3s ease;
 }
 
+@keyframes ceerSlideInRight {
+  from { transform: translateX(100%); }
+  to   { transform: translateX(0); }
+}
+.ceer-slide-in-right {
+  animation: ceerSlideInRight 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
 .ceer-slider {
   -webkit-appearance: none;
   appearance: none;

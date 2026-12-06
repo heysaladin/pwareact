@@ -9,6 +9,8 @@ export function getBrandName(mode: LogoMode): string {
 
 type GlobalSettings = {
   logoMode: LogoMode;
+  rsvPaymentPaid: boolean;
+  dpPaymentPaid: boolean;
 };
 
 type GlobalSettingsContextType = {
@@ -19,6 +21,8 @@ type GlobalSettingsContextType = {
 
 const defaultSettings: GlobalSettings = {
   logoMode: 'tamawal',
+  rsvPaymentPaid: false,
+  dpPaymentPaid: false,
 };
 
 const GlobalSettingsContext = createContext<GlobalSettingsContextType>({

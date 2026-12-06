@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { useState } from 'react';
 
 // Generated from Figma node 261:68896 (Order Summary Page)
-export default function RiCheckout({ onContinue }: { onContinue?: () => void }) {
+export default function RiCheckout({ onContinue, onExplore }: { onContinue?: () => void; onExplore?: () => void }) {
   const [terms, setTerms] = useState(false);
   const [marketing, setMarketing] = useState(false);
   const bothChecked = terms && marketing;
@@ -744,10 +744,10 @@ export default function RiCheckout({ onContinue }: { onContinue?: () => void }) 
                                       <img alt="" data-n="icon/info" src="/tamawal-ceer/svg/261-69389.svg" style={{width:14,height:14,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                                     </div>
                                   </div>
-                                  <Link href="/tamawal-ceer/register-interest/03-preliminary-search-unpaid" data-n="Button" style={{textDecoration:"none",cursor:"pointer",flexShrink:0,position:"relative",backgroundColor:"#006B4F",display:"flex",gap:8,alignItems:"center",padding:"8px 12px 8px 12px",boxSizing:"border-box"}}>
+                                  <button onClick={onExplore} data-n="Button" style={{border:"none",cursor:"pointer",flexShrink:0,position:"relative",backgroundColor:"#006B4F",display:"flex",gap:8,alignItems:"center",padding:"8px 12px",boxSizing:"border-box"}}>
                                     <p data-n="Explore" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:12,lineHeight:"normal",letterSpacing:"1px",color:"#DADADA",textAlign:"center",whiteSpace:"nowrap"}}>Explore</p>
                                     <img alt="" data-n="Icon" src="/tamawal-ceer/svg/261-69395.svg" style={{width:12,height:8,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                                  </Link>
+                                  </button>
                                 </div>
                                 <div data-n="Trust info" style={{alignSelf:"stretch",flexShrink:0,position:"relative",overflow:"hidden",display:"flex",flexDirection:"column",gap:10,alignItems:"flex-start",boxSizing:"border-box"}}>
                                   <div data-n="Info / CEER partner" style={{flexShrink:0,position:"relative",overflow:"hidden",display:"flex",gap:10,alignItems:"center",boxSizing:"border-box"}}>

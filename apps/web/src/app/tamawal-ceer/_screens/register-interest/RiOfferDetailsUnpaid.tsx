@@ -1,12 +1,11 @@
+'use client';
 import Link from 'next/link';
+import TamawalCeerShell from '../../_components/TamawalCeerShell';
 
 // Generated from Figma node 261:72831 (B-2)
-export default function RiOfferDetailsUnpaid() {
+export function RiOfferDetailsUnpaidContent({ onBack }: { onBack?: () => void }) {
   return (
-    <div data-n="B-2" style={{width:1440,minHeight:960,position:"relative",backgroundColor:"#3E4551",display:"flex",gap:16,justifyContent:"flex-end",alignItems:"flex-start",boxSizing:"border-box"}}>
-      <div data-n="OVERLAY" style={{flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",boxSizing:"border-box"}}>
-        <Link href="/tamawal-ceer/register-interest/02-checkout" style={{display:"contents"}}><img alt="" data-n="Header" src="/tamawal-ceer/svg/261-72833.svg" style={{width:65,height:65,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} /></Link>
-        <div data-n="Tamawal flow" style={{width:1080,flexShrink:0,position:"relative",backgroundColor:"#07141A",border:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",flexDirection:"column",alignItems:"flex-start"}}>
+    <>
           <div data-n="Header" style={{width:1078,marginLeft:1,flexShrink:0,position:"relative",borderBottom:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",gap:32,alignItems:"center",padding:"16px 20px 16px 20px"}}>
             <img alt="" data-n="Tamawal logo" src="/tamawal-ceer/svg/261-72843.svg" style={{flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
             <div data-n="Frame 427322800" style={{flex:"1 0 0",minWidth:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"center",boxSizing:"border-box"}}>
@@ -324,13 +323,23 @@ export default function RiOfferDetailsUnpaid() {
                 <p data-n="Tamawal is licensed and regulated by the Saudi Central Bank (SAMA)." style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.6)",whiteSpace:"nowrap"}}>Tamawal is licensed and regulated by the Saudi Central Bank (SAMA).</p>
               </div>
               <div data-n="Frame" style={{flexShrink:0,position:"relative",display:"flex",gap:12,alignItems:"center",boxSizing:"border-box"}}>
-                <Link href="/tamawal-ceer/register-interest/04-indicative-offers-unpaid" data-n="Back to offers" style={{textDecoration:"none",cursor:"pointer",width:200,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
-                  <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/I261-73150-32-1560.svg" style={{position:"absolute",left:0,top:0,width:200,height:52,display:"block",maxWidth:"none"}} />
-                  <img alt="" data-n="Arrow-Left" src="/tamawal-ceer/svg/I261-73150-260-113107.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                  <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
-                    <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Back to offers</p>
-                  </div>
-                </Link>
+                {onBack ? (
+                  <a data-n="Back to offers" onClick={onBack} style={{textDecoration:"none",cursor:"pointer",width:200,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
+                    <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/I261-73150-32-1560.svg" style={{position:"absolute",left:0,top:0,width:200,height:52,display:"block",maxWidth:"none"}} />
+                    <img alt="" data-n="Arrow-Left" src="/tamawal-ceer/svg/I261-73150-260-113107.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
+                    <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
+                      <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Back to offers</p>
+                    </div>
+                  </a>
+                ) : (
+                  <Link href="/tamawal-ceer/register-interest/04-indicative-offers-unpaid" data-n="Back to offers" style={{textDecoration:"none",cursor:"pointer",width:200,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
+                    <img alt="" data-n="Backplate" src="/tamawal-ceer/svg/I261-73150-32-1560.svg" style={{position:"absolute",left:0,top:0,width:200,height:52,display:"block",maxWidth:"none"}} />
+                    <img alt="" data-n="Arrow-Left" src="/tamawal-ceer/svg/I261-73150-260-113107.svg" style={{width:12,height:12,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
+                    <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:2,justifyContent:"center",alignItems:"center",boxSizing:"border-box"}}>
+                      <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"13px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Back to offers</p>
+                    </div>
+                  </Link>
+                )}
                 <div data-n="Register interest" style={{width:253,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
                   <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:253,height:52}}>
                     <div data-n="piece" style={{position:"absolute",left:10,top:0,width:233,height:52,backgroundColor:"#DADADA"}} />
@@ -347,8 +356,16 @@ export default function RiOfferDetailsUnpaid() {
               </div>
             </div>
           </div>
-        </div>
-      </div>
+    </>
+  );
+}
+
+export default function RiOfferDetailsUnpaid() {
+  return (
+    <div data-n="B-2" style={{width:1440,minHeight:960,position:"relative",backgroundColor:"#3E4551",display:"flex",gap:16,justifyContent:"flex-end",alignItems:"flex-start",boxSizing:"border-box"}}>
+      <TamawalCeerShell closeIconSrc="/tamawal-ceer/svg/261-72833.svg" backHref="/tamawal-ceer/register-interest/02-checkout">
+          <RiOfferDetailsUnpaidContent />
+      </TamawalCeerShell>
     </div>
   );
 }

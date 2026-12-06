@@ -1,12 +1,11 @@
 import Link from 'next/link';
+import TamawalCeerShell from '../../_components/TamawalCeerShell';
 
 // Generated from Figma node 286:25888 (B-2)
 export default function DpOfferDetailsBefore() {
   return (
     <div data-n="B-2" style={{width:1440,minHeight:960,position:"relative",backgroundColor:"#3E4551",display:"flex",gap:16,justifyContent:"flex-end",alignItems:"flex-start",boxSizing:"border-box"}}>
-      <div data-n="OVERLAY" style={{flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",boxSizing:"border-box"}}>
-        <Link href="/tamawal-ceer/down-payment/03-review-order" style={{display:"contents"}}><img alt="" data-n="Header" src="/tamawal-ceer/svg/286-25890.svg" style={{width:65,height:65,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} /></Link>
-        <div data-n="Tamawal flow" style={{width:1080,flexShrink:0,position:"relative",backgroundColor:"#07141A",border:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",flexDirection:"column",alignItems:"flex-start"}}>
+      <TamawalCeerShell closeIconSrc="/tamawal-ceer/svg/286-25890.svg" backHref="/tamawal-ceer/down-payment/03-review-order">
           <div data-n="Header" style={{width:1078,marginLeft:1,flexShrink:0,position:"relative",borderBottom:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",gap:32,alignItems:"center",padding:"16px 20px 16px 20px"}}>
             <img alt="" data-n="Tamawal logo" src="/tamawal-ceer/svg/286-25900.svg" style={{flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
             <div data-n="Frame 427322800" style={{flex:"1 0 0",minWidth:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"center",boxSizing:"border-box"}}>
@@ -347,8 +346,7 @@ export default function DpOfferDetailsBefore() {
               </div>
             </div>
           </div>
-        </div>
-      </div>
+      </TamawalCeerShell>
     </div>
   );
 }

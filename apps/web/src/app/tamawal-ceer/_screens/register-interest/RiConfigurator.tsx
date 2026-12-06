@@ -122,7 +122,7 @@ export default function RiConfigurator() {
             <Info size={13} color="#7D888D" style={{marginLeft:2,flexShrink:0}} />
           </div>
           <div style={{height:8}} />
-          <Link href="/tamawal-ceer/register-interest/02-checkout" style={{textDecoration:"none",cursor:"pointer",height:52,position:"relative",display:"flex",justifyContent:"center",alignItems:"center",padding:"12px 32px",boxSizing:"border-box"}}>
+          <Link href="/tamawal-ceer/checkout" style={{textDecoration:"none",cursor:"pointer",height:52,position:"relative",display:"flex",justifyContent:"center",alignItems:"center",padding:"12px 32px",boxSizing:"border-box"}}>
             <div style={{position:"absolute",left:0,top:0,right:0,bottom:0}}>
               <div style={{position:"absolute",left:10,top:0,right:10,bottom:0,backgroundColor:"#DADADA"}} />
               <div style={{position:"absolute",left:0,top:10,width:10,bottom:0,backgroundColor:"#DADADA"}} />

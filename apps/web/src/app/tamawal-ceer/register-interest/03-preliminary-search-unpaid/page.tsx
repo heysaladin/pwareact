@@ -1,7 +1,7 @@
-import RiPreliminarySearchUnpaid from '../../_screens/register-interest/RiPreliminarySearchUnpaid';
+import RegisterInterestFlowUnpaid from '../../_components/RegisterInterestFlowUnpaid';
 
-export const metadata = { title: "03 \u00b7 Preliminary Search (no reservation) \u00b7 Tamawal \u00d7 CEER" };
+export const metadata = { title: "03 · Preliminary Search · Tamawal × CEER" };
 
 export default function Page() {
-  return <RiPreliminarySearchUnpaid />;
+  return <RegisterInterestFlowUnpaid />;
 }
