@@ -1,0 +1,258 @@
+- generic [ref=f1e3]:
+  - generic [ref=f1e5]:
+    - img "Mouzare" [ref=f1e7]
+    - img "خزان رش مبيدات بسعة 2000 لتر" [ref=f1e9]
+    - paragraph [ref=f1e10]: خزان رش مبيدات بسعة 2000 لتر
+    - generic [ref=f1e11]:
+      - generic [ref=f1e12]:
+        - generic [ref=f1e14]: "الكمية:"
+        - generic [ref=f1e15]: "1"
+      - generic [ref=f1e16]:
+        - generic [ref=f1e18]: "السعة:"
+        - generic [ref=f1e19]: 2000 لتر
+      - generic [ref=f1e20]:
+        - generic [ref=f1e22]: "النوع:"
+        - generic [ref=f1e23]: مقطور خلف الجرار
+      - generic [ref=f1e24]:
+        - generic [ref=f1e26]: "الاستخدام:"
+        - generic [ref=f1e27]: مبيدات زراعية
+      - generic [ref=f1e28]:
+        - generic [ref=f1e30]: "العلامة التجارية:"
+        - generic [ref=f1e31]: مزارع
+    - generic [ref=f1e32]:
+      - generic [ref=f1e33]: ملخص الطلب
+      - generic [ref=f1e34]:
+        - generic [ref=f1e35]:
+          - generic [ref=f1e36]:
+            - text: 23,862
+            - img "SAR" [ref=f1e37]
+          - generic [ref=f1e40]: السعر الإجمالي (شامل الضريبة)
+        - generic [ref=f1e41]:
+          - generic [ref=f1e42]:
+            - text: 4,772
+            - img "SAR" [ref=f1e43]
+          - generic [ref=f1e46]: الدفعة المقدمة (20%)
+        - generic [ref=f1e47]:
+          - generic [ref=f1e48]:
+            - text: 19,090
+            - img "SAR" [ref=f1e49]
+          - generic [ref=f1e52]: مبلغ التمويل
+    - generic [ref=f1e57]:
+      - paragraph [ref=f1e58]: بياناتك آمنة
+      - paragraph [ref=f1e59]: تستخدم لأغراض التمويل فقط
+    - generic [ref=f1e60]:
+      - paragraph [ref=f1e61]: التحقق مدعوم من نفاذ
+      - generic [ref=f1e62]:
+        - generic [ref=f1e63]: نفاذ
+        - generic [ref=f1e65]:
+          - paragraph [ref=f1e66]: Nafath
+          - paragraph [ref=f1e67]: منصة الهوية الوطنية الموثوقة من الحكومة السعودية
+  - generic [ref=f1e68]:
+    - generic [ref=f1e69]:
+      - img "Tamawal" [ref=f1e70]
+      - generic [ref=f1e71]:
+        - button "مساعدة" [ref=f1e72]
+        - link "رجوع" [ref=f1e75] [cursor=pointer]:
+          - /url: /tractor/eligible-offers
+    - generic [ref=f1e79]:
+      - generic [ref=f1e80]: اختيار المنتج
+      - generic [ref=f1e87]: التحقق من الحسابات
+      - generic [ref=f1e94]: التحقق من نفاذ
+      - generic [ref=f1e101]: التحقق من الجوال
+      - generic [ref=f1e108]: الموافقات والتفويض
+      - generic [ref=f1e115]: الإفصاحات والبيانات الشخصية
+      - generic [ref=f1e122]:
+        - generic [ref=f1e123]: "7"
+        - generic [ref=f1e124]: العروض المؤهلة
+        - generic [ref=f1e125]: قيد التنفيذ
+      - generic [ref=f1e128]:
+        - generic [ref=f1e129]: "8"
+        - generic [ref=f1e130]: إرسال الطلب والتنفيذ
+    - generic [ref=f1e132]:
+      - generic [ref=f1e133]:
+        - generic [ref=f1e134]:
+          - heading "تفاصيل العرض" [level=1] [ref=f1e135]
+          - paragraph [ref=f1e136]: هذه هي تفاصيل العرض التمويلي المختار من الجهة التمويلية. يرجى مراجعة جميع التفاصيل والشروط قبل إنشاء الطلب.
+        - generic [ref=f1e137]:
+          - heading "لماذا نوصي بهذا العرض؟" [level=3] [ref=f1e138]
+          - generic [ref=f1e141]:
+            - generic [ref=f1e142]: أقل إجمالي سداد
+            - generic [ref=f1e146]: نسبة تنافسية
+            - generic [ref=f1e150]: بدون رسوم إدارية
+            - generic [ref=f1e154]: تأمين شامل
+            - generic [ref=f1e158]: سهولة في الإجراءات الرقمية
+        - generic [ref=f1e162]:
+          - heading "المستندات الأساسية" [level=3] [ref=f1e163]
+          - generic [ref=f1e167]:
+            - link "ملخص الحقائق والأحكام" [ref=f1e172] [cursor=pointer]:
+              - /url: "#"
+            - link "الشروط والأحكام" [ref=f1e177] [cursor=pointer]:
+              - /url: "#"
+            - link "إفصاح المنتج" [ref=f1e182] [cursor=pointer]:
+              - /url: "#"
+            - link "جدول الرسوم" [ref=f1e187] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=f1e188]:
+          - heading "الخطوات التالية" [level=3] [ref=f1e189]
+          - generic [ref=f1e193]:
+            - generic [ref=f1e194]:
+              - generic [ref=f1e195]: "1"
+              - generic [ref=f1e196]: راجع الحقائق والشروط
+            - generic [ref=f1e197]:
+              - generic [ref=f1e198]: "2"
+              - generic [ref=f1e199]: وافق على العرض للمتابعة
+            - generic [ref=f1e200]:
+              - generic [ref=f1e201]: "3"
+              - generic [ref=f1e202]: أكمل التحقق النهائي عند الحاجة
+            - generic [ref=f1e203]:
+              - generic [ref=f1e204]: "4"
+              - generic [ref=f1e205]: سيتم إنشاء الطلب للمتابعة مع تمّول
+      - generic [ref=f1e206]:
+        - link "العودة إلى العروض" [ref=f1e208] [cursor=pointer]:
+          - /url: /tractor/eligible-offers
+        - generic [ref=f1e211]:
+          - generic [ref=f1e212]:
+            - generic [ref=f1e213]:
+              - generic [ref=f1e214]: موصى به
+              - generic [ref=f1e215]:
+                - img "SNB" [ref=f1e217]
+                - generic [ref=f1e218]:
+                  - paragraph [ref=f1e219]: البنك الأهلي السعودي
+                  - paragraph [ref=f1e220]: خدمات رقمية متقدمة
+            - generic [ref=f1e221]:
+              - generic [ref=f1e222]:
+                - paragraph [ref=f1e223]: الدفعة المقدمة
+                - paragraph [ref=f1e224]:
+                  - text: 4,772
+                  - img "ر.س" [ref=f1e225]
+              - generic [ref=f1e228]:
+                - paragraph [ref=f1e229]: إجمالي السداد
+                - paragraph [ref=f1e230]:
+                  - text: 22,800
+                  - img "ر.س" [ref=f1e231]
+              - generic [ref=f1e234]:
+                - paragraph [ref=f1e235]: القسط الشهري
+                - paragraph [ref=f1e236]:
+                  - text: "380"
+                  - img "ر.س" [ref=f1e237]
+              - generic [ref=f1e240]:
+                - paragraph [ref=f1e241]: النسبة السنوية
+                - paragraph [ref=f1e242]: 4.69%
+          - generic [ref=f1e243]:
+            - generic [ref=f1e244]: بدون رسوم إدارية
+            - generic [ref=f1e248]: مرونة في السداد المبكر
+            - generic [ref=f1e252]: تأمين شامل
+            - generic [ref=f1e256]: خدمات رقمية متقدمة
+        - generic [ref=f1e260]:
+          - generic [ref=f1e261]:
+            - generic [ref=f1e262]:
+              - heading "ملخص العرض" [level=3] [ref=f1e263]
+              - generic [ref=f1e266]:
+                - generic [ref=f1e267]:
+                  - generic [ref=f1e269]:
+                    - text: 19,090
+                    - img "ر.س" [ref=f1e270]
+                  - generic [ref=f1e273]: مبلغ التمويل
+                - generic [ref=f1e274]:
+                  - generic [ref=f1e275]: 60 شهر
+                  - generic [ref=f1e276]: المدة
+                - generic [ref=f1e277]:
+                  - generic [ref=f1e279]:
+                    - text: 4,772
+                    - img "ر.س" [ref=f1e280]
+                  - generic [ref=f1e283]: الدفعة المقدمة
+                - generic [ref=f1e284]:
+                  - generic [ref=f1e285]: 4.69%
+                  - generic [ref=f1e286]: النسبة السنوية
+                - generic [ref=f1e287]:
+                  - generic [ref=f1e289]:
+                    - text: "380"
+                    - img "ر.س" [ref=f1e290]
+                  - generic [ref=f1e293]: القسط الشهري
+                - generic [ref=f1e294]:
+                  - generic [ref=f1e295]: بعد 30 يوم من التنفيذ
+                  - generic [ref=f1e296]: أول دفعة
+            - generic [ref=f1e297]:
+              - heading "معلومات أساسية" [level=3] [ref=f1e298]
+              - generic [ref=f1e301]:
+                - generic [ref=f1e302]:
+                  - generic [ref=f1e303]: نعم
+                  - generic [ref=f1e307]: تمويل متوافق مع الشريعة
+                - generic [ref=f1e308]:
+                  - generic [ref=f1e309]: نعم
+                  - generic [ref=f1e313]: نسبة ثابتة
+                - generic [ref=f1e314]:
+                  - generic [ref=f1e315]: نعم
+                  - generic [ref=f1e319]: السداد المبكر متاح
+                - generic [ref=f1e320]:
+                  - generic [ref=f1e321]: شامل
+                  - generic [ref=f1e325]: التأمين
+                - generic [ref=f1e326]:
+                  - generic [ref=f1e331]:
+                    - text: "0"
+                    - img "ر.س" [ref=f1e332]
+                  - generic [ref=f1e335]: الرسوم الإدارية
+                - generic [ref=f1e336]:
+                  - generic [ref=f1e337]: وفق سياسة الجهة الممولة
+                  - generic [ref=f1e341]: نقل الملكية
+          - generic [ref=f1e342]:
+            - generic [ref=f1e343]:
+              - heading "تفصيل السداد" [level=3] [ref=f1e344]
+              - generic [ref=f1e347]:
+                - generic [ref=f1e348]:
+                  - generic [ref=f1e350]:
+                    - text: 23,862
+                    - img "ر.س" [ref=f1e351]
+                  - generic [ref=f1e354]: السعر الإجمالي
+                - generic [ref=f1e355]:
+                  - generic [ref=f1e357]:
+                    - text: 4,772
+                    - img "ر.س" [ref=f1e358]
+                  - generic [ref=f1e361]: الدفعة المقدمة
+                - generic [ref=f1e362]:
+                  - generic [ref=f1e364]:
+                    - text: 19,090
+                    - img "ر.س" [ref=f1e365]
+                  - generic [ref=f1e368]: مبلغ التمويل
+                - generic [ref=f1e369]:
+                  - generic [ref=f1e371]:
+                    - text: 3,710
+                    - img "ر.س" [ref=f1e372]
+                  - generic [ref=f1e375]: تكلفة التمويل التقديرية
+                - generic [ref=f1e376]:
+                  - generic [ref=f1e377]:
+                    - text: 22,800
+                    - img "ر.س" [ref=f1e378]
+                  - generic [ref=f1e381]: إجمالي السداد
+              - generic [ref=f1e385]:
+                - text: القسط الشهري التقديري يبدأ من
+                - strong [ref=f1e386]:
+                  - text: "380"
+                  - img "ر.س" [ref=f1e387]
+                  - text: / شهر
+            - generic [ref=f1e390]:
+              - heading "تقييم العرض" [level=3] [ref=f1e391]
+              - generic [ref=f1e394]:
+                - generic [ref=f1e395]: "4.8"
+                - generic [ref=f1e396]: 728+ تقييم من العملاء+
+              - generic [ref=f1e408]:
+                - generic [ref=f1e409]:
+                  - generic [ref=f1e410]: رضا العملاء
+                  - generic [ref=f1e413]: "4.9"
+                - generic [ref=f1e414]:
+                  - generic [ref=f1e415]: التجربة الرقمية
+                  - generic [ref=f1e418]: "4.8"
+                - generic [ref=f1e419]:
+                  - generic [ref=f1e420]: سرعة الموافقة
+                  - generic [ref=f1e423]: "4.7"
+                - generic [ref=f1e424]:
+                  - generic [ref=f1e425]: الشفافية
+                  - generic [ref=f1e428]: "4.8"
+    - generic [ref=f1e429]:
+      - link "العودة إلى العروض" [ref=f1e430] [cursor=pointer]:
+        - /url: /tractor/eligible-offers
+      - generic [ref=f1e433]: تظل معلوماتك آمنة ومشفرة طوال العملية.
+      - generic [ref=f1e438]:
+        - button "حفظ العرض" [ref=f1e439]
+        - link "إنشاء الطلب" [ref=f1e440] [cursor=pointer]:
+          - /url: /tractor/compare-offers

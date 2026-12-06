@@ -3,7 +3,7 @@ import Link from 'next/link';
 // Generated from Figma node 261:78832 (Order detail — Ready for down payment (EN · Dark))
 export default function DpOrderDetail() {
   return (
-    <div data-n="Order detail — Ready for down payment (EN · Dark)" style={{width:1440,minHeight:1180,position:"relative",backgroundColor:"#0F1C22",overflow:"hidden"}}>
+    <div data-n="Order detail — Ready for down payment (EN · Dark)" style={{width:"100%",minHeight:1180,position:"relative",backgroundColor:"#0F1C22"}}>
       <div data-n="Header" style={{position:"absolute",left:0,top:0,width:1440,height:62,backgroundColor:"#0F1C22"}}>
         <div data-n="Divider" style={{position:"absolute",left:0,top:61,width:1440,height:1,backgroundColor:"#243137"}} />
         <img alt="" data-n="CEER logo" src="/tamawal-ceer/png/261-78835.png" style={{position:"absolute",left:6,top:24,width:62,height:14,display:"block",maxWidth:"none"}} />

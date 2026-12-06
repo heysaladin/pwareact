@@ -1,0 +1,101 @@
+- generic [ref=f5e2]:
+  - complementary [ref=f5e3]:
+    - generic [ref=f5e4]:
+      - img "Lucid Motors" [ref=f5e5]
+      - link "← Back to Lucid" [ref=f5e6] [cursor=pointer]:
+        - /url: /ceer-tamawal
+    - img "Lucid Air Touring" [ref=f5e8]
+    - generic [ref=f5e9]:
+      - paragraph [ref=f5e10]: "2026"
+      - heading "Air Touring" [level=2] [ref=f5e11]
+    - generic [ref=f5e12]:
+      - generic [ref=f5e18]:
+        - paragraph [ref=f5e19]: Front and Rear Motor, All-Wheel Drive
+        - paragraph [ref=f5e20]: DriveTrain
+      - generic [ref=f5e24]:
+        - paragraph [ref=f5e25]: Fathom Blue Metallic
+        - paragraph [ref=f5e26]: Exterior Color
+      - generic [ref=f5e32]:
+        - paragraph [ref=f5e33]: Tahoe
+        - paragraph [ref=f5e34]: Interior Theme
+      - generic [ref=f5e41]:
+        - paragraph [ref=f5e42]: 20" Aero Lite
+        - paragraph [ref=f5e43]: Wheels
+    - generic [ref=f5e44]:
+      - generic [ref=f5e50]:
+        - paragraph [ref=f5e51]: SAR 466,785
+        - paragraph [ref=f5e52]: Vehicle price (incl. VAT)
+      - generic [ref=f5e59]:
+        - paragraph [ref=f5e60]: SAR 93,357 (20%)
+        - paragraph [ref=f5e61]: Down payment
+      - generic [ref=f5e67]:
+        - paragraph [ref=f5e68]: SAR 373,428
+        - paragraph [ref=f5e69]: Amount to finance
+      - generic [ref=f5e75]:
+        - paragraph [ref=f5e76]: 36 months
+        - paragraph [ref=f5e77]: Tenure
+    - generic [ref=f5e81]:
+      - paragraph [ref=f5e82]: Your data is secure
+      - paragraph [ref=f5e83]: We use bank-level encryption to protect your information.
+  - generic [ref=f5e85]:
+    - generic [ref=f5e86]:
+      - img "Tamawal" [ref=f5e87]
+      - button "Toggle theme" [ref=f5e88]
+    - generic [ref=f5e97]:
+      - heading "Explore Your Financing Options" [level=1] [ref=f5e98]
+      - paragraph [ref=f5e99]: Provide a few details to get an indicative estimate tailored to you.
+      - generic [ref=f5e100]:
+        - generic [ref=f5e101]:
+          - generic [ref=f5e102]: Monthly salary
+          - generic [ref=f5e103]:
+            - generic [ref=f5e104]: 💳
+            - textbox "Enter amount" [ref=f5e105]
+            - generic [ref=f5e106]: SAR
+        - generic [ref=f5e107]:
+          - generic [ref=f5e108]:
+            - text: Existing monthly credit commitments
+            - generic [ref=f5e109]: i
+          - generic [ref=f5e110]:
+            - generic [ref=f5e111]: 💳
+            - textbox "Enter amount" [ref=f5e112]
+            - generic [ref=f5e113]: SAR
+      - generic [ref=f5e114]:
+        - generic [ref=f5e115]: Down payment
+        - generic [ref=f5e116]:
+          - generic [ref=f5e117]: 20%
+          - generic [ref=f5e118]: SAR 79,800
+      - generic [ref=f5e119]:
+        - slider [ref=f5e120] [cursor=pointer]: "20"
+        - generic [ref=f5e121]:
+          - generic [ref=f5e122]: 0%
+          - generic [ref=f5e123]: 10%
+          - generic [ref=f5e124]: 20%
+          - generic [ref=f5e125]: 30%
+          - generic [ref=f5e126]: 40%
+          - generic [ref=f5e127]: 50%
+      - generic [ref=f5e128]: Financing term
+      - generic [ref=f5e129]:
+        - button "24 Months" [ref=f5e130] [cursor=pointer]
+        - button "36 Months" [ref=f5e131] [cursor=pointer]
+        - button "48 Months" [ref=f5e132] [cursor=pointer]
+        - button "60 Months" [ref=f5e133] [cursor=pointer]
+      - generic [ref=f5e134]:
+        - generic [ref=f5e135]:
+          - heading "Indicative Estimate" [level=3] [ref=f5e136]
+          - generic [ref=f5e137]:
+            - generic [ref=f5e138]: Vehicle Price (incl. VAT)
+            - generic [ref=f5e139]: SAR 399,000
+          - generic [ref=f5e140]:
+            - generic [ref=f5e141]: Down Payment (20%)
+            - generic [ref=f5e142]: "- SAR 79,800"
+          - generic [ref=f5e143]:
+            - generic [ref=f5e144]: Amount to Finance
+            - generic [ref=f5e145]: SAR 319,200
+        - generic [ref=f5e146]:
+          - paragraph [ref=f5e147]: Estimated Monthly Payment From
+          - paragraph [ref=f5e148]: SAR 9,608 / month
+          - paragraph [ref=f5e149]: This is an indicative estimate only.
+      - link "View Indicative Offers →" [ref=f5e151] [cursor=pointer]:
+        - /url: /lucid/01-preliminary-offers
+        - text: View Indicative Offers
+        - generic [ref=f5e152]: →

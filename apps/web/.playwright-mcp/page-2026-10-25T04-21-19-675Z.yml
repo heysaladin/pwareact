@@ -1,0 +1,263 @@
+- generic [ref=f1e2]:
+  - generic:
+    - generic: Get the app
+    - generic:
+      - generic:
+        - link "Get the app":
+          - /url: https://tamara.go.link?adj_t=1xnjuvmv&adj_engagement_type=fallback_click
+  - banner [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - link [ref=f1e6] [cursor=pointer]:
+        - /url: /en-sa
+        - img "Untitled UI logotext" [ref=f1e8]
+      - navigation [ref=f1e9]:
+        - generic [ref=f1e10]:
+          - button "Personal" [ref=f1e12] [cursor=pointer]
+          - button "Business" [ref=f1e15] [cursor=pointer]
+          - button "Company" [ref=f1e18] [cursor=pointer]
+        - generic [ref=f1e21]:
+          - link "Help Center" [ref=f1e22] [cursor=pointer]:
+            - /url: https://support.tamara.co/en-US
+          - link "اﻟﻌﺮﺑﻴﺔ" [ref=f1e23] [cursor=pointer]:
+            - /url: /ar-sa
+          - button "Sign up" [ref=f1e25] [cursor=pointer]
+  - generic [ref=f1e32]:
+    - generic [ref=f1e33]:
+      - generic [ref=f1e34]:
+        - heading "Own your Dream with Tamara" [level=1] [ref=f1e35]
+        - generic [ref=f1e37]: With the Tamara App, you’re in control. Choose the way you pay and bring your dreams to life.
+        - generic [ref=f1e40]:
+          - generic [ref=f1e41]: Get the app
+          - link "Get the app" [ref=f1e44] [cursor=pointer]:
+            - /url: https://tamara.go.link?adj_t=1xnjuvmv&adj_engagement_type=fallback_click
+      - generic [ref=f1e46]:
+        - generic [ref=f1e47]: Sharia compliant
+        - generic [ref=f1e49]: No late fees
+        - generic [ref=f1e53]:
+          - generic [ref=f1e54]: Pay in 24
+          - generic [ref=f1e55]: Pay in up to 24 months for everything you love.
+    - generic [ref=f1e56]:
+      - heading "Tamara makes payments effortless. Built on trust, designed for simplicity, and available wherever your dreams take you." [level=2] [ref=f1e58]
+      - generic [ref=f1e60]:
+        - generic [ref=f1e62]:
+          - generic [ref=f1e63]: PAY LATER
+          - heading "Pay in 24 months, at your own pace!" [level=3] [ref=f1e64]
+        - generic [ref=f1e70]:
+          - generic [ref=f1e71]: NO LATE FEES
+          - heading "Sharia compliant ‍at heart!" [level=3] [ref=f1e72]
+        - generic [ref=f1e74]:
+          - generic [ref=f1e75]: BACK TO SCHOOL
+          - heading "Goodbye to bulky school tuition fees!" [level=3] [ref=f1e76]
+        - generic [ref=f1e81]:
+          - generic [ref=f1e82]: DEALS AND CASHBACKS
+          - heading "Save every time you pay with Tamara" [level=3] [ref=f1e83]
+    - generic [ref=f1e87]:
+      - generic [ref=f1e88]:
+        - heading "Shop your favorite stores and pay in up to 24 months" [level=2] [ref=f1e89]
+        - generic [ref=f1e91]: Stay up to date with the latest offers and new stores. Shop with ease using Tamara’s flexible payment plans.
+      - link [ref=f1e94] [cursor=pointer]:
+        - /url: /en-sa/stores
+        - paragraph [ref=f1e95]: Browse Brands
+    - generic [ref=f1e106]:
+      - generic [ref=f1e107]: DISCOUNTS
+      - heading "Find the best deals to pay with Tamara" [level=2] [ref=f1e108]
+      - paragraph [ref=f1e110]: Discover offers on brands you love, discounts you deserve, and pay your way.
+      - link [ref=f1e112] [cursor=pointer]:
+        - /url: /en-sa/exclusive-deals
+        - paragraph [ref=f1e113]: Explore deals
+    - generic [ref=f1e118]:
+      - generic [ref=f1e119]: BUSINESS
+      - heading "Retail payment solutions for your business" [level=3] [ref=f1e120]
+      - paragraph [ref=f1e122]: Power your sales with Tamara’s payment solutions, designed to convert browsers into loyal customers.
+      - generic [ref=f1e124]:
+        - link [ref=f1e125] [cursor=pointer]:
+          - /url: https://partners.tamara.co/onboarding?locale=en_US&utm_source=Website&utm_medium=Website_Home_Business_Section_EN
+          - paragraph [ref=f1e126]: Join Tamara Business
+        - link [ref=f1e127] [cursor=pointer]:
+          - /url: /en-sa/partners
+          - paragraph [ref=f1e128]: Learn more
+    - generic [ref=f1e130]:
+      - generic [ref=f1e131]: PRIVACY AND PROTECTION
+      - heading "Your safety, always on" [level=2] [ref=f1e134]
+      - generic [ref=f1e136]: We monitor your transactions around the clock and secure your data with top-level protection. So you can shop, split, and smile, stress-free.
+    - generic [ref=f1e138]:
+      - heading "Questions you might ask" [level=2] [ref=f1e140]
+      - generic [ref=f1e142]:
+        - generic [ref=f1e143]:
+          - button [ref=f1e144] [cursor=pointer]:
+            - heading "What is Tamara and how does it work?" [level=6] [ref=f1e146]
+          - navigation "What is Tamara and how does it work?":
+            - paragraph [ref=f1e151]: Tamara is a payment solution that makes shopping simpler, smarter, and hassle-free. With Tamara, shop leading brands and split your payments with ease!
+        - generic [ref=f1e152]:
+          - button [ref=f1e153] [cursor=pointer]:
+            - heading "Where can I use Tamara?" [level=6] [ref=f1e155]
+          - navigation "Where can I use Tamara?":
+            - paragraph [ref=f1e160]: Tamara is available at most stores across Saudi Arabia and the UAE. You can use it online and in-store to enjoy a smooth, and flexible payment experience.
+        - generic [ref=f1e161]:
+          - button [ref=f1e162] [cursor=pointer]:
+            - heading "Can I use Tamara both online and in-store?" [level=6] [ref=f1e164]
+          - navigation "Can I use Tamara both online and in-store?":
+            - paragraph [ref=f1e169]: Yes, Tamara is available both online and in-store, ensuring you have access to flexible payment solutions everywhere you go.
+        - generic [ref=f1e170]:
+          - button [ref=f1e171] [cursor=pointer]:
+            - heading "How do I sign up for Tamara?" [level=6] [ref=f1e173]
+          - navigation "How do I sign up for Tamara?":
+            - paragraph [ref=f1e178]: Signing up for Tamara is simple! Navigate to the Tamara website or app, share your phone number, verify your details, and begin shopping!
+        - generic [ref=f1e179]:
+          - button [ref=f1e180] [cursor=pointer]:
+            - heading "What are Exclusive Deals?" [level=6] [ref=f1e182]
+          - navigation "What are Exclusive Deals?":
+            - paragraph [ref=f1e187]: With Exclusive Deals, enjoy special offers from brands you know and love, all in one place. Exclusive Deals can be applied automatically at checkout or redeemed using promo codes on the store's checkout page.
+        - generic [ref=f1e188]:
+          - button [ref=f1e189] [cursor=pointer]:
+            - heading "What products and services are available with Tamara?" [level=6] [ref=f1e191]
+          - navigation "What products and services are available with Tamara?":
+            - paragraph [ref=f1e196]: With Tamara, you can split your payments for a variety of products and services. Tamara's payment solutions are offered by a wide range of stores, from beauty to electronics.
+        - generic [ref=f1e197]:
+          - button [ref=f1e198] [cursor=pointer]:
+            - heading "How do I complete my payments?" [level=6] [ref=f1e200]
+          - navigation "How do I complete my payments?":
+            - paragraph [ref=f1e205]: You can complete your payments for your Tamara orders directly via the Tamara app or website. Don’t worry – you’ll receive regular payment reminders from us before your payment is due to help you stay on track!
+        - generic [ref=f1e206]:
+          - button [ref=f1e207] [cursor=pointer]:
+            - heading "What happens if I miss one of my payments?" [level=6] [ref=f1e209]
+          - navigation "What happens if I miss one of my payments?":
+            - generic [ref=f1e213]:
+              - paragraph [ref=f1e214]: To help you make your payments on time, we make sure to consistently send you payment reminders via push notification and SMS. If you do miss a payment, no late fees will be charged whatsoever.
+              - paragraph [ref=f1e215]: However, please note that repeated delays in payment may result in the suspension of your Tamara account and an impact on your credit score.
+        - generic [ref=f1e216]:
+          - button [ref=f1e217] [cursor=pointer]:
+            - heading "Is my personal information secure with Tamara?" [level=6] [ref=f1e219]
+          - navigation "Is my personal information secure with Tamara?":
+            - paragraph [ref=f1e224]: Yes, Tamara prioritizes the security and privacy of all your personal data. All transactions and data are protected using advanced encryption technologies to ensure your details remain safe and secure.
+  - contentinfo [ref=f1e225]:
+    - generic [ref=f1e229]:
+      - generic [ref=f1e230]:
+        - generic [ref=f1e231]:
+          - paragraph [ref=f1e233]: COMPANY
+          - generic [ref=f1e234]:
+            - link "Press" [ref=f1e235] [cursor=pointer]:
+              - /url: /en-sa/blog-category/press
+            - link "Financial Reports" [ref=f1e236] [cursor=pointer]:
+              - /url: /en-sa/financial-reports
+            - link "The Tamara Blog" [ref=f1e237] [cursor=pointer]:
+              - /url: /en-sa/blog-landing
+            - link "Sharia Committee" [ref=f1e238] [cursor=pointer]:
+              - /url: /en-sa/shariah-compliance
+            - link "Privacy Policies" [ref=f1e239] [cursor=pointer]:
+              - /url: /en-sa/privacy-policy
+            - link "Terms & Conditions" [ref=f1e240] [cursor=pointer]:
+              - /url: /en-sa/terms-and-conditions
+            - link "Life at Tamara" [ref=f1e241] [cursor=pointer]:
+              - /url: /en-sa/life-at-tamara
+            - link "Careers" [ref=f1e242] [cursor=pointer]:
+              - /url: /en-sa/careers
+            - link "Whistleblower Policy" [ref=f1e243] [cursor=pointer]:
+              - /url: /en-sa/whistleblower-policy
+            - link "Media Center" [ref=f1e244] [cursor=pointer]:
+              - /url: /en-sa/media-center
+        - generic [ref=f1e245]:
+          - paragraph [ref=f1e247]: PERSONAL
+          - link "Download App" [ref=f1e248] [cursor=pointer]:
+            - /url: https://tamara.go.link?adj_t=1xnjuvmv&adj_engagement_type=fallback_click
+          - generic [ref=f1e249]:
+            - link "Pay Later" [ref=f1e250] [cursor=pointer]:
+              - /url: /en-sa/app
+            - link "Financing Product Prices" [ref=f1e251] [cursor=pointer]:
+              - /url: /en-sa/financing-product-prices
+            - link "Tamara Deals" [ref=f1e252] [cursor=pointer]:
+              - /url: /en-sa/exclusive-deals
+            - link "Shop Brands" [ref=f1e253] [cursor=pointer]:
+              - /url: /en-sa/stores
+            - link "Your Credit Score" [ref=f1e254] [cursor=pointer]:
+              - /url: /en-sa/your-credit-score
+            - link "Buyer Protection" [ref=f1e255] [cursor=pointer]:
+              - /url: /en-sa/buyer-protection
+            - link "Vulnerability Disclosure" [ref=f1e256] [cursor=pointer]:
+              - /url: /en-sa/responsible-disclosure
+            - link "Consumer Protection" [ref=f1e257] [cursor=pointer]:
+              - /url: https://files.tamara.co/public/website/Consumer_Protection_EN.pdf
+        - generic [ref=f1e258]:
+          - generic [ref=f1e259]:
+            - paragraph [ref=f1e261]: BUSINESS
+            - generic [ref=f1e262]:
+              - link "Business Signup" [ref=f1e263] [cursor=pointer]:
+                - /url: https://partners.tamara.co/onboarding?locale=en_US&utm_source=Website&utm_medium=Website_Footer_EN
+              - link "Business Login" [ref=f1e264] [cursor=pointer]:
+                - /url: https://partners.tamara.co/#/login?locale=en_US
+              - link "Business Solution" [ref=f1e265] [cursor=pointer]:
+                - /url: /en-sa/partners
+              - link "Success Stories" [ref=f1e266] [cursor=pointer]:
+                - /url: /en-sa/blog-category/case-study
+              - link "Tamara Ads" [ref=f1e267] [cursor=pointer]:
+                - /url: /en-sa/tamara-ads
+              - link "Branding & Marketing Guidelines" [ref=f1e268] [cursor=pointer]:
+                - /url: https://files.tamara.co/public/merchant/merchant-kit-10102025/tamara-merchant-kit-en.pdf
+          - generic [ref=f1e269]:
+            - paragraph [ref=f1e271]: INDUSTRIES
+            - generic [ref=f1e272]:
+              - link "Fashion" [ref=f1e273] [cursor=pointer]:
+                - /url: /en-sa/industry/fashion
+              - link "Electronics" [ref=f1e274] [cursor=pointer]:
+                - /url: /en-sa/industry/electronics
+              - link "Education" [ref=f1e275] [cursor=pointer]:
+                - /url: /en-sa/industry/education
+              - link "Healthcare" [ref=f1e276] [cursor=pointer]:
+                - /url: /en-sa/industry/healthcare
+              - link "Travel" [ref=f1e277] [cursor=pointer]:
+                - /url: /en-sa/industry/travel
+              - link "View all Industries" [ref=f1e278] [cursor=pointer]:
+                - /url: /en-sa/partners#industries
+        - generic [ref=f1e279]:
+          - paragraph [ref=f1e281]: INTEGRATION & TOOLS
+          - generic [ref=f1e282]:
+            - link "Salla" [ref=f1e283] [cursor=pointer]:
+              - /url: /en-sa/plugins/salla
+            - link "Shopify" [ref=f1e284] [cursor=pointer]:
+              - /url: /en-sa/plugins/shopify
+            - link "WooCommerce" [ref=f1e285] [cursor=pointer]:
+              - /url: /en-sa/plugins/woocommerce
+            - link "Zid" [ref=f1e286] [cursor=pointer]:
+              - /url: /en-sa/plugins/zid
+            - link "Magento" [ref=f1e287] [cursor=pointer]:
+              - /url: /en-sa/plugins/magento
+            - link "Paymob" [ref=f1e288] [cursor=pointer]:
+              - /url: /en-sa/plugins/pos/paymob
+            - link "View all Plugins" [ref=f1e289] [cursor=pointer]:
+              - /url: /en-sa/partners#plugins
+        - generic [ref=f1e290]:
+          - generic [ref=f1e291]:
+            - paragraph [ref=f1e293]: SUPPORT
+            - generic [ref=f1e294]:
+              - link "Help center" [ref=f1e295] [cursor=pointer]:
+                - /url: https://support.tamara.co/en-US
+              - 'link "Tel: 8001181118" [ref=f1e296] [cursor=pointer]':
+                - /url: tel:8001181118
+              - link "System Status" [ref=f1e297] [cursor=pointer]:
+                - /url: https://status.tamara.co/
+          - generic [ref=f1e298]:
+            - paragraph [ref=f1e300]: FOLLOW US
+            - generic [ref=f1e303]:
+              - link [ref=f1e304] [cursor=pointer]:
+                - /url: https://www.facebook.com/share/v/1BHBGEHpdN/
+              - link [ref=f1e305] [cursor=pointer]:
+                - /url: https://x.com/usetamaraen?s=21
+              - link [ref=f1e306] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/tamara/
+              - link [ref=f1e307] [cursor=pointer]:
+                - /url: https://www.instagram.com/usetamaraen
+              - link [ref=f1e308] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@usetamaraen
+        - generic [ref=f1e309]:
+          - button "Saudi Arabia keyboard_arrow_down" [ref=f1e312] [cursor=pointer]:
+            - generic [ref=f1e313]: Saudi Arabia
+            - generic [ref=f1e315]: keyboard_arrow_down
+          - generic [ref=f1e316]: Download the app
+      - generic [ref=f1e319]:
+        - link [ref=f1e320] [cursor=pointer]:
+          - /url: "#"
+        - generic [ref=f1e323]:
+          - paragraph [ref=f1e324]: Tamara Finance Company (a joint-stock Saudi company). Under the supervision and control of The Saudi Central Bank (SAMA). Under License No. 95/A Sh/202502.
+          - paragraph [ref=f1e325]: "The capital is 515,000,000 Saudi Riyals | Commercial Registration No: 1010627663 | Unified No: 7016874419."
+          - paragraph [ref=f1e326]: King Abdullah Branch Road, King Salman Dist. Building No. 2907, Postal Code 12444, Riyadh, Kingdom of Saudi Arabia.
+          - paragraph [ref=f1e327]: © 2026 Tamara. All Rights Reserved

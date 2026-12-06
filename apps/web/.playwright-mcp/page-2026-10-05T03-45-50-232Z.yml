@@ -1,0 +1,91 @@
+- generic [ref=f14e2]:
+  - banner [ref=f14e3]:
+    - generic [ref=f14e4]:
+      - img "فـزارع Mouzare" [ref=f14e6]
+      - navigation [ref=f14e7]:
+        - link "الرئيسية" [ref=f14e8] [cursor=pointer]:
+          - /url: "#"
+        - link "المتجر" [ref=f14e9] [cursor=pointer]:
+          - /url: "#"
+        - link "طلباتي" [ref=f14e10] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=f14e11]:
+        - button "3 سلة التسوق" [ref=f14e12]:
+          - generic [ref=f14e13]: "3"
+          - generic [ref=f14e18]: سلة التسوق
+        - button "حسابي" [ref=f14e19]
+  - main [ref=f14e24]:
+    - generic [ref=f14e26]:
+      - generic [ref=f14e27]:
+        - heading "مراجعة الطلب" [level=2] [ref=f14e28]
+        - paragraph [ref=f14e29]: تأكد من المنتجات قبل إتمام الشراء
+      - button "العودة للتسوق" [ref=f14e31]
+      - generic [ref=f14e34]:
+        - generic [ref=f14e35]: المنتج
+        - generic [ref=f14e36]: السعر (ر.س)
+        - generic [ref=f14e37]: الكمية
+        - generic [ref=f14e38]: الإجمالي (ر.س)
+      - generic [ref=f14e39]:
+        - generic [ref=f14e40]:
+          - img "خزان رش مبيدات بسعة 2000 لتر" [ref=f14e42]
+          - generic [ref=f14e43]:
+            - paragraph [ref=f14e44]: خزان رش مبيدات بسعة 2000 لتر
+            - paragraph [ref=f14e45]: نيرو مروحة - مقطور خلف الزراكتور
+        - generic [ref=f14e46]: 25,000
+        - generic [ref=f14e47]:
+          - button [ref=f14e48]
+          - button "−" [ref=f14e53]
+          - generic [ref=f14e54]: "1"
+          - button "+" [ref=f14e55]
+        - generic [ref=f14e56]: 25,000
+      - generic [ref=f14e57]:
+        - generic [ref=f14e58]:
+          - img "جرار زراعي 100 حصان" [ref=f14e60]
+          - generic [ref=f14e61]:
+            - paragraph [ref=f14e62]: جرار زراعي 100 حصان
+            - paragraph [ref=f14e63]: 4×4 - متعدد الاستخدامات
+        - generic [ref=f14e64]: 120,000
+        - generic [ref=f14e65]:
+          - button [ref=f14e66]
+          - button "−" [ref=f14e71]
+          - generic [ref=f14e72]: "1"
+          - button "+" [ref=f14e73]
+        - generic [ref=f14e74]: 120,000
+      - generic [ref=f14e75]:
+        - generic [ref=f14e76]:
+          - img "محراث أقراص زراعي" [ref=f14e78]
+          - generic [ref=f14e79]:
+            - paragraph [ref=f14e80]: محراث أقراص زراعي
+            - paragraph [ref=f14e81]: عرض 2.5 متر - للمحاصيل المختلفة
+        - generic [ref=f14e82]: 18,500
+        - generic [ref=f14e83]:
+          - button [ref=f14e84]
+          - button "−" [ref=f14e89]
+          - generic [ref=f14e90]: "1"
+          - button "+" [ref=f14e91]
+        - generic [ref=f14e92]: 18,500
+      - button "لديك رمز خصم؟" [ref=f14e94]
+      - generic [ref=f14e97]:
+        - generic [ref=f14e98]:
+          - generic [ref=f14e99]: 163,500 ر.س
+          - generic [ref=f14e100]: المجموع الفرعي
+        - generic [ref=f14e101]:
+          - generic [ref=f14e102]: مجاناً
+          - generic [ref=f14e106]: رسوم الشحن
+        - generic [ref=f14e107]:
+          - generic [ref=f14e108]: 163,500 ر.س
+          - generic [ref=f14e109]: إجمالي الطلب
+      - generic [ref=f14e110]:
+        - button "استكشف خيارات التمويل" [ref=f14e111]
+        - button "متابعة الدفع النقدي" [ref=f14e114]
+    - generic [ref=f14e115]:
+      - generic [ref=f14e116]:
+        - heading "مستقبل الزراعة يبدأ من هنا" [level=1] [ref=f14e117]: مستقبل الزراعةيبدأ من هنا
+        - paragraph [ref=f14e118]: معدات موثوقة .. لزراعة أكثر إنتاجية
+      - generic [ref=f14e119]:
+        - generic [ref=f14e125]:
+          - paragraph [ref=f14e126]: معدات أصلية
+          - paragraph [ref=f14e127]: من موردين معتمدين
+        - paragraph [ref=f14e136]: توصيل لجميع مناطق المملكة
+        - paragraph [ref=f14e143]: دعم قطاع الزراعة في السعودية
+        - paragraph [ref=f14e151]: خدمة عملاء مميزة

@@ -1,11 +1,16 @@
+'use client';
 import Link from 'next/link';
+import { useState } from 'react';
 
 // Generated from Figma node 261:68896 (Order Summary Page)
-export default function RiCheckout() {
+export default function RiCheckout({ onContinue }: { onContinue?: () => void }) {
+  const [terms, setTerms] = useState(false);
+  const [marketing, setMarketing] = useState(false);
+  const bothChecked = terms && marketing;
   return (
-    <div data-n="Order Summary Page" style={{width:1440,minHeight:1400,position:"relative",backgroundColor:"#07141A",overflow:"hidden",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
-      <div data-n="Container (Order Summary Page)" style={{width:1440,height:75,flexShrink:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"center",boxSizing:"border-box"}}>
-        <div data-n="Container" style={{width:1440,height:75,flexShrink:0,position:"relative",borderBottom:"1px solid rgba(215,218,212,0.2)",boxSizing:"border-box",display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
+    <div data-n="Order Summary Page" style={{width:"100%",minHeight:1400,position:"relative",backgroundColor:"#07141A",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
+      <div data-n="Container (Order Summary Page)" style={{width:"100%",height:75,flexShrink:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"center",boxSizing:"border-box"}}>
+        <div data-n="Container" style={{width:"100%",height:75,flexShrink:0,position:"relative",borderBottom:"1px solid rgba(215,218,212,0.2)",boxSizing:"border-box",display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
           <div data-n="Navigation:margin" style={{flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",padding:"0px 0px 0px 20px",boxSizing:"border-box"}}>
             <div data-n="Navigation" style={{height:74,flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",boxSizing:"border-box"}}>
               <img alt="" data-n="Home" src="/tamawal-ceer/svg/261-68901.svg" style={{height:74,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
@@ -45,14 +50,13 @@ export default function RiCheckout() {
           </div>
         </div>
       </div>
-      <div data-n="Body" style={{height:3388,alignSelf:"stretch",flexShrink:0,position:"relative",backgroundColor:"#FFFFFF"}}>
-        <div data-n="AppRoot" style={{position:"absolute",left:0,top:0,width:1440,height:3423,backgroundColor:"#07141A"}}>
-          <div data-n="CxStorefront" style={{position:"absolute",left:0,top:0,width:1440,height:3298,backgroundColor:"#07141A",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
-            <div data-n="CxPageLayout" style={{height:0,alignSelf:"stretch",flexShrink:0,position:"relative",backgroundImage:"linear-gradient(0deg, #212738 0%, #F1F1F1 0%)"}} />
+      <div data-n="Body" style={{height:3388,alignSelf:"stretch",flexShrink:0,position:"relative",backgroundColor:"#07141A",display:"flex",justifyContent:"center"}}>
+        <div data-n="AppRoot" style={{position:"relative",width:"100%",flexShrink:0,height:3423,backgroundColor:"#07141A"}}>
+          <div data-n="CxStorefront" style={{position:"absolute",left:0,top:0,width:"100%",height:3298,backgroundColor:"#07141A",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
             <div data-n="CxPageLayout" style={{alignSelf:"stretch",flexShrink:0,position:"relative",backgroundColor:"#07141A",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
               <div data-n="CxPageSlot" style={{height:0,flexShrink:0,position:"relative",display:"flex",justifyContent:"center",alignItems:"flex-start",boxSizing:"border-box"}}>
                 <div data-n="AppMultiSiteHeader" style={{flex:"1 0 0",minWidth:0,alignSelf:"stretch",position:"relative"}}>
-                  <div data-n="AppCeerHeader" style={{position:"absolute",left:0,top:0,width:1223,height:75,borderBottom:"1px solid rgba(215,218,212,0.2)",boxSizing:"border-box",display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
+                  <div data-n="AppCeerHeader" style={{position:"absolute",left:0,top:0,width:1223,height:75,borderBottom:"1px solid rgba(215,218,212,0.2)",boxSizing:"border-box",display:"none",justifyContent:"space-between",alignItems:"flex-start"}}>
                     <div data-n="Navigation" style={{width:421.99,height:74,flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",padding:"0px 0px 0px 20px",boxSizing:"border-box"}}>
                       <img alt="" data-n="Home" src="/tamawal-ceer/svg/261-68958.svg" style={{height:74,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                       <div data-n="Container" style={{height:74,flexShrink:0,position:"relative",borderRight:"1px solid rgba(215,218,212,0.2)",boxSizing:"border-box",display:"flex",gap:8,justifyContent:"center",alignItems:"center",padding:"0px 26px 0px 26px"}}>
@@ -90,7 +94,7 @@ export default function RiCheckout() {
                 </div>
               </div>
               <div data-n="CxPageSlot" style={{height:3298,alignSelf:"stretch",flexShrink:0,position:"relative",backgroundColor:"#0F1D22",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
-                <div data-n="Container" style={{height:2661.38,width:1223,marginLeft:108.5,flexShrink:0,position:"relative",backgroundColor:"#0F1D22",display:"grid",gridTemplateColumns:"1223px",gridTemplateRows:"2611.38px 0px 0px",boxSizing:"border-box"}}>
+                <div data-n="Container" style={{height:2661.38,width:1223,margin:"0 auto",flexShrink:0,position:"relative",backgroundColor:"#0F1D22",display:"grid",gridTemplateColumns:"1223px",gridTemplateRows:"2611.38px 0px 0px",boxSizing:"border-box"}}>
                   <div data-n="Container" style={{gridRow:"1 / span 1",gridColumn:"1 / span 1",justifySelf:"stretch",alignSelf:"stretch",minWidth:0,minHeight:0,position:"relative",display:"grid",gridTemplateColumns:"583px 550px",gridTemplateRows:"2531.38px",rowGap:10,columnGap:10,padding:40,boxSizing:"border-box"}}>
                     <div data-n="Section" style={{gridRow:"1 / span 1",gridColumn:"1 / span 1",justifySelf:"stretch",alignSelf:"stretch",minWidth:0,minHeight:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",padding:10,boxSizing:"border-box"}}>
                       <div data-n="AppCeerSummaryOrderDetails" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
@@ -667,10 +671,10 @@ export default function RiCheckout() {
                                 </div>
                                 <div data-n="Container" style={{width:480,flexShrink:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"center",padding:"24px 0px 0px 0px",boxSizing:"border-box"}}>
                                   <div data-n="Container" style={{width:298.5,flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:5,alignItems:"flex-start",boxSizing:"border-box"}}>
-                                    <div data-n="Label" style={{width:298.5,flexShrink:0,position:"relative",display:"flex",gap:10,alignItems:"flex-start",padding:"0px 0px 4px 0px",boxSizing:"border-box"}}>
+                                    <div data-n="Label" style={{width:298.5,flexShrink:0,position:"relative",display:"flex",gap:10,alignItems:"flex-start",padding:"0px 0px 4px 0px",boxSizing:"border-box",cursor:"pointer"}} onClick={() => setTerms(v => !v)}>
                                       <div data-n="Checkbox:margin" style={{flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",padding:"3px 0px 0px 0px",boxSizing:"border-box"}}>
-                                        <div data-n="Checkbox" style={{width:18,height:18,flexShrink:0,position:"relative",backgroundColor:"#0F1D22",border:"1px solid #DADADA",boxSizing:"border-box"}}>
-                                          <div data-n="Text" style={{position:"absolute",left:-668,top:-947.17,width:0,height:0,backgroundColor:"#DADADA"}} />
+                                        <div data-n="Checkbox" style={{width:18,height:18,flexShrink:0,position:"relative",backgroundColor: terms ? "#DADADA" : "#0F1D22",border:"1px solid #DADADA",boxSizing:"border-box",display:"flex",alignItems:"center",justifyContent:"center"}}>
+                                          {terms && <svg width="11" height="8" viewBox="0 0 11 8" fill="none"><path d="M1 3.5L4 6.5L10 1" stroke="#0F1D22" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>}
                                         </div>
                                       </div>
                                       <div data-n="Text" style={{width:270.5,height:39,flexShrink:0,position:"relative"}}>
@@ -678,10 +682,10 @@ export default function RiCheckout() {
                                         <p data-n="*" style={{margin:0,position:"absolute",left:86.27,top:28.5,height:13,fontFamily:"var(--font-ceer-text)",fontWeight:700,fontSize:13,lineHeight:"13px",color:"#DADADA",whiteSpace:"nowrap"}}>*</p>
                                       </div>
                                     </div>
-                                    <div data-n="Label" style={{width:298.5,flexShrink:0,position:"relative",display:"flex",gap:10,alignItems:"flex-start",padding:"0px 0px 4px 0px",boxSizing:"border-box"}}>
+                                    <div data-n="Label" style={{width:298.5,flexShrink:0,position:"relative",display:"flex",gap:10,alignItems:"flex-start",padding:"0px 0px 4px 0px",boxSizing:"border-box",cursor:"pointer"}} onClick={() => setMarketing(v => !v)}>
                                       <div data-n="Checkbox:margin" style={{flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",padding:"3px 0px 0px 0px",boxSizing:"border-box"}}>
-                                        <div data-n="Checkbox" style={{width:18,height:18,flexShrink:0,position:"relative",backgroundColor:"#0F1D22",border:"1px solid #DADADA",boxSizing:"border-box"}}>
-                                          <div data-n="Text" style={{position:"absolute",left:-668,top:-995.17,width:0,height:0,backgroundColor:"#DADADA"}} />
+                                        <div data-n="Checkbox" style={{width:18,height:18,flexShrink:0,position:"relative",backgroundColor: marketing ? "#DADADA" : "#0F1D22",border:"1px solid #DADADA",boxSizing:"border-box",display:"flex",alignItems:"center",justifyContent:"center"}}>
+                                          {marketing && <svg width="11" height="8" viewBox="0 0 11 8" fill="none"><path d="M1 3.5L4 6.5L10 1" stroke="#0F1D22" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>}
                                         </div>
                                       </div>
                                       <div data-n="Text" style={{flexShrink:0,position:"relative",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
@@ -689,10 +693,17 @@ export default function RiCheckout() {
                                       </div>
                                     </div>
                                   </div>
-                                  <Link href="/tamawal-ceer/register-interest/02-checkout-payment" data-n="Button" style={{textDecoration:"none",cursor:"pointer",width:171.5,height:52,flexShrink:0,position:"relative",backgroundColor:"#DADADA",opacity:0.6,display:"flex",gap:8,justifyContent:"center",alignItems:"center",padding:"0px 16px 0px 16px",boxSizing:"border-box"}}>
-                                    <p data-n="Save & Continue" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"16px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Save &amp; Continue</p>
-                                    <img alt="" data-n="Icon:translate" src="/tamawal-ceer/svg/I261-69308-195-40258.svg" style={{width:12,height:8,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                                  </Link>
+                                  {bothChecked ? (
+                                    <div data-n="Button" onClick={onContinue} style={{cursor:"pointer",width:171.5,height:52,flexShrink:0,position:"relative",backgroundColor:"#DADADA",opacity:1,display:"flex",gap:8,justifyContent:"center",alignItems:"center",padding:"0px 16px 0px 16px",boxSizing:"border-box"}}>
+                                      <p data-n="Save & Continue" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"16px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Save &amp; Continue</p>
+                                      <img alt="" data-n="Icon:translate" src="/tamawal-ceer/svg/I261-69308-195-40258.svg" style={{width:12,height:8,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
+                                    </div>
+                                  ) : (
+                                    <div data-n="Button" style={{width:171.5,height:52,flexShrink:0,position:"relative",backgroundColor:"#DADADA",opacity:0.6,display:"flex",gap:8,justifyContent:"center",alignItems:"center",padding:"0px 16px 0px 16px",boxSizing:"border-box",cursor:"not-allowed"}}>
+                                      <p data-n="Save & Continue" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"16px",color:"#1D2D33",textTransform:"uppercase",textAlign:"center",whiteSpace:"nowrap"}}>Save &amp; Continue</p>
+                                      <img alt="" data-n="Icon:translate" src="/tamawal-ceer/svg/I261-69308-195-40258.svg" style={{width:12,height:8,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
+                                    </div>
+                                  )}
                                 </div>
                               </div>
                             </div>

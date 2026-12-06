@@ -1,0 +1,4 @@
+- generic [ref=e1]:
+  - generic [ref=e2]: 🖥️
+  - heading "Screen too small" [level=2] [ref=e3]
+  - paragraph [ref=e4]: This dashboard is designed for wide screens. Please open it on a laptop or desktop for the best experience.

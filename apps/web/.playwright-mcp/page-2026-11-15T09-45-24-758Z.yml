@@ -1,0 +1,313 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - img "Tamawal" [ref=e6]
+          - navigation [ref=e7]:
+            - link "أفراد" [ref=e371] [cursor=pointer]:
+              - /url: "#"
+            - link "أعمال" [ref=e372] [cursor=pointer]:
+              - /url: "#"
+            - link "كيف يعمل" [ref=e373] [cursor=pointer]:
+              - /url: "#how-it-works"
+            - link "إجراءات" [ref=e374] [cursor=pointer]:
+              - /url: "#"
+            - link "الأسئلة الشائعة" [ref=e375] [cursor=pointer]:
+              - /url: "#faq"
+        - generic [ref=e13]:
+          - button "Toggle dark mode" [ref=e376]
+          - button "EN" [active] [ref=e380]
+          - link "تسجيل الدخول" [ref=e381] [cursor=pointer]:
+            - /url: "#"
+          - link "انضم" [ref=e382] [cursor=pointer]:
+            - /url: /tamweel-web/hub
+    - generic:
+      - generic:
+        - generic:
+          - img "Tamawal"
+          - navigation:
+            - link "أفراد":
+              - /url: "#"
+            - link "أعمال":
+              - /url: "#"
+            - link "كيف يعمل":
+              - /url: "#how-it-works"
+            - link "إجراءات":
+              - /url: "#"
+            - link "الأسئلة الشائعة":
+              - /url: "#faq"
+        - generic:
+          - button "Toggle dark mode"
+          - button "EN"
+          - link "تسجيل الدخول":
+            - /url: "#"
+          - link "انضم":
+            - /url: /tamweel-web/hub
+    - generic [ref=e20]:
+      - generic [ref=e22]:
+        - heading "قارن. قدّم. احصل على تمويلك." [level=1] [ref=e383]: قارن. قدّم.احصل على تمويلك.
+        - paragraph [ref=e25]: تامول يربطك بأكثر من 15 بنكاً سعودياً في مكان واحد. احصل على عروض تمويل حقيقية في دقائق — بدون أوراق ولا زيارة فروع.
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - img "QR Code" [ref=e29]
+            - paragraph [ref=e30]: حمّل التطبيق
+          - paragraph [ref=e32]: تحقق من جودتك مباشرة
+      - generic [ref=e35]:
+        - img "Tamawal user with car and Riyadh skyline" [ref=e37]
+        - generic:
+          - img "Licensed by SAMA"
+    - generic [ref=e40]:
+      - paragraph [ref=e41]: موثوق من أكثر من ١٥ بنكاً وشركة تمويل
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - img "quara" [ref=e45]
+          - img "alraedah" [ref=e46]
+          - img "nayifat" [ref=e47]
+          - img "osoul" [ref=e48]
+          - img "osoul" [ref=e49]
+          - img "alraedah" [ref=e50]
+          - img "osoul" [ref=e51]
+        - generic [ref=e52]:
+          - img "quara" [ref=e53]
+          - img "alraedah" [ref=e54]
+          - img "nayifat" [ref=e55]
+          - img "osoul" [ref=e56]
+          - img "osoul" [ref=e57]
+          - img "alraedah" [ref=e58]
+          - img "osoul" [ref=e59]
+    - paragraph [ref=e61]:
+      - generic [ref=e62]: تامول
+      - generic [ref=e63]: يجعل
+      - generic [ref=e64]: التمويل
+      - generic [ref=e65]: سهلاً
+      - generic [ref=e66]: .
+      - generic [ref=e67]: مبني
+      - generic [ref=e68]: على
+      - generic [ref=e69]: الثقة،
+      - generic [ref=e70]: مرخّص
+      - generic [ref=e71]: من
+      - generic [ref=e72]: ساما
+      - generic [ref=e73]: ،
+      - generic [ref=e74]: ومصمّم
+      - generic [ref=e75]: لتتمكن
+      - generic [ref=e76]: من
+      - generic [ref=e77]: مقارنة
+      - generic [ref=e80]: عروض
+      - generic [ref=e81]: حقيقية
+      - generic [ref=e82]: في
+      - generic [ref=e83]: دقائق
+      - generic [ref=e84]: —
+      - generic [ref=e85]: أينما
+      - generic [ref=e86]: كنت.
+    - generic [ref=e90]:
+      - generic:
+        - generic: تمويل السيارات
+        - generic:
+          - paragraph: انطلق بأفضل سعر تمويل
+      - generic [ref=e97]:
+        - generic [ref=e98]: بطاقات الائتمان
+        - paragraph [ref=e101]: بطاقات تناسب أسلوب حياتك
+      - generic [ref=e104]:
+        - generic [ref=e105]: العقارات
+        - paragraph [ref=e108]: منزل أحلامك بتمويل ميسّر
+      - generic [ref=e112]:
+        - generic [ref=e113]: القروض الشخصية
+        - paragraph [ref=e116]: موافقة في أقل من ٢٤ ساعة
+    - generic [ref=e117]:
+      - generic [ref=e118]:
+        - heading "مقارنة التمويل. القرار في دقائق." [level=2] [ref=e384]:
+          - generic [ref=e121]: مقارنة التمويل.
+          - generic [ref=e122]: القرار في دقائق.
+        - paragraph [ref=e123]: أربع خطوات بسيطة من المقارنة إلى الأموال في حسابك.
+      - generic [ref=e323]:
+        - generic [ref=e325]:
+          - generic [ref=e326]: STEP 01
+          - heading "قدّم طلبك بأمان مع تموّل" [level=2] [ref=e385]
+          - paragraph [ref=e328]: تحقّق من هويتك عبر نفاذ، وشارك بياناتك بموافقتك فقط.
+          - list [ref=e329]:
+            - listitem [ref=e330]: التحقق من الهوية عبر نفاذ
+            - listitem [ref=e331]: تشفير كامل للبيانات
+            - listitem [ref=e332]: أنت تتحكّم في كل موافقة
+        - generic [ref=e334]:
+          - generic [ref=e335]: STEP 02
+          - heading "قارن العروض" [level=2] [ref=e386]
+          - paragraph [ref=e337]: "جميع العروض المتاحة لك جنبًا إلى جنب: القسط الشهري والنسبة السنوية والتكلفة الإجمالية."
+          - list [ref=e338]:
+            - listitem [ref=e339]: مرتّبة حسب التكلفة الإجمالية
+            - listitem [ref=e340]: فلترة حسب المدة والمبلغ
+            - listitem [ref=e341]: احفظ العروض لوقت لاحق
+        - generic [ref=e343]:
+          - generic [ref=e344]: STEP 03
+          - heading "استلم تمويلك" [level=2] [ref=e387]
+          - paragraph [ref=e346]: اقبل العرض، ووقّع رقميًا، واستلم المبلغ مباشرة في حسابك البنكي.
+          - list [ref=e347]:
+            - listitem [ref=e348]: توقيع العقد إلكترونيًا
+            - listitem [ref=e349]: تابع كل خطوة لحظيًا
+            - listitem [ref=e350]: التحويل إلى الآيبان مباشرة
+    - generic [ref=e354]:
+      - generic [ref=e355]:
+        - generic: مرخّصة من ساما
+        - generic: عروض من عدة بنوك
+        - generic: تحقق فوري عبر نفاذ
+        - generic: بدون أوراق
+        - generic: متوافق مع الشريعة
+        - generic: بدون رسوم خفية
+        - generic: موافقة مبدئية خلال دقائق
+        - generic: تقرير سمة تلقائي
+        - generic: ١طلب واحد
+        - generic: ٣دقائق
+        - generic: ٠أوراق
+        - generic: ١٠٠٪رقمي
+        - generic: ٢٤/٧متاح
+        - generic: ٠زيارات للفرع
+      - generic [ref=e359]: مرخّصة من ساما
+    - generic [ref=e126]:
+      - paragraph [ref=e128]: تمويل يمكنك الوثوق به
+      - paragraph [ref=e129]: جاهز عندما تكون أنت جاهزاً. حمّل التطبيق، أو اكتشف ما تستحق أدناه!
+    - generic [ref=e131]:
+      - generic [ref=e132]:
+        - generic [ref=e133]:
+          - generic [ref=e134]: تحميل
+          - heading "حمّل التطبيق" [level=2] [ref=e388]
+          - paragraph [ref=e136]: احصل على تجربة تامول الكاملة على هاتفك. متاح على iOS وAndroid.
+          - generic [ref=e137]:
+            - button "انضم" [ref=e389]
+            - button "حمّل التطبيق" [ref=e390]
+        - generic [ref=e140]:
+          - paragraph [ref=e143]: امسح للتحميل
+          - generic [ref=e144]:
+            - img "Download on the App Store" [ref=e145]
+            - img "Get it on Google Play" [ref=e146]
+      - generic [ref=e147]:
+        - generic [ref=e148]:
+          - generic [ref=e149]: LIVE CHECK
+          - paragraph [ref=e151]: ابحث عن أفضل قرض لك
+          - generic [ref=e154]:
+            - button "نموذج" [ref=e391]
+            - button "محادثة" [ref=e392]
+        - generic [ref=e157]:
+          - generic [ref=e158]:
+            - paragraph [ref=e159]: اختر نوع القرض
+            - generic [ref=e160]:
+              - button "قرض شخصي" [ref=e393]
+              - button "عقار" [ref=e394]
+              - button "قرض سيارة" [ref=e395]
+              - button "بطاقة ائتمان" [ref=e396]
+          - generic [ref=e165]:
+            - generic [ref=e166]:
+              - paragraph [ref=e167]: راتبك الشهري
+              - paragraph [ref=e168]: "*"
+            - generic [ref=e169]:
+              - img "SAR" [ref=e170]
+              - generic [ref=e171]: 7,000.00
+            - generic [ref=e172]:
+              - generic [ref=e173]:
+                - img "SAR" [ref=e174]
+                - text: 1 K
+              - generic [ref=e175]:
+                - img "SAR" [ref=e176]
+                - text: 100 K
+          - generic [ref=e177]:
+            - paragraph [ref=e178]: هل لديك قروض نشطة؟
+            - generic [ref=e179]:
+              - button "نعم" [ref=e397]
+              - button "لا" [ref=e398]
+          - generic [ref=e182]:
+            - paragraph [ref=e183]: اختر الغرض من القرض
+            - button "تجديد المنزل وتحسينه" [ref=e399] [cursor=pointer]
+        - button "متابعة" [disabled] [ref=e400]
+    - generic [ref=e195]:
+      - heading "أسئلة قد تخطر على بالك" [level=2] [ref=e401]
+      - generic [ref=e197]:
+        - button "ما هو تامول وكيف يعمل؟" [ref=e403]
+        - button "أين يمكنني استخدام تامول؟" [ref=e409]
+        - button "هل يمكنني التقديم عبر الإنترنت وعبر التطبيق أيضاً؟" [ref=e415]
+        - button "كيف أسجل في تامول؟" [ref=e421]
+        - button "ما منتجات التمويل المتاحة على تامول؟" [ref=e427]
+        - button "هل يؤثر التحقق من الأهلية على درجتي الائتمانية؟" [ref=e433]
+        - button "كيف أكمل طلب التمويل؟" [ref=e439]
+        - button "ماذا يحدث إذا لم يُوافق على طلبي؟" [ref=e445]
+        - button "هل معلوماتي الشخصية آمنة مع تامول؟" [ref=e451]
+    - contentinfo [ref=e246]:
+      - generic [ref=e248]:
+        - generic [ref=e249]:
+          - generic [ref=e250]: Tamawal®
+          - generic [ref=e252]:
+            - img "Saudi Central Bank" [ref=e253]
+            - paragraph [ref=e254]: تامول® يخضع للإشراف والتنظيم من قِبل البنك المركزي السعودي بموجب الترخيص رقم 98/N M/202504
+        - generic [ref=e255]:
+          - generic [ref=e256]:
+            - generic [ref=e257]:
+              - paragraph [ref=e258]: من نحن
+              - generic [ref=e259]:
+                - link "تعرّف علينا" [ref=e456] [cursor=pointer]:
+                  - /url: "#"
+                - link "منتجاتنا" [ref=e457] [cursor=pointer]:
+                  - /url: "#"
+                - link "قيمنا" [ref=e458] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=e263]:
+              - paragraph [ref=e264]: قانوني
+              - generic [ref=e265]:
+                - link "الشروط والأحكام" [ref=e459] [cursor=pointer]:
+                  - /url: "#"
+                - link "حماية البيانات والخصوصية" [ref=e460] [cursor=pointer]:
+                  - /url: "#"
+                - link "مبادئ حماية العملاء" [ref=e461] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=e269]:
+              - paragraph [ref=e270]: اتخذ خطوة
+              - generic [ref=e271]:
+                - link "كن شريكاً" [ref=e462] [cursor=pointer]:
+                  - /url: "#"
+                - link "كن عميلاً" [ref=e463] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=e274]:
+              - paragraph [ref=e275]: خدمة العملاء
+              - generic [ref=e276]:
+                - link "اقتراح" [ref=e464] [cursor=pointer]:
+                  - /url: "#"
+                - link "شكوى" [ref=e465] [cursor=pointer]:
+                  - /url: "#"
+                - link "الإبلاغ عن مخالفة" [ref=e466] [cursor=pointer]:
+                  - /url: "#"
+                - link "الإبلاغ عن احتيال مالي" [ref=e467] [cursor=pointer]:
+                  - /url: "#"
+          - generic [ref=e282]:
+            - generic [ref=e283]:
+              - paragraph [ref=e284]: تواصل معنا
+              - generic [ref=e285]:
+                - link "info@tamawal.sa" [ref=e287] [cursor=pointer]:
+                  - /url: mailto:info@tamawal.sa
+                - link "011 512 3870" [ref=e289] [cursor=pointer]:
+                  - /url: tel:011 512 3870
+                - link "800 100 0276" [ref=e291] [cursor=pointer]:
+                  - /url: tel:800 100 0276
+            - generic [ref=e292]:
+              - paragraph [ref=e293]: العنوان
+              - paragraph [ref=e295]: شارع العليا (٤٠٣)، الرياض، المملكة العربية السعودية
+            - generic [ref=e296]:
+              - generic [ref=e297]:
+                - paragraph [ref=e298]: ساعات العمل
+                - paragraph [ref=e299]: ٠٩:٠٠ – ١٧:٠٠
+              - generic [ref=e300]:
+                - paragraph [ref=e301]: أيام العمل
+                - paragraph [ref=e302]: الأحد – الخميس
+            - generic [ref=e303]:
+              - paragraph [ref=e304]: وسائل التواصل الاجتماعي
+              - generic [ref=e305]:
+                - img "LinkedIn" [ref=e306]
+                - img "X" [ref=e308]
+              - link "الأسئلة الشائعة" [ref=e468] [cursor=pointer]:
+                - /url: "#"
+      - generic [ref=e311]:
+        - paragraph: Tamawal®
+      - generic [ref=e313]:
+        - paragraph [ref=e314]: © 2026 تامول. جميع الحقوق محفوظة.
+        - paragraph [ref=e315]: مرخص من ساما
+    - generic:
+      - generic:
+        - img "QR Code"
+      - button "تحقق"
+  - alert [ref=e316]

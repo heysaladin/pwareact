@@ -1,0 +1,240 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - banner [ref=f3e3]:
+      - generic [ref=f3e4]:
+        - generic [ref=f3e5]:
+          - img "Tamawal" [ref=f3e6]
+          - navigation [ref=f3e7]:
+            - link "Personal" [ref=f3e8] [cursor=pointer]:
+              - /url: "#"
+            - link "Business" [ref=f3e9] [cursor=pointer]:
+              - /url: "#"
+            - link "How it works" [ref=f3e10] [cursor=pointer]:
+              - /url: "#how-it-works"
+            - link "FAQ" [ref=f3e11] [cursor=pointer]:
+              - /url: "#faq"
+        - generic [ref=f3e12]:
+          - button "عربي" [ref=f3e13]
+          - link "Sign in" [ref=f3e14] [cursor=pointer]:
+            - /url: "#"
+          - link "Get Started" [ref=f3e15] [cursor=pointer]:
+            - /url: /tamweel-web/hub
+    - generic:
+      - generic:
+        - generic:
+          - img "Tamawal"
+          - navigation:
+            - link "Personal":
+              - /url: "#"
+            - link "Business":
+              - /url: "#"
+            - link "How it works":
+              - /url: "#how-it-works"
+            - link "FAQ":
+              - /url: "#faq"
+        - generic:
+          - button "عربي"
+          - link "Sign in":
+            - /url: "#"
+          - link "Get Started":
+            - /url: /tamweel-web/hub
+    - generic [ref=f3e16]:
+      - generic [ref=f3e18]:
+        - heading "Compare. Apply. Get Funded." [level=1] [ref=f3e20]: Compare. Apply.Get Funded.
+        - paragraph [ref=f3e21]: Tamawal connects you to 15+ Saudi banks in one place. Get real financing offers in minutes — no paperwork, no branch visits.
+        - generic [ref=f3e22]:
+          - generic [ref=f3e23]:
+            - img "QR Code" [ref=f3e25]
+            - paragraph [ref=f3e26]: Get the app
+          - paragraph [ref=f3e28]: Check your quality live
+      - img "Tamawal user with car and Riyadh skyline" [ref=f3e34]
+    - generic [ref=f3e38]:
+      - paragraph [ref=f3e39]: TRUSTED BY 15+ BANKS & FINANCE COMPANIES
+      - generic [ref=f3e41]:
+        - generic [ref=f3e42]:
+          - img "quara" [ref=f3e43]
+          - img "alraedah" [ref=f3e44]
+          - img "nayifat" [ref=f3e45]
+          - img "osoul" [ref=f3e46]
+          - img "osoul" [ref=f3e47]
+          - img "alraedah" [ref=f3e48]
+          - img "osoul" [ref=f3e49]
+        - generic [ref=f3e50]:
+          - img "quara" [ref=f3e51]
+          - img "alraedah" [ref=f3e52]
+          - img "nayifat" [ref=f3e53]
+          - img "osoul" [ref=f3e54]
+          - img "osoul" [ref=f3e55]
+          - img "alraedah" [ref=f3e56]
+          - img "osoul" [ref=f3e57]
+    - paragraph [ref=f3e59]: Tamawal makes financing effortless. Built on trust, regulated by SAMA, and designed so you can compare real offers in minutes — wherever life takes you.
+    - generic [ref=f3e61]:
+      - generic:
+        - generic: CAR FINANCING
+        - generic:
+          - paragraph: Drive away
+          - paragraph: with the best rate
+      - generic [ref=f3e66]:
+        - generic [ref=f3e67]: CREDIT CARDS
+        - generic [ref=f3e69]:
+          - paragraph [ref=f3e70]: Cards that
+          - paragraph [ref=f3e71]: fit your lifestyle
+      - generic [ref=f3e73]:
+        - generic [ref=f3e74]: REAL ESTATE
+        - generic [ref=f3e76]:
+          - paragraph [ref=f3e77]: Your dream home,
+          - paragraph [ref=f3e78]: financed
+      - generic [ref=f3e80]:
+        - generic [ref=f3e81]: PERSONAL LOANS
+        - generic [ref=f3e83]:
+          - paragraph [ref=f3e84]: Approved in
+          - paragraph [ref=f3e85]: as little as 24h
+    - generic [ref=f3e87]:
+      - heading "Financing, compared. Decided in minutes." [level=2] [ref=f3e89]:
+        - generic [ref=f3e90]: Financing, compared.
+        - generic [ref=f3e91]: Decided in minutes.
+      - paragraph [ref=f3e92]: Four simple steps from comparing to cash in your account.
+    - generic [ref=f3e95]:
+      - generic:
+        - img "Licensed by SAMA"
+      - generic [ref=f3e98]:
+        - paragraph [ref=f3e99]: Download
+        - heading "Download the App" [level=3] [ref=f3e100]
+        - paragraph [ref=f3e101]: Get the full Tamawal experience on your phone. Available on iOS and Android.
+        - generic [ref=f3e102]:
+          - img "App Store" [ref=f3e103]
+          - img "Google Play" [ref=f3e104]
+      - generic [ref=f3e106]:
+        - paragraph [ref=f3e108]: Find the best loan for you
+        - generic [ref=f3e109]:
+          - generic [ref=f3e110]:
+            - paragraph [ref=f3e111]: Select Loan Type
+            - generic [ref=f3e112]:
+              - button "Personal Loan" [ref=f3e113]
+              - button "Real Estate" [ref=f3e114]
+              - button "Car Loan" [ref=f3e115]
+              - button "Card Finance" [ref=f3e116]
+          - generic [ref=f3e117]:
+            - generic [ref=f3e118]:
+              - paragraph [ref=f3e119]: Your Monthly Salary
+              - paragraph [ref=f3e120]: "*"
+            - generic [ref=f3e121]:
+              - img "SAR" [ref=f3e122]
+              - generic [ref=f3e123]: 7,000.00
+            - generic [ref=f3e124]:
+              - generic [ref=f3e125]:
+                - img "SAR" [ref=f3e126]
+                - text: 1 K
+              - slider [ref=f3e127]: "7000"
+              - generic [ref=f3e128]:
+                - img "SAR" [ref=f3e129]
+                - text: 100 K
+          - generic [ref=f3e130]:
+            - paragraph [ref=f3e131]: Do you have active loans?
+            - generic [ref=f3e132]:
+              - button "YES" [ref=f3e133]
+              - button "NO" [ref=f3e134]
+          - generic [ref=f3e135]:
+            - paragraph [ref=f3e136]: Select Loan Purpose
+            - button "Renovation & Home Improvements" [ref=f3e138] [cursor=pointer]
+        - button "Continue" [disabled] [ref=f3e143]
+    - generic [ref=f3e148]:
+      - paragraph [ref=f3e150]: Licensed & Regulated by SAMA
+      - paragraph [ref=f3e151]: Your safety, always on
+      - paragraph [ref=f3e152]: Bank-grade encryption, Nafath identity checks, and you control every consent. Checking your eligibility never affects your credit score.
+      - img "Security shield" [ref=f3e153]
+    - generic [ref=f3e159]:
+      - heading "Questions you might ask" [level=2] [ref=f3e160]
+      - generic [ref=f3e161]:
+        - button "What types of financial services does Tamawal offer?" [ref=f3e163]
+        - button "Can you provide an overview of Tamawal's product range?" [ref=f3e169]
+        - button "How does Tamawal assist customers in obtaining financing?" [ref=f3e175]
+        - button "Is Tamawal's financing model compliant with Sharia law?" [ref=f3e181]
+        - button "Will checking my eligibility affect my credit score?" [ref=f3e187]
+        - button "How do I sign up for Tamawal?" [ref=f3e193]
+        - button "What happens if my application is not approved?" [ref=f3e199]
+        - button "Is my personal information secure with Tamawal?" [ref=f3e205]
+    - contentinfo [ref=f3e210]:
+      - generic [ref=f3e212]:
+        - generic [ref=f3e213]:
+          - generic [ref=f3e214]: Tamawal®
+          - generic [ref=f3e216]:
+            - img "Saudi Central Bank" [ref=f3e217]
+            - paragraph [ref=f3e218]: Tamawal® is supervised and regulated by the Saudi Central Bank under license No. 98/N M/202504
+        - generic [ref=f3e219]:
+          - generic [ref=f3e220]:
+            - generic [ref=f3e221]:
+              - paragraph [ref=f3e222]: About us
+              - generic [ref=f3e223]:
+                - link "Who we are" [ref=f3e224] [cursor=pointer]:
+                  - /url: "#"
+                - link "Our products" [ref=f3e225] [cursor=pointer]:
+                  - /url: "#"
+                - link "Our values" [ref=f3e226] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=f3e227]:
+              - paragraph [ref=f3e228]: Legal
+              - generic [ref=f3e229]:
+                - link "Terms and Conditions" [ref=f3e230] [cursor=pointer]:
+                  - /url: "#"
+                - link "Data Protection and Privacy" [ref=f3e231] [cursor=pointer]:
+                  - /url: "#"
+                - link "Customer Protection Principles" [ref=f3e232] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=f3e233]:
+              - paragraph [ref=f3e234]: Take actions
+              - generic [ref=f3e235]:
+                - link "Be a partner" [ref=f3e236] [cursor=pointer]:
+                  - /url: "#"
+                - link "Be a customer" [ref=f3e237] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=f3e238]:
+              - paragraph [ref=f3e239]: Customer Care
+              - generic [ref=f3e240]:
+                - link "Suggestion" [ref=f3e241] [cursor=pointer]:
+                  - /url: "#"
+                - link "Complaint" [ref=f3e242] [cursor=pointer]:
+                  - /url: "#"
+                - link "Report a Violation" [ref=f3e243] [cursor=pointer]:
+                  - /url: "#"
+                - link "Report Financial Fraud" [ref=f3e244] [cursor=pointer]:
+                  - /url: "#"
+          - generic [ref=f3e246]:
+            - generic [ref=f3e247]:
+              - paragraph [ref=f3e248]: Contact us
+              - generic [ref=f3e249]:
+                - link "info@tamawal.sa" [ref=f3e251] [cursor=pointer]:
+                  - /url: mailto:info@tamawal.sa
+                - link "011 512 3870" [ref=f3e253] [cursor=pointer]:
+                  - /url: tel:011 512 3870
+                - link "800 100 0276" [ref=f3e255] [cursor=pointer]:
+                  - /url: tel:800 100 0276
+            - generic [ref=f3e256]:
+              - paragraph [ref=f3e257]: Address
+              - paragraph [ref=f3e259]: Al Olaya (403) street, Riyadh, Saudi Arabia
+            - generic [ref=f3e260]:
+              - generic [ref=f3e261]:
+                - paragraph [ref=f3e262]: Working hours
+                - paragraph [ref=f3e263]: 09:00 – 17:00
+              - generic [ref=f3e264]:
+                - paragraph [ref=f3e265]: Working days
+                - paragraph [ref=f3e266]: Sunday – Thursday
+            - generic [ref=f3e267]:
+              - paragraph [ref=f3e268]: Social media
+              - generic [ref=f3e269]:
+                - img "LinkedIn" [ref=f3e270]
+                - img "X" [ref=f3e272]
+              - link "FAQs" [ref=f3e273] [cursor=pointer]:
+                - /url: "#"
+      - generic [ref=f3e275]:
+        - paragraph: Tamawal®
+      - generic [ref=f3e277]:
+        - paragraph [ref=f3e278]: © 2026 Tamawal. All rights reserved.
+        - paragraph [ref=f3e279]: Regulated by SAMA
+    - generic:
+      - generic:
+        - generic:
+          - img "QR Code"
+      - generic:
+        - button "Check live"
+  - alert [ref=f3e280]

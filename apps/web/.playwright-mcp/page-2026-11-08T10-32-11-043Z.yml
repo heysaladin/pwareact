@@ -1,0 +1,253 @@
+- generic [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - generic [ref=f4e3]:
+      - generic [ref=f4e4]:
+        - img "Tamawal" [ref=f4e5]
+        - navigation [ref=f4e6]:
+          - link "Personal" [ref=f4e7] [cursor=pointer]:
+            - /url: "#"
+          - link "Business" [ref=f4e8] [cursor=pointer]:
+            - /url: "#"
+          - link "How it works" [ref=f4e9] [cursor=pointer]:
+            - /url: "#how-it-works"
+          - link "Action" [ref=f4e10] [cursor=pointer]:
+            - /url: "#"
+          - link "FAQ" [ref=f4e11] [cursor=pointer]:
+            - /url: "#faq"
+      - generic [ref=f4e12]:
+        - button "عربي" [ref=f4e13]
+        - link "Sign in" [ref=f4e14] [cursor=pointer]:
+          - /url: "#"
+        - link "Join" [ref=f4e15] [cursor=pointer]:
+          - /url: /tamweel-web/hub
+    - generic [ref=f4e16]:
+      - generic [ref=f4e18]:
+        - heading "Compare. Apply. Get Funded." [level=1] [ref=f4e20]: Compare. Apply.Get Funded.
+        - paragraph [ref=f4e21]: Tamawal connects you to 15+ Saudi banks in one place. Get real financing offers in minutes — no paperwork, no branch visits.
+        - generic [ref=f4e22]:
+          - generic [ref=f4e23]:
+            - img "QR Code" [ref=f4e25]
+            - paragraph [ref=f4e26]: Download the App
+          - paragraph [ref=f4e28]: Check your quality live
+      - generic [ref=f4e31]:
+        - img "Tamawal user with car and Riyadh skyline" [ref=f4e33]
+        - generic:
+          - img "Licensed by SAMA"
+    - generic [ref=f4e36]:
+      - paragraph [ref=f4e37]: TRUSTED BY 15+ BANKS & FINANCE COMPANIES
+      - generic [ref=f4e39]:
+        - generic [ref=f4e40]:
+          - img "quara" [ref=f4e41]
+          - img "alraedah" [ref=f4e42]
+          - img "nayifat" [ref=f4e43]
+          - img "osoul" [ref=f4e44]
+          - img "osoul" [ref=f4e45]
+          - img "alraedah" [ref=f4e46]
+          - img "osoul" [ref=f4e47]
+        - generic [ref=f4e48]:
+          - img "quara" [ref=f4e49]
+          - img "alraedah" [ref=f4e50]
+          - img "nayifat" [ref=f4e51]
+          - img "osoul" [ref=f4e52]
+          - img "osoul" [ref=f4e53]
+          - img "alraedah" [ref=f4e54]
+          - img "osoul" [ref=f4e55]
+    - paragraph [ref=f4e57]: Tamawal makes financing effortless. Built on trust, regulated by SAMA, and designed so you can compare real offers in minutes — wherever life takes you.
+    - generic [ref=f4e59]:
+      - generic:
+        - generic: CAR FINANCING
+        - generic:
+          - paragraph: Drive away with the best rate
+      - generic [ref=f4e66]:
+        - generic [ref=f4e67]: CREDIT CARDS
+        - paragraph [ref=f4e70]: Cards that fit your lifestyle
+      - generic [ref=f4e73]:
+        - generic [ref=f4e74]: REAL ESTATE
+        - paragraph [ref=f4e77]: Your dream home, financed
+      - generic [ref=f4e81]:
+        - generic [ref=f4e82]: PERSONAL LOANS
+        - paragraph [ref=f4e85]: Approved in as little as 24h
+    - generic [ref=f4e86]:
+      - generic [ref=f4e87]:
+        - heading "Financing, compared. Decided in minutes." [level=2] [ref=f4e89]:
+          - generic [ref=f4e90]: Financing, compared.
+          - generic [ref=f4e91]: Decided in minutes.
+        - paragraph [ref=f4e92]: Four simple steps from comparing to cash in your account.
+      - generic [ref=f4e95]:
+        - generic [ref=f4e97]:
+          - generic [ref=f4e98]: STEP 01
+          - heading "Apply securely with Tamawal" [level=2] [ref=f4e99]
+          - paragraph [ref=f4e100]: Verify your identity with Nafath and share your data only with your consent.
+          - list [ref=f4e101]:
+            - listitem [ref=f4e102]: Nafath identity check
+            - listitem [ref=f4e103]: Encrypted end to end
+            - listitem [ref=f4e104]: You control every consent
+        - generic [ref=f4e106]:
+          - generic [ref=f4e107]: STEP 02
+          - heading "Search, Find n' Compare offers" [level=2] [ref=f4e108]
+          - paragraph [ref=f4e109]: "Every eligible offer side by side: monthly installment, APR and total cost."
+          - list [ref=f4e110]:
+            - listitem [ref=f4e111]: Ranked by total cost
+            - listitem [ref=f4e112]: Filter by tenure and amount
+            - listitem [ref=f4e113]: Save offers for later
+        - generic [ref=f4e115]:
+          - generic [ref=f4e116]: STEP 03
+          - heading "Get your money" [level=2] [ref=f4e117]
+          - paragraph [ref=f4e118]: Accept, sign digitally, and receive funds directly in your bank account.
+          - list [ref=f4e119]:
+            - listitem [ref=f4e120]: Digital contract signing
+            - listitem [ref=f4e121]: Track every step live
+            - listitem [ref=f4e122]: Funds to your IBAN
+    - generic [ref=f4e124]:
+      - generic [ref=f4e125]:
+        - generic: SAMA Licensed
+        - generic: Compare bank offers
+        - generic: Instant Nafath check
+        - generic: No paperwork
+        - generic: Sharia compliant
+        - generic: No hidden fees
+        - generic: Pre-approval in minutes
+        - generic: Auto SIMAH report
+        - generic: 1application
+        - generic: 3minutes
+        - generic: 0papers
+        - generic: 100%digital
+        - generic: 24/7available
+        - generic: 0branch visits
+      - generic [ref=f4e129]: SAMA Licensed
+    - generic [ref=f4e140]:
+      - paragraph [ref=f4e142]: Financing you can trust
+      - paragraph [ref=f4e143]: Ready when you are. Get the app, or see what you qualify for below!
+    - generic [ref=f4e145]:
+      - generic [ref=f4e146]:
+        - generic [ref=f4e147]:
+          - generic [ref=f4e148]: DOWNLOAD
+          - heading "Download the App" [level=2] [ref=f4e149]
+          - paragraph [ref=f4e150]: Get the full Tamawal experience on your phone. Available on iOS and Android.
+          - generic [ref=f4e151]:
+            - button "Join" [ref=f4e152]
+            - button "Download the app" [ref=f4e153]
+        - generic [ref=f4e154]:
+          - paragraph [ref=f4e157]: Scan for get the App
+          - generic [ref=f4e158]:
+            - img "Download on the App Store" [ref=f4e159]
+            - img "Get it on Google Play" [ref=f4e160]
+      - generic [ref=f4e161]:
+        - generic [ref=f4e162]:
+          - generic [ref=f4e163]: LIVE CHECK
+          - paragraph [ref=f4e165]: Find the best loan for you
+          - generic [ref=f4e168]:
+            - button "Form" [ref=f4e169]
+            - button "Chat" [active] [ref=f4e170]
+        - generic [ref=f4e173]:
+          - generic [ref=f4e174]:
+            - generic [ref=f4e177]:
+              - generic [ref=f4e178]: Hi! 👋 I'm here to help find the best loan for you.
+              - text: What type of financing are you looking for?
+            - generic [ref=f4e179]:
+              - button "Personal Loan" [ref=f4e180]
+              - button "Real Estate" [ref=f4e181]
+              - button "Car Loan" [ref=f4e182]
+              - button "Card Finance" [ref=f4e183]
+          - generic [ref=f4e184]:
+            - generic [ref=f4e187]:
+              - generic [ref=f4e188]: Hi! 👋 I'm here to help find the best loan for you.
+              - text: What type of financing are you looking for?
+            - generic [ref=f4e189]:
+              - button "Personal Loan" [ref=f4e190]
+              - button "Real Estate" [ref=f4e191]
+              - button "Car Loan" [ref=f4e192]
+              - button "Card Finance" [ref=f4e193]
+    - generic [ref=f4e195]:
+      - heading "Questions you might ask" [level=2] [ref=f4e196]
+      - generic [ref=f4e197]:
+        - button "What types of financial services does Tamawal offer?" [ref=f4e199]
+        - button "Can you provide an overview of Tamawal's product range?" [ref=f4e205]
+        - button "How does Tamawal assist customers in obtaining financing?" [ref=f4e211]
+        - button "Is Tamawal's financing model compliant with Sharia law?" [ref=f4e217]
+        - button "Will checking my eligibility affect my credit score?" [ref=f4e223]
+        - button "How do I sign up for Tamawal?" [ref=f4e229]
+        - button "What happens if my application is not approved?" [ref=f4e235]
+        - button "Is my personal information secure with Tamawal?" [ref=f4e241]
+    - contentinfo [ref=f4e246]:
+      - generic [ref=f4e248]:
+        - generic [ref=f4e249]:
+          - generic [ref=f4e250]: Tamawal®
+          - generic [ref=f4e252]:
+            - img "Saudi Central Bank" [ref=f4e253]
+            - paragraph [ref=f4e254]: Tamawal® is supervised and regulated by the Saudi Central Bank under license No. 98/N M/202504
+        - generic [ref=f4e255]:
+          - generic [ref=f4e256]:
+            - generic [ref=f4e257]:
+              - paragraph [ref=f4e258]: About us
+              - generic [ref=f4e259]:
+                - link "Who we are" [ref=f4e260] [cursor=pointer]:
+                  - /url: "#"
+                - link "Our products" [ref=f4e261] [cursor=pointer]:
+                  - /url: "#"
+                - link "Our values" [ref=f4e262] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=f4e263]:
+              - paragraph [ref=f4e264]: Legal
+              - generic [ref=f4e265]:
+                - link "Terms and Conditions" [ref=f4e266] [cursor=pointer]:
+                  - /url: "#"
+                - link "Data Protection and Privacy" [ref=f4e267] [cursor=pointer]:
+                  - /url: "#"
+                - link "Customer Protection Principles" [ref=f4e268] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=f4e269]:
+              - paragraph [ref=f4e270]: Take actions
+              - generic [ref=f4e271]:
+                - link "Be a partner" [ref=f4e272] [cursor=pointer]:
+                  - /url: "#"
+                - link "Be a customer" [ref=f4e273] [cursor=pointer]:
+                  - /url: "#"
+            - generic [ref=f4e274]:
+              - paragraph [ref=f4e275]: Customer Care
+              - generic [ref=f4e276]:
+                - link "Suggestion" [ref=f4e277] [cursor=pointer]:
+                  - /url: "#"
+                - link "Complaint" [ref=f4e278] [cursor=pointer]:
+                  - /url: "#"
+                - link "Report a Violation" [ref=f4e279] [cursor=pointer]:
+                  - /url: "#"
+                - link "Report Financial Fraud" [ref=f4e280] [cursor=pointer]:
+                  - /url: "#"
+          - generic [ref=f4e282]:
+            - generic [ref=f4e283]:
+              - paragraph [ref=f4e284]: Contact us
+              - generic [ref=f4e285]:
+                - link "info@tamawal.sa" [ref=f4e287] [cursor=pointer]:
+                  - /url: mailto:info@tamawal.sa
+                - link "011 512 3870" [ref=f4e289] [cursor=pointer]:
+                  - /url: tel:011 512 3870
+                - link "800 100 0276" [ref=f4e291] [cursor=pointer]:
+                  - /url: tel:800 100 0276
+            - generic [ref=f4e292]:
+              - paragraph [ref=f4e293]: Address
+              - paragraph [ref=f4e295]: Al Olaya (403) street, Riyadh, Saudi Arabia
+            - generic [ref=f4e296]:
+              - generic [ref=f4e297]:
+                - paragraph [ref=f4e298]: Working hours
+                - paragraph [ref=f4e299]: 09:00 – 17:00
+              - generic [ref=f4e300]:
+                - paragraph [ref=f4e301]: Working days
+                - paragraph [ref=f4e302]: Sunday – Thursday
+            - generic [ref=f4e303]:
+              - paragraph [ref=f4e304]: Social media
+              - generic [ref=f4e305]:
+                - img "LinkedIn" [ref=f4e306]
+                - img "X" [ref=f4e308]
+              - link "FAQs" [ref=f4e309] [cursor=pointer]:
+                - /url: "#"
+      - generic [ref=f4e311]:
+        - paragraph: Tamawal®
+      - generic [ref=f4e313]:
+        - paragraph [ref=f4e314]: © 2026 Tamawal. All rights reserved.
+        - paragraph [ref=f4e315]: Regulated by SAMA
+    - generic:
+      - generic:
+        - img "QR Code"
+      - button "Check live"
+  - alert [ref=f4e316]

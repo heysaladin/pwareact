@@ -1,0 +1,190 @@
+- generic [ref=f1e2]:
+  - banner [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - link [ref=f1e6] [cursor=pointer]:
+          - /url: /
+        - img "Tamawal" [ref=f1e9]
+      - navigation [ref=f1e10]:
+        - link "How it Works" [ref=f1e11] [cursor=pointer]:
+          - /url: "#how-it-works"
+        - link "Features" [ref=f1e12] [cursor=pointer]:
+          - /url: "#features"
+        - link "Download" [ref=f1e13] [cursor=pointer]:
+          - /url: "#download"
+        - link "FAQ" [ref=f1e14] [cursor=pointer]:
+          - /url: "#faq"
+      - generic [ref=f1e15]:
+        - link "Sign in" [ref=f1e16] [cursor=pointer]:
+          - /url: "#"
+        - link "Get Started" [ref=f1e17] [cursor=pointer]:
+          - /url: /tamweel-web/hub
+  - generic [ref=f1e18]:
+    - generic [ref=f1e20]:
+      - generic [ref=f1e21]: "Saudi Arabia's #1 Financing Platform"
+      - heading "Compare. Apply. Get Funded." [level=1] [ref=f1e23]: Compare. Apply.Get Funded.
+      - paragraph [ref=f1e24]: Tamawal connects you to 15+ Saudi banks in one place. Get real financing offers in minutes — no paperwork, no branch visits.
+      - generic [ref=f1e25]:
+        - link "Check My Eligibility" [ref=f1e26] [cursor=pointer]:
+          - /url: /tamweel-web/hub
+        - link "Download the App" [ref=f1e29] [cursor=pointer]:
+          - /url: "#download"
+      - generic [ref=f1e30]:
+        - generic [ref=f1e31]: Free to use
+        - generic [ref=f1e34]: No credit impact
+        - generic [ref=f1e37]: SAMA licensed
+        - generic [ref=f1e40]: Results in 3 minutes
+    - img "Tamawal App" [ref=f1e46]
+  - generic [ref=f1e48]:
+    - generic [ref=f1e49]:
+      - paragraph [ref=f1e50]: How it Works
+      - heading "Simple. Transparent. Fast." [level=2] [ref=f1e51]
+    - generic [ref=f1e52]:
+      - button "Car Financing" [ref=f1e53]
+      - button "Personal Loans" [ref=f1e54]
+      - button "Real Estate" [ref=f1e55]
+      - button "Credit Cards" [ref=f1e56]
+      - button "Business Loans" [ref=f1e57]
+      - button "Home Equity" [ref=f1e58]
+      - button "Lease Finance" [ref=f1e59]
+      - button "Micro Finance" [ref=f1e60]
+      - button "Auto Refinance" [ref=f1e61]
+      - button "Student Loans" [ref=f1e62]
+    - generic [ref=f1e63]:
+      - generic [ref=f1e64]:
+        - generic [ref=f1e65]:
+          - generic [ref=f1e66]: "01"
+          - heading "Tell us what you need" [level=3] [ref=f1e67]
+          - paragraph [ref=f1e68]: Answer a few quick questions about your financing needs. Takes less than 2 minutes.
+        - generic [ref=f1e70]:
+          - generic [ref=f1e71]: "03"
+          - heading "Compare real offers" [level=3] [ref=f1e72]
+          - paragraph [ref=f1e73]: See actual offers with real rates, terms, and monthly payments side by side.
+      - generic [ref=f1e75]:
+        - generic [ref=f1e76]:
+          - generic [ref=f1e77]: "02"
+          - heading "We check your eligibility" [level=3] [ref=f1e78]
+          - paragraph [ref=f1e79]: Tamawal analyzes your profile against 15+ bank criteria — no credit inquiry.
+        - generic [ref=f1e81]:
+          - generic [ref=f1e82]: "04"
+          - heading "Apply and get funded" [level=3] [ref=f1e83]
+          - paragraph [ref=f1e84]: Choose your best offer and apply directly. Get funded in as little as 24 hours.
+  - generic [ref=f1e86]:
+    - generic [ref=f1e89]:
+      - generic [ref=f1e90]:
+        - paragraph [ref=f1e91]: Step 1
+        - heading "Apply securely with Tamawal" [level=2] [ref=f1e92]: Apply securelywith Tamawal
+        - paragraph [ref=f1e93]: Your data is protected with bank-grade encryption. Apply once, reach every bank partner — safely and privately.
+        - generic [ref=f1e94]:
+          - generic [ref=f1e95]: Najm-verified identity
+          - generic [ref=f1e99]: No data shared without consent
+          - generic [ref=f1e103]: SAMA-regulated platform
+      - img "Apply securely" [ref=f1e109]
+    - generic [ref=f1e112]:
+      - img "Compare offers" [ref=f1e115]
+      - generic [ref=f1e116]:
+        - paragraph [ref=f1e117]: Step 2
+        - heading "Compare offers" [level=2] [ref=f1e118]: Compareoffers
+        - paragraph [ref=f1e119]: See real offers from multiple banks side by side — rates, monthly payments, and total cost, all in one place.
+        - generic [ref=f1e120]:
+          - generic [ref=f1e121]: 15+ bank partners
+          - generic [ref=f1e125]: Real rates, not estimates
+          - generic [ref=f1e129]: Sort by monthly payment or total cost
+    - generic [ref=f1e135]:
+      - generic [ref=f1e136]:
+        - paragraph [ref=f1e137]: Step 3
+        - heading "Get your money" [level=2] [ref=f1e138]: Get yourmoney
+        - paragraph [ref=f1e139]: Accept your chosen offer, sign digitally, and receive funds directly to your account — in as little as 24 hours.
+        - generic [ref=f1e140]:
+          - generic [ref=f1e141]: 100% digital signing
+          - generic [ref=f1e145]: Fast bank transfer
+          - generic [ref=f1e149]: Real-time status tracking
+      - img "Get your money" [ref=f1e155]
+    - generic [ref=f1e158]:
+      - img "Improve credit score" [ref=f1e161]
+      - generic [ref=f1e162]:
+        - paragraph [ref=f1e163]: Bonus
+        - heading "Improve credit score" [level=2] [ref=f1e164]: Improvecredit score
+        - paragraph [ref=f1e165]: Track your credit score, get personalized tips, and build a stronger financial profile — all inside Tamawal.
+        - generic [ref=f1e166]:
+          - generic [ref=f1e167]: Free credit score tracking
+          - generic [ref=f1e171]: AI-powered improvement tips
+          - generic [ref=f1e175]: Unlock better rates over time
+  - generic [ref=f1e181]:
+    - generic [ref=f1e182]:
+      - generic [ref=f1e184]:
+        - paragraph [ref=f1e185]: Download
+        - heading "Download the App" [level=3] [ref=f1e186]: Downloadthe App
+        - paragraph [ref=f1e187]: Get the full Tamawal experience on your phone. Available on iOS and Android.
+        - generic [ref=f1e188]:
+          - img "App Store" [ref=f1e189]
+          - img "Google Play" [ref=f1e190]
+      - img "Download app" [ref=f1e192]
+    - generic [ref=f1e193]:
+      - paragraph [ref=f1e194]: Tools
+      - heading "Loan Calculator" [level=3] [ref=f1e195]: LoanCalculator
+      - paragraph [ref=f1e196]: Estimate your monthly payment before you apply.
+      - generic [ref=f1e197]:
+        - generic [ref=f1e198]:
+          - generic [ref=f1e199]: Loan Amount
+          - generic [ref=f1e200]:
+            - generic [ref=f1e201]: SAR
+            - spinbutton [ref=f1e202]: "50000"
+        - generic [ref=f1e203]:
+          - generic [ref=f1e204]: Tenure
+          - generic [ref=f1e205]:
+            - button "1Y" [ref=f1e206]
+            - button "2Y" [ref=f1e207]
+            - button "3Y" [ref=f1e208]
+            - button "5Y" [ref=f1e209]
+        - generic [ref=f1e210]:
+          - generic [ref=f1e211]:
+            - paragraph [ref=f1e212]: Est. monthly payment
+            - paragraph [ref=f1e213]: SAR 1,388
+          - link "Apply Now" [ref=f1e214] [cursor=pointer]:
+            - /url: /tamweel-web/hub
+  - generic [ref=f1e216]:
+    - generic [ref=f1e217]:
+      - paragraph [ref=f1e218]: FAQ
+      - heading "Common questions" [level=2] [ref=f1e219]
+    - generic [ref=f1e220]:
+      - button "Is Tamawal free to use?" [ref=f1e222]
+      - button "Will checking my eligibility affect my credit score?" [ref=f1e228]
+      - button "Which banks does Tamawal work with?" [ref=f1e234]
+      - button "How long does it take to get an offer?" [ref=f1e240]
+      - button "Is my data safe with Tamawal?" [ref=f1e246]
+  - contentinfo [ref=f1e251]:
+    - generic [ref=f1e252]:
+      - generic [ref=f1e253]:
+        - img "Tamawal" [ref=f1e254]
+        - paragraph [ref=f1e255]: Licensed financial aggregator regulated by the Saudi Central Bank (SAMA).
+      - generic [ref=f1e256]:
+        - generic [ref=f1e257]:
+          - paragraph [ref=f1e258]: Platform
+          - list [ref=f1e259]:
+            - listitem [ref=f1e260]:
+              - link "Hub" [ref=f1e261] [cursor=pointer]:
+                - /url: /tamweel-web/hub
+            - listitem [ref=f1e262]:
+              - link "How it Works" [ref=f1e263] [cursor=pointer]:
+                - /url: "#how-it-works"
+            - listitem [ref=f1e264]:
+              - link "Download" [ref=f1e265] [cursor=pointer]:
+                - /url: "#download"
+        - generic [ref=f1e266]:
+          - paragraph [ref=f1e267]: Company
+          - list [ref=f1e268]:
+            - listitem [ref=f1e269]:
+              - link "About Us" [ref=f1e270] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f1e271]:
+              - link "Brand" [ref=f1e272] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=f1e273]:
+              - link "Materials" [ref=f1e274] [cursor=pointer]:
+                - /url: "#"
+    - generic:
+      - paragraph: tamawal
+    - generic [ref=f1e276]:
+      - paragraph [ref=f1e277]: © 2026 Tamawal. All rights reserved.
+      - paragraph [ref=f1e278]: Regulated by SAMA

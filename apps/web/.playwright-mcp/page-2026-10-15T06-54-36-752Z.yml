@@ -1,0 +1,129 @@
+- generic [active] [ref=f12e1]:
+  - iframe [ref=f12e4]:
+    - generic [ref=f13e3]:
+      - generic [ref=f13e8]:
+        - img "back" [ref=f13e10]
+        - paragraph [ref=f13e11]: Product Details
+        - generic [ref=f13e13]:
+          - img "compare" [ref=f13e15]
+          - generic [ref=f13e16]: "1"
+      - generic [ref=f13e19]:
+        - generic [ref=f13e21]:
+          - img "Foxtron Model B"
+        - generic [ref=f13e22]:
+          - generic [ref=f13e23]:
+            - generic [ref=f13e24]:
+              - generic [ref=f13e25]: CEER
+              - generic [ref=f13e26]: .
+              - generic [ref=f13e27]: "2026"
+            - paragraph [ref=f13e28]: Foxtron Model B
+          - generic [ref=f13e29]:
+            - generic [ref=f13e30]: Price
+            - generic [ref=f13e31]: ﷼150,000
+      - generic [ref=f13e32]:
+        - img "Bank AlBilad" [ref=f13e34]
+        - paragraph [ref=f13e35]: CEER Foxtron Model B - Car/EV Financing
+      - generic [ref=f13e37]:
+        - button "Max loan" [ref=f13e38] [cursor=pointer]
+        - button "Calculate" [ref=f13e39] [cursor=pointer]
+      - generic [ref=f13e40]:
+        - generic [ref=f13e41]:
+          - paragraph [ref=f13e42]: Select Loan Period (Months)
+          - generic [ref=f13e43]:
+            - button "12" [ref=f13e44] [cursor=pointer]
+            - button "18" [ref=f13e46] [cursor=pointer]
+            - button "24" [ref=f13e48] [cursor=pointer]
+            - button "30" [ref=f13e50] [cursor=pointer]
+            - button "36" [ref=f13e52] [cursor=pointer]
+            - button "42" [ref=f13e54] [cursor=pointer]
+            - button "54" [ref=f13e56] [cursor=pointer]
+            - button "60" [ref=f13e58] [cursor=pointer]
+            - button "72" [ref=f13e60]
+        - generic [ref=f13e62]:
+          - paragraph [ref=f13e63]: Loan amount
+          - generic [ref=f13e64]:
+            - generic [ref=f13e65]: up to
+            - generic [ref=f13e66]: ﷼99,999,999.99
+            - generic [ref=f13e67]: for 60 months
+        - generic [ref=f13e68]:
+          - generic [ref=f13e69]:
+            - generic [ref=f13e70]: Loan amount
+            - generic [ref=f13e71]:
+              - generic [ref=f13e72]: from
+              - generic [ref=f13e73]: ﷼99,999,999.99
+          - generic [ref=f13e74]:
+            - generic [ref=f13e75]: Monthly installment
+            - generic [ref=f13e76]:
+              - generic [ref=f13e77]: Up to
+              - generic [ref=f13e78]: ﷼50
+          - generic [ref=f13e79]:
+            - generic [ref=f13e80]: Down payment
+            - generic [ref=f13e81]: ﷼99,999,999.99
+          - generic [ref=f13e83]:
+            - generic [ref=f13e84]: APR
+            - generic [ref=f13e85]:
+              - generic [ref=f13e86]: Start from
+              - generic [ref=f13e87]: 2%
+          - generic [ref=f13e88]:
+            - generic [ref=f13e89]: You saved
+            - generic [ref=f13e90]: ﷼50
+            - generic [ref=f13e92]: "-86%"
+        - generic [ref=f13e93]:
+          - generic [ref=f13e94]:
+            - generic [ref=f13e95]: Management fees
+            - generic [ref=f13e96]:
+              - generic [ref=f13e97]: Start from
+              - generic [ref=f13e98]: ﷼50
+          - generic [ref=f13e99]:
+            - generic [ref=f13e100]: Brokerage fees
+            - generic [ref=f13e101]:
+              - generic [ref=f13e102]: Start from
+              - generic [ref=f13e103]: ﷼50
+          - generic [ref=f13e104]:
+            - generic [ref=f13e105]: Payout execution
+            - generic [ref=f13e106]:
+              - generic [ref=f13e107]: Start from
+              - generic [ref=f13e108]: ﷼50
+        - paragraph [ref=f13e111]: Finalization & Disbursement immediately
+        - paragraph [ref=f13e112]: Profit rates starting from 2.25%, Payment holiday for first installment (up to 120 days), High financing amounts of up to SAR 4 Million for KSA Nationals, Quick and easy approval process
+        - generic [ref=f13e113]:
+          - generic [ref=f13e114]:
+            - generic [ref=f13e115]:
+              - generic [ref=f13e116]: Great for
+              - generic [ref=f13e117] [cursor=pointer]
+            - generic [ref=f13e118]:
+              - paragraph [ref=f13e121]: Low profit fees starting from 2.25% for KSA Nationals
+              - paragraph [ref=f13e124]: Deferred payment of the first installment for up to 120 days
+          - generic [ref=f13e125]:
+            - generic [ref=f13e126]:
+              - generic [ref=f13e127]: Beware
+              - generic [ref=f13e128] [cursor=pointer]
+            - paragraph [ref=f13e132]: Applicable only for KSA Nationals
+          - generic [ref=f13e133]:
+            - generic [ref=f13e134]:
+              - generic [ref=f13e135]: Required documents
+              - generic [ref=f13e136] [cursor=pointer]
+            - generic [ref=f13e137]:
+              - paragraph [ref=f13e140]: Passport (pdf or jpg)
+              - paragraph [ref=f13e143]: Salary Evidance Document (pdf or jpg)
+          - generic [ref=f13e144]:
+            - generic [ref=f13e145]:
+              - generic [ref=f13e146]: Conditions
+              - generic [ref=f13e147] [cursor=pointer]
+            - generic [ref=f13e148]:
+              - paragraph [ref=f13e151]: The borrower is of legal age
+              - paragraph [ref=f13e154]: The borrower has his permanent residence in Saudi Arabia
+        - img "play" [ref=f13e159]
+        - generic [ref=f13e166]:
+          - paragraph [ref=f13e167]: Product Rating
+          - generic [ref=f13e168]:
+            - img "star" [ref=f13e169]
+            - img "star" [ref=f13e170]
+            - img "star" [ref=f13e171]
+            - img "star" [ref=f13e172]
+            - img "star" [ref=f13e173]
+          - paragraph [ref=f13e174]: "4.0"
+      - generic [ref=f13e177]:
+        - button "Compare" [ref=f13e178] [cursor=pointer]
+        - button "Tamawal" [ref=f13e180] [cursor=pointer]
+  - alert [ref=f12e5]

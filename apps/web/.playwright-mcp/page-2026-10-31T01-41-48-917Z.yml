@@ -1,0 +1,215 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - link [ref=e6] [cursor=pointer]:
+          - /url: /
+        - img "Tamawal" [ref=e9]
+      - navigation [ref=e10]:
+        - link "How it Works" [ref=e11] [cursor=pointer]:
+          - /url: "#how-it-works"
+        - link "Features" [ref=e12] [cursor=pointer]:
+          - /url: "#features"
+        - link "Download" [ref=e13] [cursor=pointer]:
+          - /url: "#download"
+        - link "FAQ" [ref=e14] [cursor=pointer]:
+          - /url: "#faq"
+      - generic [ref=e15]:
+        - button "عربي" [ref=e16]
+        - link "Sign in" [ref=e17] [cursor=pointer]:
+          - /url: "#"
+        - link "Get Started" [ref=e18] [cursor=pointer]:
+          - /url: /tamweel-web/hub
+  - generic [ref=e22]:
+    - heading "Compare. Apply. Get Funded." [level=1] [ref=e23]: Compare. Apply.Get Funded.
+    - generic [ref=e24]: Tamawal connects you to 15+ Saudi banks in one place. Get real financing offers in minutes — no paperwork, no branch visits.
+    - generic [ref=e25]: Download the App
+  - generic [ref=e30]:
+    - generic [ref=e31]:
+      - img "quara" [ref=e32]
+      - img "alraedah" [ref=e33]
+      - img "nayifat" [ref=e34]
+      - img "osoul" [ref=e35]
+      - img "osoul" [ref=e36]
+      - img "alraedah" [ref=e37]
+      - img "osoul" [ref=e38]
+    - generic [ref=e39]:
+      - img "quara" [ref=e40]
+      - img "alraedah" [ref=e41]
+      - img "nayifat" [ref=e42]
+      - img "osoul" [ref=e43]
+      - img "osoul" [ref=e44]
+      - img "alraedah" [ref=e45]
+      - img "osoul" [ref=e46]
+  - generic [ref=e48]:
+    - generic [ref=e49]:
+      - paragraph [ref=e50]: Products
+      - heading "Finance anything you need" [level=2] [ref=e51]
+      - paragraph [ref=e52]: From cars to homes, personal needs to business goals — compare real offers across all major product types.
+    - generic [ref=e53]:
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - generic [ref=e56]:
+            - generic [ref=e57]:
+              - paragraph [ref=e58]: Products
+              - heading "Car Financing" [level=3] [ref=e59]
+            - img "Car Financing" [ref=e60]
+          - paragraph [ref=e61]: Compare offers from 15+ banks and drive away with the best rate. New, used, or electric — we cover it all.
+          - generic [ref=e62]:
+            - generic [ref=e63]:
+              - paragraph [ref=e64]: 15+ banks
+              - paragraph [ref=e65]: available
+            - generic [ref=e66]:
+              - paragraph [ref=e67]: From 2.5% APR
+              - paragraph [ref=e68]: best rate
+          - link "Explore Car Loans" [ref=e69] [cursor=pointer]:
+            - /url: /tamweel-web/hub
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - generic [ref=e74]:
+              - paragraph [ref=e75]: Products
+              - heading "Credit Cards" [level=3] [ref=e76]
+            - img "Credit Cards" [ref=e77]
+          - paragraph [ref=e78]: Compare credit cards by cashback, rewards, and benefits. Find the card that fits your lifestyle.
+          - generic [ref=e79]:
+            - generic [ref=e80]:
+              - paragraph [ref=e81]: 10+ card options
+              - paragraph [ref=e82]: available
+            - generic [ref=e83]:
+              - paragraph [ref=e84]: 0% intro APR
+              - paragraph [ref=e85]: best rate
+          - link "Explore Credit Cards" [ref=e86] [cursor=pointer]:
+            - /url: /tamweel-web/hub
+      - generic [ref=e89]:
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - paragraph [ref=e93]: Products
+              - heading "Personal Loans" [level=3] [ref=e94]
+            - img "Personal Loans" [ref=e95]
+          - paragraph [ref=e96]: Quick personal financing with flexible repayment terms. Get approved in as little as 24 hours.
+          - generic [ref=e97]:
+            - generic [ref=e98]:
+              - paragraph [ref=e99]: Up to SAR 500K
+              - paragraph [ref=e100]: available
+            - generic [ref=e101]:
+              - paragraph [ref=e102]: Up to 5 years
+              - paragraph [ref=e103]: best rate
+          - link "Explore Personal Loans" [ref=e104] [cursor=pointer]:
+            - /url: /tamweel-web/hub
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - generic [ref=e109]:
+              - paragraph [ref=e110]: Products
+              - heading "Real Estate" [level=3] [ref=e111]
+            - img "Real Estate" [ref=e112]
+          - paragraph [ref=e113]: Finance your dream home or investment property with competitive mortgage rates from top Saudi banks.
+          - generic [ref=e114]:
+            - generic [ref=e115]:
+              - paragraph [ref=e116]: Up to SAR 5M
+              - paragraph [ref=e117]: available
+            - generic [ref=e118]:
+              - paragraph [ref=e119]: Up to 30 years
+              - paragraph [ref=e120]: best rate
+          - link "Explore Mortgages" [ref=e121] [cursor=pointer]:
+            - /url: /tamweel-web/hub
+  - generic [ref=e126]:
+    - generic [ref=e127]:
+      - generic [ref=e129]:
+        - paragraph [ref=e130]: Download
+        - heading "Download the App" [level=3] [ref=e131]
+        - paragraph [ref=e132]: Get the full Tamawal experience on your phone. Available on iOS and Android.
+        - generic [ref=e133]:
+          - img "App Store" [ref=e134]
+          - img "Google Play" [ref=e135]
+      - img "Download app" [ref=e137]
+    - generic [ref=e138]:
+      - paragraph [ref=e140]: Find the best loan for you
+      - generic [ref=e141]:
+        - generic [ref=e142]:
+          - paragraph [ref=e143]: Select Loan Type
+          - generic [ref=e144]:
+            - button "Personal Loan" [ref=e145]
+            - button "Real Estate" [ref=e146]
+            - button "Car Loan" [ref=e147]
+            - button "Card Finance" [ref=e148]
+        - generic [ref=e149]:
+          - generic [ref=e150]:
+            - paragraph [ref=e151]: Your Monthly Salary
+            - paragraph [ref=e152]: "*"
+          - generic [ref=e153]:
+            - img "SAR" [ref=e154]
+            - generic [ref=e155]: 7,000.00
+          - generic [ref=e156]:
+            - generic [ref=e157]:
+              - img "SAR" [ref=e158]
+              - text: 1 K
+            - slider [ref=e159]: "7000"
+            - generic [ref=e160]:
+              - img "SAR" [ref=e161]
+              - text: 100 K
+        - generic [ref=e162]:
+          - paragraph [ref=e163]: Do you have active loans?
+          - generic [ref=e164]:
+            - button "YES" [ref=e165]
+            - button "NO" [ref=e166]
+        - generic [ref=e167]:
+          - paragraph [ref=e168]: Select Loan Purpose
+          - combobox [ref=e170] [cursor=pointer]:
+            - option "Renovation & Home Improvements" [selected]
+            - option "Travel & Vacation"
+            - option "Education"
+            - option "Medical Expenses"
+            - option "Debt Consolidation"
+            - option "Wedding"
+            - option "Electronics & Appliances"
+      - link "Continue" [ref=e172]:
+        - /url: "#"
+  - generic [ref=e177]:
+    - heading "Questions you might ask" [level=2] [ref=e178]
+    - generic [ref=e179]:
+      - button "What is Tamawal and how does it work?" [ref=e181]
+      - button "Where can I use Tamawal?" [ref=e187]
+      - button "Can I apply for financing both online and via the app?" [ref=e193]
+      - button "How do I sign up for Tamawal?" [ref=e199]
+      - button "What financing products are available on Tamawal?" [ref=e205]
+      - button "Will checking my eligibility affect my credit score?" [ref=e211]
+      - button "How do I complete my financing application?" [ref=e217]
+      - button "What happens if my application is not approved?" [ref=e223]
+      - button "Is my personal information secure with Tamawal?" [ref=e229]
+  - contentinfo [ref=e234]:
+    - generic [ref=e235]:
+      - generic [ref=e236]:
+        - img "Tamawal" [ref=e237]
+        - paragraph [ref=e238]: Licensed financial aggregator regulated by the Saudi Central Bank (SAMA).
+      - generic [ref=e239]:
+        - generic [ref=e240]:
+          - paragraph [ref=e241]: Platform
+          - list [ref=e242]:
+            - listitem [ref=e243]:
+              - link "Hub" [ref=e244] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e245]:
+              - link "How it Works" [ref=e246] [cursor=pointer]:
+                - /url: "#how-it-works"
+            - listitem [ref=e247]:
+              - link "Download" [ref=e248] [cursor=pointer]:
+                - /url: "#download"
+        - generic [ref=e249]:
+          - paragraph [ref=e250]: Company
+          - list [ref=e251]:
+            - listitem [ref=e252]:
+              - link "About Us" [ref=e253] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e254]:
+              - link "Brand" [ref=e255] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e256]:
+              - link "Materials" [ref=e257] [cursor=pointer]:
+                - /url: "#"
+    - generic:
+      - paragraph: tamawal
+    - generic [ref=e259]:
+      - paragraph [ref=e260]: © 2026 Tamawal. All rights reserved.
+      - paragraph [ref=e261]: Regulated by SAMA
+  - generic: Download the App

@@ -1,0 +1,164 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e6]:
+    - link [ref=e7] [cursor=pointer]:
+      - /url: javascript:void(0)
+      - img "Logo" [ref=e8]
+    - link "En" [ref=e10] [cursor=pointer]:
+      - /url: javascript:void(0)
+  - generic [ref=e14]:
+    - generic [ref=e16]:
+      - heading "وضعك المادي أفضل مع تموّل®" [level=1] [ref=e17]
+      - paragraph [ref=e19]: تموّل® وسيط التمويل الرقمي لجميع أنواع القروض والذي يساعدك في الحصول على التمويل من الجهات التمويلية بطريقة ميسرة وأقل تكلفة.
+      - link "مستعد؟!" [ref=e21] [cursor=pointer]:
+        - /url: "#call-action"
+    - img "#" [ref=e25]
+  - generic [ref=e29]:
+    - img "#" [ref=e32]
+    - generic [ref=e34]:
+      - generic [ref=e35]:
+        - heading "مهمة تموّل® هي توفير خيارات متعددة للحصول على أفضل عروض للتمويل" [level=2] [ref=e36]
+        - paragraph [ref=e37]: تموّل® تقدم خيارات متنوعة من القروض الشخصية، بطاقات الائتمان، تمويل السيارات، والتمويل العقاري من الجهات التمويلية المرخصة من خلال نظام موثوق وبشكل فوري!
+      - generic [ref=e38]:
+        - list [ref=e40]:
+          - listitem [ref=e41]:
+            - img "#" [ref=e42]
+          - listitem [ref=e43]:
+            - img "#" [ref=e44]
+          - listitem [ref=e45]:
+            - img "#" [ref=e46]
+        - list [ref=e48]:
+          - listitem [ref=e49]: سهل
+          - listitem [ref=e50]: مترابط
+          - listitem [ref=e51]: موثوق
+        - link "عن تموّل®" [ref=e53] [cursor=pointer]:
+          - /url: javascript:void(0)
+  - generic [ref=e54]:
+    - generic [ref=e57]:
+      - heading "لماذا تختار تموّل®" [level=2] [ref=e60]
+      - paragraph [ref=e63]: إيماناً برؤيتنا و إستراتيجيتنا القوية، فنحن نعلم تماماً إلى أين نتجه وكيف ومتى سنصل، وسيكون تقديم قيمة مضافة لعملائنا دائماً عجلة القيادة لدينا
+    - generic [ref=e65]:
+      - generic [ref=e68]:
+        - img "#" [ref=e69]
+        - paragraph [ref=e70]: نحترم ونحمي سياسة خصوصية العملاء
+        - heading "جدير بالثقة" [level=2] [ref=e71]
+      - generic [ref=e74]:
+        - img "#" [ref=e75]
+        - paragraph [ref=e76]: بيئة آمنة بالكامل للبيانات والمعلومات
+        - heading "آمن" [level=2] [ref=e77]
+      - generic [ref=e80]:
+        - img "#" [ref=e81]
+        - paragraph [ref=e82]: نقدم المخطط الصحيح للمنتجات المناسبة
+        - heading "دقيق" [level=2] [ref=e83]
+      - generic [ref=e86]:
+        - img "#" [ref=e87]
+        - paragraph [ref=e88]: نربطك بالعديد من المؤسسات المالية
+        - heading "متصل" [level=2] [ref=e89]
+  - img "Tamawal Mobile App" [ref=e94]
+  - generic [ref=e97]:
+    - generic [ref=e99]:
+      - heading "قاعدين نجهز شيء كبييير، سجل الآن! وراح نبلغك أول ما يجهز!" [level=2] [ref=e100]
+      - paragraph [ref=e101]: سجل معلوماتك في الأسفل وراح يجيك إشعار مبكر مننا أول ما نطلق الخدمة!
+    - button "سجل الان!" [ref=e104] [cursor=pointer]
+    - generic [ref=e106]:
+      - heading [level=2]
+  - contentinfo [ref=e107]:
+    - generic [ref=e111]:
+      - generic [ref=e112]:
+        - link [ref=e114] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img "Logo" [ref=e115]
+        - generic [ref=e116]: شركة تموّل® لوساطة التمويل الرقمي وتحت إشراف سعودي البنك المركزي
+      - generic [ref=e118]:
+        - generic [ref=e119]:
+          - generic [ref=e121]:
+            - paragraph [ref=e122]:
+              - generic [ref=e123]: معلومات عنا
+            - list [ref=e124]:
+              - listitem [ref=e125]:
+                - generic [ref=e126]: من نحن
+              - listitem [ref=e127]:
+                - generic [ref=e128]: منتجاتنا
+              - listitem [ref=e129]:
+                - generic [ref=e130]: قيمنا
+            - paragraph
+          - generic [ref=e132]:
+            - paragraph [ref=e133]:
+              - generic [ref=e134]: قانوني
+            - list [ref=e135]:
+              - listitem [ref=e136]:
+                - generic [ref=e137]: الأحكام والشروط
+              - listitem [ref=e138]:
+                - generic [ref=e139]: حماية البيانات والخصوصية
+              - listitem [ref=e140]:
+                - generic [ref=e141]: مبادئ حماية العملاء
+            - paragraph
+          - generic [ref=e143]:
+            - paragraph [ref=e144]:
+              - generic [ref=e145]: اتخاذ إجراءات
+            - list [ref=e146]:
+              - listitem [ref=e147]:
+                - generic [ref=e148]: كن شريكا
+              - listitem [ref=e149]:
+                - link "كن عميلا" [ref=e150] [cursor=pointer]:
+                  - /url: /landing/en#call-action
+            - paragraph
+            - paragraph [ref=e151]:
+              - generic [ref=e152]: وسائل التواصل الاجتماعي
+            - list [ref=e153]:
+              - listitem [ref=e154]:
+                - link "tamawal inc" [ref=e155] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/tamawal/
+              - listitem [ref=e157]:
+                - link "tamawal" [ref=e158] [cursor=pointer]:
+                  - /url: https://twitter.com/tamawal_sa?lang=ar
+            - paragraph
+          - generic [ref=e161]:
+            - paragraph [ref=e162]:
+              - generic [ref=e163]: رسالة سريعة
+            - list [ref=e164]:
+              - listitem [ref=e165]:
+                - generic [ref=e166]: يمكنك تقديم اقتراحات أو شكوى لتحسين تموّل
+              - listitem [ref=e167]:
+                - generic [ref=e168]: ارسل رسالة
+              - listitem [ref=e169]:
+                - generic [ref=e170] [cursor=pointer]: الأسئلة الشائعة
+            - paragraph
+        - generic [ref=e172]:
+          - generic [ref=e174]:
+            - paragraph [ref=e175]:
+              - generic [ref=e176]: اتصل بنا
+            - list [ref=e177]:
+              - listitem [ref=e178]:
+                - link "info@tamawal.sa" [ref=e179] [cursor=pointer]:
+                  - /url: mailto:info@tamawal.sa
+              - listitem [ref=e181]:
+                - link "(+2) 011 512 3870" [ref=e182] [cursor=pointer]:
+                  - /url: tel:20115123870
+              - listitem [ref=e184]:
+                - link "(+2) 800 100 0276" [ref=e185] [cursor=pointer]:
+                  - /url: tel:28001000276
+            - paragraph
+          - generic [ref=e188]:
+            - paragraph [ref=e189]:
+              - generic [ref=e190]: عنوان
+            - list [ref=e191]:
+              - listitem [ref=e192]:
+                - link "التكنولوجيا المالية السعودية | مركز الملك عبدالله المالي" [ref=e193] [cursor=pointer]:
+                  - /url: https://maps.app.goo.gl/gGkocAix4rLogDTRA
+            - paragraph
+          - generic [ref=e199]:
+            - paragraph [ref=e200]:
+              - generic [ref=e201]: ساعات العمل
+            - list [ref=e202]:
+              - listitem [ref=e203]:
+                - generic [ref=e204]: 09:00 – 17:00
+            - paragraph
+            - paragraph [ref=e205]:
+              - generic [ref=e206]: أيام العمل
+            - list [ref=e207]:
+              - listitem [ref=e208]:
+                - generic [ref=e209]: الأحد هينجا الخميس
+            - paragraph
+    - paragraph [ref=e212]: "شركة تمول للوساطة الرقمية وخاضعة تحت رقابة و إشراف البنك المركزى السعودى : 00 / ن م / 00000"
+  - link "" [ref=e213] [cursor=pointer]:
+    - /url: "#hero-area"

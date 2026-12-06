@@ -1,0 +1,47 @@
+- generic [ref=f16e7]:
+  - generic [ref=f16e9]:
+    - heading "YOUR EXOBOT" [level=1] [ref=f16e10]
+    - generic [ref=f16e11]: TOTAL ⃁ 399,000
+  - generic [ref=f16e14]:
+    - generic [ref=f16e19]:
+      - text: YOUR BUILD DETAILS
+      - generic [ref=f16e20]: CEER Build Code VVGYQR
+    - generic [ref=f16e23]:
+      - generic:
+        - log
+        - generic:
+          - generic:
+            - generic: BODY STYLESUV
+            - combobox "BODY STYLE" [disabled]
+    - generic [ref=f16e25]:
+      - generic:
+        - log
+        - generic:
+          - generic:
+            - generic: VARIANTEXOBOT First Edition
+            - combobox "VARIANT" [disabled]
+    - generic [ref=f16e29]:
+      - log [ref=f16e31]
+      - generic [ref=f16e33]:
+        - generic [ref=f16e34]: EXTERIORSelect
+        - combobox "EXTERIOR" [ref=f16e35]
+    - generic [ref=f16e45]:
+      - log [ref=f16e47]
+      - generic [ref=f16e49]:
+        - generic [ref=f16e50]: INTERIORSelect
+        - combobox "INTERIOR" [ref=f16e51]
+    - button "PROCEED" [ref=f16e60] [cursor=pointer]
+  - generic [ref=f16e62]:
+    - generic [ref=f16e63]: SUMMARY
+    - generic [ref=f16e67]:
+      - generic [ref=f16e68]: Driveline
+      - generic [ref=f16e69]: Tri-Motor AWD
+    - generic [ref=f16e70]:
+      - generic [ref=f16e71]: Maximum Power
+      - generic [ref=f16e72]: 625kW / 850hp
+    - generic [ref=f16e73]:
+      - generic [ref=f16e74]: Acceleration (0-100km/h)
+      - generic [ref=f16e75]: 2.9 seconds
+    - generic [ref=f16e76]:
+      - generic [ref=f16e77]: Estimated NEDC Range
+      - generic [ref=f16e78]: 560 km

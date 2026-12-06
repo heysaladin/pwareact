@@ -1,0 +1,82 @@
+- generic:
+  - generic [ref=f7e2]:
+    - complementary [ref=f7e3]:
+      - generic [ref=f7e4]:
+        - img "Lucid Motors" [ref=f7e5]
+        - link "← Back to Lucid" [ref=f7e6] [cursor=pointer]:
+          - /url: /lucid/02-what-happens-next
+      - img "Lucid Air Touring" [ref=f7e8]
+      - generic [ref=f7e9]:
+        - paragraph [ref=f7e10]: "2026"
+        - heading "Air Touring" [level=2] [ref=f7e11]
+      - generic [ref=f7e12]:
+        - generic [ref=f7e18]:
+          - paragraph [ref=f7e19]: Front and Rear Motor, All-Wheel Drive
+          - paragraph [ref=f7e20]: DriveTrain
+        - generic [ref=f7e24]:
+          - paragraph [ref=f7e25]: Fathom Blue Metallic
+          - paragraph [ref=f7e26]: Exterior Color
+        - generic [ref=f7e32]:
+          - paragraph [ref=f7e33]: Tahoe
+          - paragraph [ref=f7e34]: Interior Theme
+        - generic [ref=f7e41]:
+          - paragraph [ref=f7e42]: 20" Aero Lite
+          - paragraph [ref=f7e43]: Wheels
+      - generic [ref=f7e44]:
+        - generic [ref=f7e50]:
+          - paragraph [ref=f7e51]: SAR 466,785
+          - paragraph [ref=f7e52]: Vehicle price (incl. VAT)
+        - generic [ref=f7e59]:
+          - paragraph [ref=f7e60]: SAR 93,357 (20%)
+          - paragraph [ref=f7e61]: Down payment
+        - generic [ref=f7e67]:
+          - paragraph [ref=f7e68]: SAR 373,428
+          - paragraph [ref=f7e69]: Amount to finance
+        - generic [ref=f7e75]:
+          - paragraph [ref=f7e76]: 36 months
+          - paragraph [ref=f7e77]: Tenure
+      - generic [ref=f7e81]:
+        - paragraph [ref=f7e82]: Your data is secure
+        - paragraph [ref=f7e83]: We use bank-level encryption to protect your information.
+    - generic [ref=f7e84]:
+      - generic [ref=f7e85]:
+        - generic [ref=f7e86]:
+          - generic [ref=f7e87]:
+            - img "Tamawal" [ref=f7e88]
+            - button [ref=f7e89]
+          - link "← Back" [ref=f7e92] [cursor=pointer]:
+            - /url: /lucid/02-what-happens-next
+        - generic [ref=f7e93]:
+          - generic [ref=f7e94]:
+            - generic [ref=f7e95]: "1"
+            - text: Verify Identity
+          - generic [ref=f7e96]:
+            - generic [ref=f7e97]: "2"
+            - text: Nafath Approval
+          - generic [ref=f7e98]:
+            - generic [ref=f7e99]: "3"
+            - text: Mobile Verification
+          - generic [ref=f7e100]:
+            - generic [ref=f7e101]: "4"
+            - text: Consents
+          - generic [ref=f7e102]:
+            - generic [ref=f7e103]: "5"
+            - text: Personal Details
+        - generic [ref=f7e104]:
+          - heading "Enter your verified ID" [level=1] [ref=f7e105]
+          - paragraph [ref=f7e106]: Please enter your National ID or Iqama number to verify your identity.
+          - generic [ref=f7e107]:
+            - generic [ref=f7e108]: National ID / Iqama number
+            - generic [ref=f7e109]:
+              - generic [ref=f7e110]: 🪪
+              - textbox "1 234 567 890" [active] [ref=f7e111]
+            - paragraph [ref=f7e112]: Enter your 10-digit National ID or Iqama number.
+          - generic [ref=f7e113]:
+            - generic [ref=f7e114]: 🔒
+            - paragraph [ref=f7e115]: Your identity is verified via Nafath's official digital identity service. Your information is encrypted and secure.
+      - generic [ref=f7e116]:
+        - link "Cancel" [ref=f7e117] [cursor=pointer]:
+          - /url: /lucid/02-what-happens-next
+        - link "Continue →":
+          - /url: /lucid/04-nafath-approve
+  - alert [ref=f7e118]

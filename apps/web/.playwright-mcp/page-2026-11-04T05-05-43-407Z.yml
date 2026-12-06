@@ -1,0 +1,204 @@
+- generic [ref=f12e3]:
+  - banner
+  - main [ref=f12e4]:
+    - generic [ref=f12e5]:
+      - generic [ref=f12e7]:
+        - navigation [ref=f12e8]:
+          - generic "Home" [ref=f12e9]:
+            - img "CEER logo" [ref=f12e10]
+            - img "CEER logo" [ref=f12e11]
+          - generic [ref=f12e12] [cursor=pointer]: EXPLORE EXOBOT
+          - generic [ref=f12e16] [cursor=pointer]: DISCOVER
+        - generic [ref=f12e20]:
+          - generic [ref=f12e21] [cursor=pointer]:
+            - img "Language selector" [ref=f12e22]
+            - img "Language selector" [ref=f12e23]
+            - generic [ref=f12e24]: SA - EN
+          - img [ref=f12e25] [cursor=pointer]
+          - img [ref=f12e26] [cursor=pointer]
+          - button "Build yours" [ref=f12e27]
+      - complementary [ref=f12e38]:
+        - generic [ref=f12e40]:
+          - generic [ref=f12e41]:
+            - heading "RESERVATION" [level=2] [ref=f12e42]
+            - paragraph [ref=f12e43]:
+              - text: Already a customer?
+              - button "Please login →" [ref=f12e44] [cursor=pointer]
+          - generic [ref=f12e45]:
+            - button "VERIFY IDENTITY" [ref=f12e46] [cursor=pointer]
+            - img "Separator" [ref=f12e48]
+            - button "PAYMENT DETAILS" [ref=f12e49]
+          - generic [ref=f12e51]:
+            - generic [ref=f12e52]:
+              - heading "Personal Details" [level=3] [ref=f12e53]
+              - generic [ref=f12e54]: "*Required field"
+            - generic [ref=f12e55]:
+              - generic [ref=f12e56]:
+                - generic [ref=f12e57]:
+                  - generic [ref=f12e58]:
+                    - text: First name
+                    - generic [ref=f12e59]: "*"
+                  - textbox "First name *" [ref=f12e60]
+                - generic [ref=f12e61]:
+                  - generic [ref=f12e62]:
+                    - text: Last name
+                    - generic [ref=f12e63]: "*"
+                  - textbox "Last name *" [ref=f12e64]
+              - generic [ref=f12e65]:
+                - generic [ref=f12e66]:
+                  - text: Email
+                  - generic [ref=f12e67]: "*"
+                - textbox "Email *" [ref=f12e68]
+              - generic [ref=f12e69]:
+                - generic [ref=f12e70]:
+                  - generic [ref=f12e71]: Gender
+                  - combobox "Gender" [ref=f12e72] [cursor=pointer]:
+                    - option "Select Gender" [disabled] [selected]
+                    - option "Male"
+                    - option "Female"
+                - generic [ref=f12e73]:
+                  - generic [ref=f12e74]: Date of Birth
+                  - generic [ref=f12e75]:
+                    - textbox "Date of Birth" [ref=f12e76] [cursor=pointer]:
+                      - /placeholder: DD/MM/YYYY
+                    - textbox [ref=f12e77] [cursor=pointer]
+              - generic [ref=f12e78]:
+                - generic [ref=f12e79]:
+                  - text: Mobile
+                  - generic [ref=f12e80]: "*"
+                - generic [ref=f12e83] [cursor=pointer]:
+                  - generic [ref=f12e84]:
+                    - img "Saudi Arabia" [ref=f12e85]
+                    - generic [ref=f12e86]: SA
+                  - textbox "Mobile * Saudi Arabia SA" [ref=f12e88]:
+                    - /placeholder: 5XXXXXXXX
+              - generic [ref=f12e89]:
+                - generic [ref=f12e90]:
+                  - generic [ref=f12e91] [cursor=pointer]:
+                    - checkbox "I agree to the Terms and Conditions and Privacy Policy *" [ref=f12e92]
+                    - generic [ref=f12e93]:
+                      - text: I agree to the Terms and Conditions and
+                      - link "Privacy Policy" [ref=f12e94]:
+                        - /url: https://ceermotors.com/privacy-policy
+                      - text: "*"
+                  - generic [ref=f12e95] [cursor=pointer]:
+                    - checkbox "I consent to receiving marketing communications from CEER Motors" [ref=f12e96]
+                    - generic [ref=f12e97]: I consent to receiving marketing communications from CEER Motors
+                - button "Save & Continue" [ref=f12e98] [cursor=pointer]
+      - generic [ref=f12e104]:
+        - generic [ref=f12e106]:
+          - heading "Subscribe for exclusive updates and early access to what comes next." [level=3] [ref=f12e108]
+          - generic [ref=f12e109]:
+            - generic [ref=f12e110]:
+              - textbox "Your Email" [ref=f12e112]
+              - button "Subscribe" [ref=f12e113] [cursor=pointer]
+            - paragraph [ref=f12e115]: I agree to receive Newsletter and updates.
+        - generic [ref=f12e117]:
+          - generic [ref=f12e118]:
+            - heading "THE EXOBOT" [level=4] [ref=f12e119]
+            - list [ref=f12e120]:
+              - listitem [ref=f12e121]:
+                - link "EXOBOT Sedan" [ref=f12e122] [cursor=pointer]:
+                  - /url: https://ceermotors.com/exobot/sedan/
+              - listitem [ref=f12e123]:
+                - link "EXOBOT SUV" [ref=f12e124] [cursor=pointer]:
+                  - /url: https://ceermotors.com/exobot/suv/
+              - listitem [ref=f12e125]:
+                - link "EXOBOT First Edition" [ref=f12e126] [cursor=pointer]:
+                  - /url: https://ceermotors.com/exobot/first-edition/
+              - listitem [ref=f12e127]:
+                - link "Learn more about EXOBOT" [ref=f12e128] [cursor=pointer]:
+                  - /url: https://ceermotors.com/exobot/
+              - listitem [ref=f12e129]:
+                - link "Exobot Tour" [ref=f12e130] [cursor=pointer]:
+                  - /url: https://ceermotors.com/exobot/tour/
+              - listitem [ref=f12e131]:
+                - link "CEER Business" [ref=f12e132] [cursor=pointer]:
+                  - /url: https://ceermotors.com/business/en-sa
+          - generic [ref=f12e133]:
+            - heading "LEARN MORE" [level=4] [ref=f12e134]
+            - list [ref=f12e135]:
+              - listitem [ref=f12e136]:
+                - link "Why go electric?" [ref=f12e137] [cursor=pointer]:
+                  - /url: https://ceermotors.com/why-go-electric/
+              - listitem [ref=f12e138]:
+                - link "About Ceer" [ref=f12e139] [cursor=pointer]:
+                  - /url: https://ceermotors.com/our-company/
+              - listitem [ref=f12e140]:
+                - link "Our story" [ref=f12e141] [cursor=pointer]:
+                  - /url: https://ceermotors.com/our-story/
+              - listitem [ref=f12e142]:
+                - link "News & updates" [ref=f12e143] [cursor=pointer]:
+                  - /url: https://ceermotors.com/news/
+              - listitem [ref=f12e144]:
+                - link "FAQ" [ref=f12e145] [cursor=pointer]:
+                  - /url: https://ceermotors.com/contact-us/#faqs
+              - listitem [ref=f12e146]:
+                - link "Contact us" [ref=f12e147] [cursor=pointer]:
+                  - /url: https://ceermotors.com/contact-us/
+              - listitem [ref=f12e148]:
+                - link "Careers" [ref=f12e149] [cursor=pointer]:
+                  - /url: https://jobs.ceermotors.com/
+              - listitem [ref=f12e150]:
+                - link "Supplier Portal" [ref=f12e151] [cursor=pointer]:
+                  - /url: https://login-pcp.ceermotors.com/login.do
+          - generic [ref=f12e152]:
+            - heading "CONNECT WITH US:" [level=4] [ref=f12e153]
+            - generic [ref=f12e155]:
+              - paragraph [ref=f12e156]: Headquarters
+              - 'link "p: 8001000020" [ref=f12e157] [cursor=pointer]':
+                - /url: tel:8001000020
+              - 'link "e: support@ceermotors.com" [ref=f12e158] [cursor=pointer]':
+                - /url: mailto:support@ceermotors.com
+              - paragraph [ref=f12e159]: "a: Riyadh, Saudi Arabia"
+              - paragraph [ref=f12e160]: Media
+              - generic [ref=f12e161]: "e:"
+              - link "media@ceermotors.com" [ref=f12e162] [cursor=pointer]:
+                - /url: mailto:media@ceermotors.com
+          - generic [ref=f12e164]:
+            - heading "DOWNLOAD OUR COMPANION APP" [level=4] [ref=f12e165]
+            - generic [ref=f12e166]:
+              - link "Google Play" [ref=f12e167] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.ceermotors.companion
+                - img "Google Play" [ref=f12e168]
+              - link "App Store" [ref=f12e169] [cursor=pointer]:
+                - /url: https://apps.apple.com/us/app/ceer/id6758992381
+                - img "App Store" [ref=f12e170]
+          - generic [ref=f12e171]:
+            - heading "Follow us" [level=4] [ref=f12e172]
+            - list [ref=f12e173]:
+              - listitem [ref=f12e174]:
+                - link "facebook" [ref=f12e175] [cursor=pointer]:
+                  - /url: https://www.facebook.com/ceermotors/
+                  - img "facebook" [ref=f12e176]
+              - listitem [ref=f12e177]:
+                - link "instagram" [ref=f12e178] [cursor=pointer]:
+                  - /url: https://instagram.com/ceer?igshid=YmMyMTA2M2Y=
+                  - img "instagram" [ref=f12e179]
+              - listitem [ref=f12e180]:
+                - link "linkedin" [ref=f12e181] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/ceer-motors/
+                  - img "linkedin" [ref=f12e182]
+              - listitem [ref=f12e183]:
+                - link "x" [ref=f12e184] [cursor=pointer]:
+                  - /url: https://twitter.com/ceer
+                  - img "x" [ref=f12e185]
+              - listitem [ref=f12e186]:
+                - link "youtube" [ref=f12e187] [cursor=pointer]:
+                  - /url: https://www.youtube.com/@ceermotors
+                  - img "youtube" [ref=f12e188]
+        - generic [ref=f12e190]:
+          - generic [ref=f12e191]:
+            - img "Ceer" [ref=f12e192]
+            - generic [ref=f12e193]: © 2026 Ceer. All rights reserved.
+          - generic "Partners" [ref=f12e194]:
+            - img "PIF" [ref=f12e195]
+            - img "Foxconn" [ref=f12e196]
+          - navigation "Footer policies" [ref=f12e197]:
+            - link "Terms of Use" [ref=f12e198] [cursor=pointer]:
+              - /url: https://ceermotors.com/terms-of-use/
+            - link "Privacy Policy" [ref=f12e199] [cursor=pointer]:
+              - /url: https://ceermotors.com/privacy-policy/
+            - link "Cookie Policy" [ref=f12e200] [cursor=pointer]:
+              - /url: https://ceermotors.com/cookie-policy/
+  - contentinfo

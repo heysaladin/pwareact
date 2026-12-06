@@ -1,7 +1,36 @@
+'use client';
+
+import { useState } from 'react';
 import Link from 'next/link';
 
-// Generated from Figma node 261:71972 (D)
+const CAR_PRICE = 228750;
+const ANNUAL_RATE = 0.068;
+const INSURANCE_RATE = 0.02;
+const ADMIN_FEES = 1000;
+const DOC_FEES = 1500;
+
+function fmt(n: number) {
+  return Math.round(n).toLocaleString('en-US');
+}
+
 export default function RiPreliminarySearchUnpaid() {
+  const [downPct, setDownPct] = useState(20);
+  const [balloonPct, setBalloonPct] = useState(30);
+  const [term, setTerm] = useState(60);
+
+  const downPayment = Math.round(CAR_PRICE * downPct / 100);
+  const balloon = Math.round(CAR_PRICE * balloonPct / 100);
+  const amountToFinance = CAR_PRICE - downPayment;
+  const insurance = Math.round(CAR_PRICE * INSURANCE_RATE);
+  const totalDueToday = downPayment + insurance + ADMIN_FEES + DOC_FEES;
+  const financeable = amountToFinance - balloon;
+  const monthly = Math.round((financeable * (1 + ANNUAL_RATE * (term / 12))) / term);
+
+  const downFillPct = (downPct / 50) * 100;
+  const balloonFillPct = ((balloonPct - 10) / 30) * 100;
+
+  const terms = [24, 36, 48, 60];
+
   return (
     <div data-n="D" style={{width:1440,minHeight:960,position:"relative",backgroundColor:"#3E4551",display:"flex",gap:16,justifyContent:"flex-end",alignItems:"flex-start",boxSizing:"border-box"}}>
       <div data-n="OVERLAY" style={{flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",boxSizing:"border-box"}}>
@@ -27,9 +56,13 @@ export default function RiPreliminarySearchUnpaid() {
                     <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-71980-32-1635.svg" style={{position:"absolute",left:482,top:0,width:10,height:10,display:"block",maxWidth:"none"}} />
                   </div>
                   <div data-n="Amount" style={{flex:"1 0 0",minWidth:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
-                    <p data-n="SAR prefix" style={{margin:0,flex:"1 0 0",minWidth:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.4)"}}>Enter amount (</p>
+                    <input
+                      type="number"
+                      className="ceer-input"
+                      placeholder="Enter amount"
+                      style={{flex:"1 0 0",minWidth:0}}
+                    />
                     <img alt="" data-n="Icon/SAR" src="/tamawal-ceer/svg/I261-71980-105-32291.svg" style={{width:10,height:10,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.4)",whiteSpace:"nowrap"}}>)</p>
                   </div>
                 </div>
               </div>
@@ -60,9 +93,13 @@ export default function RiPreliminarySearchUnpaid() {
                     <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-71983-32-1635.svg" style={{position:"absolute",left:482,top:0,width:10,height:10,display:"block",maxWidth:"none"}} />
                   </div>
                   <div data-n="Amount" style={{flex:"1 0 0",minWidth:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
-                    <p data-n="SAR prefix" style={{margin:0,flex:"1 0 0",minWidth:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.4)"}}>Enter amount (</p>
+                    <input
+                      type="number"
+                      className="ceer-input"
+                      placeholder="Enter amount"
+                      style={{flex:"1 0 0",minWidth:0}}
+                    />
                     <img alt="" data-n="Icon/SAR" src="/tamawal-ceer/svg/I261-71983-105-32291.svg" style={{width:10,height:10,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.4)",whiteSpace:"nowrap"}}>)</p>
                   </div>
                 </div>
               </div>
@@ -86,20 +123,25 @@ export default function RiPreliminarySearchUnpaid() {
                 <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>Down payment</p>
                 <div data-n="Values" style={{flexShrink:0,position:"relative",display:"flex",gap:8,alignItems:"flex-start",boxSizing:"border-box"}}>
                   <div data-n="Value chip" style={{flexShrink:0,position:"relative",backgroundColor:"#0F1D22",display:"flex",gap:4,alignItems:"center",padding:"10px 14px 10px 14px",boxSizing:"border-box"}}>
-                    <p data-n="Percent" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>20%</p>
+                    <p data-n="Percent" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>{downPct}%</p>
                   </div>
                   <div data-n="Value chip" style={{flexShrink:0,position:"relative",backgroundColor:"#0F1D22",display:"flex",gap:4,alignItems:"center",padding:"10px 14px 10px 14px",boxSizing:"border-box"}}>
                     <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
                       <img alt="" data-n="Icon/SAR" src="/tamawal-ceer/svg/I261-71985-32-1972.svg" style={{width:10,height:10,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                      <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>45,750</p>
+                      <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>{fmt(downPayment)}</p>
                     </div>
                   </div>
                 </div>
               </div>
-              <div data-n="Track" style={{height:14,alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",gap:-7,alignItems:"center",boxSizing:"border-box"}}>
-                <div data-n="Fill" style={{width:134,height:2,flexShrink:0,position:"relative",backgroundColor:"#DADADA"}} />
-                <div data-n="Thumb" style={{width:14,height:14,flexShrink:0,position:"relative",backgroundColor:"#DADADA"}} />
-                <div data-n="Rail" style={{height:2,flex:"1 0 0",minWidth:0,position:"relative",backgroundColor:"rgba(189,189,189,0.2)"}} />
+              <div data-n="Track" style={{height:14,alignSelf:"stretch",flexShrink:0,position:"relative",boxSizing:"border-box"}}>
+                <div style={{position:"absolute",left:0,right:0,top:"50%",transform:"translateY(-50%)",height:2,background:`linear-gradient(to right, #DADADA ${downFillPct}%, rgba(189,189,189,0.2) ${downFillPct}%)`}} />
+                <input
+                  type="range"
+                  className="ceer-slider"
+                  min={0} max={50} step={10}
+                  value={downPct}
+                  onChange={e => setDownPct(Number(e.target.value))}
+                />
               </div>
               <div data-n="Ticks" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"flex-start",boxSizing:"border-box"}}>
                 <p data-n="Tick" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:10,lineHeight:"14px",color:"rgba(189,189,189,0.4)",whiteSpace:"nowrap"}}>0%</p>
@@ -115,20 +157,25 @@ export default function RiPreliminarySearchUnpaid() {
                 <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>Final balloon payment</p>
                 <div data-n="Values" style={{flexShrink:0,position:"relative",display:"flex",gap:8,alignItems:"flex-start",boxSizing:"border-box"}}>
                   <div data-n="Value chip" style={{flexShrink:0,position:"relative",backgroundColor:"#0F1D22",display:"flex",gap:4,alignItems:"center",padding:"10px 14px 10px 14px",boxSizing:"border-box"}}>
-                    <p data-n="Percent" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>30%</p>
+                    <p data-n="Percent" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>{balloonPct}%</p>
                   </div>
                   <div data-n="Value chip" style={{flexShrink:0,position:"relative",backgroundColor:"#0F1D22",display:"flex",gap:4,alignItems:"center",padding:"10px 14px 10px 14px",boxSizing:"border-box"}}>
                     <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
                       <img alt="" data-n="Icon/SAR" src="/tamawal-ceer/svg/I261-71986-32-1972.svg" style={{width:10,height:10,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                      <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>68,625</p>
+                      <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>{fmt(balloon)}</p>
                     </div>
                   </div>
                 </div>
               </div>
-              <div data-n="Track" style={{height:14,alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",gap:-7,alignItems:"center",boxSizing:"border-box"}}>
-                <div data-n="Fill" style={{width:134,height:2,flexShrink:0,position:"relative",backgroundColor:"#DADADA"}} />
-                <div data-n="Thumb" style={{width:14,height:14,flexShrink:0,position:"relative",backgroundColor:"#DADADA"}} />
-                <div data-n="Rail" style={{height:2,flex:"1 0 0",minWidth:0,position:"relative",backgroundColor:"rgba(189,189,189,0.2)"}} />
+              <div data-n="Track" style={{height:14,alignSelf:"stretch",flexShrink:0,position:"relative",boxSizing:"border-box"}}>
+                <div style={{position:"absolute",left:0,right:0,top:"50%",transform:"translateY(-50%)",height:2,background:`linear-gradient(to right, #DADADA ${balloonFillPct}%, rgba(189,189,189,0.2) ${balloonFillPct}%)`}} />
+                <input
+                  type="range"
+                  className="ceer-slider"
+                  min={10} max={40} step={10}
+                  value={balloonPct}
+                  onChange={e => setBalloonPct(Number(e.target.value))}
+                />
               </div>
               <div data-n="Ticks" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"flex-start",boxSizing:"border-box"}}>
                 <p data-n="Tick" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:10,lineHeight:"14px",color:"rgba(189,189,189,0.4)",whiteSpace:"nowrap"}}>10%</p>
@@ -140,79 +187,63 @@ export default function RiPreliminarySearchUnpaid() {
             <div data-n="Financing term" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:12,alignItems:"flex-start",boxSizing:"border-box"}}>
               <p data-n="Misc/Textfields · label" style={{margin:0,alignSelf:"stretch",flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA"}}>Financing term</p>
               <div data-n="options" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",gap:16,alignItems:"flex-start",boxSizing:"border-box"}}>
-                <div data-n="Select option / 24 months" style={{height:58,flex:"1 0 0",minWidth:0,position:"relative",display:"flex",gap:20,alignItems:"center",padding:20,boxSizing:"border-box"}}>
-                  <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:242,height:58}}>
-                    <div data-n="piece" style={{position:"absolute",left:0,top:0,width:232,height:58,backgroundColor:"#16252B"}} />
-                    <div data-n="piece" style={{position:"absolute",left:232,top:0,width:10,height:48,backgroundColor:"#16252B"}} />
-                    <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-71990-32-1604.svg" style={{position:"absolute",left:232,top:48,width:10,height:10,display:"block",maxWidth:"none"}} />
-                  </div>
-                  <div data-n="Checkbox" style={{width:18,height:18,flexShrink:0,position:"relative"}}>
-                    <div data-n="Checkbox" style={{position:"absolute",left:0,top:0,width:18,height:18,border:"1px solid #DADADA",boxSizing:"border-box",overflow:"hidden"}} />
-                  </div>
-                  <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
-                    <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>24 months</p>
-                  </div>
-                </div>
-                <div data-n="Select option / 36 months" style={{height:58,flex:"1 0 0",minWidth:0,position:"relative",display:"flex",gap:20,alignItems:"center",padding:20,boxSizing:"border-box"}}>
-                  <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:242,height:58}}>
-                    <div data-n="piece" style={{position:"absolute",left:0,top:0,width:232,height:58,backgroundColor:"#16252B"}} />
-                    <div data-n="piece" style={{position:"absolute",left:232,top:0,width:10,height:48,backgroundColor:"#16252B"}} />
-                    <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-71991-32-1604.svg" style={{position:"absolute",left:232,top:48,width:10,height:10,display:"block",maxWidth:"none"}} />
-                  </div>
-                  <div data-n="Checkbox" style={{width:18,height:18,flexShrink:0,position:"relative"}}>
-                    <div data-n="Checkbox" style={{position:"absolute",left:0,top:0,width:18,height:18,border:"1px solid #DADADA",boxSizing:"border-box",overflow:"hidden"}} />
-                  </div>
-                  <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
-                    <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>36 months</p>
-                  </div>
-                </div>
-                <div data-n="Select option / 48 months" style={{height:58,flex:"1 0 0",minWidth:0,position:"relative",display:"flex",gap:20,alignItems:"center",padding:20,boxSizing:"border-box"}}>
-                  <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:242,height:58}}>
-                    <div data-n="piece" style={{position:"absolute",left:0,top:0,width:232,height:58,backgroundColor:"#16252B"}} />
-                    <div data-n="piece" style={{position:"absolute",left:232,top:0,width:10,height:48,backgroundColor:"#16252B"}} />
-                    <img alt="" data-n="notch" src="/tamawal-ceer/svg/I261-71992-32-1604.svg" style={{position:"absolute",left:232,top:48,width:10,height:10,display:"block",maxWidth:"none"}} />
-                  </div>
-                  <div data-n="Checkbox" style={{width:18,height:18,flexShrink:0,position:"relative"}}>
-                    <div data-n="Checkbox" style={{position:"absolute",left:0,top:0,width:18,height:18,border:"1px solid #DADADA",boxSizing:"border-box",overflow:"hidden"}} />
-                  </div>
-                  <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
-                    <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>48 months</p>
-                  </div>
-                </div>
-                <div data-n="Select option / 60 months" style={{height:58,flex:"1 0 0",minWidth:0,position:"relative",backgroundColor:"#0F1D22",display:"flex",gap:20,alignItems:"center",padding:20,boxSizing:"border-box"}}>
-                  <div data-n="Checkbox" style={{width:18,height:18,flexShrink:0,position:"relative"}}>
-                    <div data-n="Checkbox" style={{position:"absolute",left:0,top:0,width:18,height:18,border:"1px solid #DADADA",boxSizing:"border-box",overflow:"hidden"}}>
-                      <div data-n="dot" style={{position:"absolute",left:6,top:6,width:6,height:6,backgroundColor:"#DADADA"}} />
+                {terms.map((t, i) => {
+                  const selected = term === t;
+                  const notchSrcs = [
+                    "/tamawal-ceer/svg/I261-71990-32-1604.svg",
+                    "/tamawal-ceer/svg/I261-71991-32-1604.svg",
+                    "/tamawal-ceer/svg/I261-71992-32-1604.svg",
+                    "/tamawal-ceer/svg/I261-71990-32-1604.svg",
+                  ];
+                  return (
+                    <div
+                      key={t}
+                      data-n={`Select option / ${t} months`}
+                      onClick={() => setTerm(t)}
+                      style={{height:58,flex:"1 0 0",minWidth:0,position:"relative",display:"flex",gap:20,alignItems:"center",padding:20,boxSizing:"border-box",cursor:"pointer",backgroundColor: selected ? "#0F1D22" : "transparent"}}
+                    >
+                      {!selected && (
+                        <div data-n="Backplate" style={{position:"absolute",left:0,top:0,width:"100%",height:58}}>
+                          <div data-n="piece" style={{position:"absolute",left:0,top:0,right:10,bottom:0,backgroundColor:"#16252B"}} />
+                          <div data-n="piece" style={{position:"absolute",right:0,top:0,width:10,height:48,backgroundColor:"#16252B"}} />
+                          <img alt="" data-n="notch" src={notchSrcs[i]} style={{position:"absolute",right:0,bottom:0,width:10,height:10,display:"block",maxWidth:"none"}} />
+                        </div>
+                      )}
+                      <div data-n="Checkbox" style={{width:18,height:18,flexShrink:0,position:"relative"}}>
+                        <div data-n="Checkbox" style={{position:"absolute",left:0,top:0,width:18,height:18,border:"1px solid #DADADA",boxSizing:"border-box",overflow:"hidden"}}>
+                          {selected && <div data-n="dot" style={{position:"absolute",left:6,top:6,width:6,height:6,backgroundColor:"#DADADA"}} />}
+                        </div>
+                      </div>
+                      <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
+                        <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>{t} months</p>
+                      </div>
                     </div>
-                  </div>
-                  <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
-                    <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>60 months</p>
-                  </div>
-                </div>
+                  );
+                })}
               </div>
             </div>
             <div data-n="Estimate" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",gap:16,alignItems:"flex-start",boxSizing:"border-box"}}>
               <div data-n="Indicative estimate" style={{flex:"1 0 0",minWidth:0,position:"relative",backgroundColor:"#0F1D22",overflow:"hidden",display:"flex",flexDirection:"column",gap:14,alignItems:"flex-start",padding:"24px 20px 24px 20px",boxSizing:"border-box"}}>
                 <p data-n="Headline/H4" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:20,lineHeight:"21px",color:"#DADADA",textTransform:"uppercase",whiteSpace:"nowrap"}}>Indicative estimate</p>
-                <div data-n="row/Down payment (20%)" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"flex-start",boxSizing:"border-box"}}>
-                  <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.6)",whiteSpace:"nowrap"}}>Down payment (20%)</p>
+                <div data-n="row/Down payment" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"flex-start",boxSizing:"border-box"}}>
+                  <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.6)",whiteSpace:"nowrap"}}>Down payment ({downPct}%)</p>
                   <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
                     <img alt="" data-n="Icon/SAR" src="/tamawal-ceer/svg/I261-71997-32-2054.svg" style={{width:10,height:10,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>45,750</p>
+                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>{fmt(downPayment)}</p>
                   </div>
                 </div>
                 <div data-n="row/Balloon payment" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"flex-start",boxSizing:"border-box"}}>
                   <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.6)",whiteSpace:"nowrap"}}>Balloon payment</p>
                   <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
                     <img alt="" data-n="Icon/SAR" src="/tamawal-ceer/svg/I261-71998-32-2054.svg" style={{width:10,height:10,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>68,625</p>
+                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>{fmt(balloon)}</p>
                   </div>
                 </div>
                 <div data-n="row/Insurance amount" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"flex-start",boxSizing:"border-box"}}>
                   <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.6)",whiteSpace:"nowrap"}}>Insurance amount</p>
                   <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
                     <img alt="" data-n="Icon/SAR" src="/tamawal-ceer/svg/I261-71999-32-2054.svg" style={{width:10,height:10,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>4,575</p>
+                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>{fmt(insurance)}</p>
                   </div>
                 </div>
                 <div data-n="row/Admin fees" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"flex-start",boxSizing:"border-box"}}>
@@ -233,14 +264,14 @@ export default function RiPreliminarySearchUnpaid() {
                   <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.6)",whiteSpace:"nowrap"}}>Amount to finance</p>
                   <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:3,alignItems:"center",boxSizing:"border-box"}}>
                     <img alt="" data-n="Icon/SAR" src="/tamawal-ceer/svg/I261-72002-32-2054.svg" style={{width:10,height:10,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>183,000</p>
+                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"#DADADA",whiteSpace:"nowrap"}}>{fmt(amountToFinance)}</p>
                   </div>
                 </div>
                 <div data-n="row/Total due today" style={{alignSelf:"stretch",flexShrink:0,position:"relative",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",justifyContent:"space-between",alignItems:"center",padding:"16px 0px 0px 0px"}}>
                   <p data-n="Label" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"#DADADA",whiteSpace:"nowrap"}}>Total due today</p>
                   <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:4,alignItems:"center",boxSizing:"border-box"}}>
                     <img alt="" data-n="Icon/SAR" src="/tamawal-ceer/svg/I261-72003-32-2066.svg" style={{width:16,height:16,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:300,fontSize:20,lineHeight:"28px",color:"#DADADA",whiteSpace:"nowrap"}}>52,825</p>
+                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:300,fontSize:20,lineHeight:"28px",color:"#DADADA",whiteSpace:"nowrap"}}>{fmt(totalDueToday)}</p>
                   </div>
                 </div>
               </div>
@@ -249,7 +280,7 @@ export default function RiPreliminarySearchUnpaid() {
                 <div data-n="Amount row" style={{flexShrink:0,position:"relative",display:"flex",gap:10,alignItems:"baseline",boxSizing:"border-box"}}>
                   <div data-n="Amount" style={{flexShrink:0,position:"relative",display:"flex",gap:11,alignItems:"center",boxSizing:"border-box"}}>
                     <img alt="" data-n="Icon/SAR" src="/tamawal-ceer/svg/I261-72004-32-2475.svg" style={{width:39,height:39,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
-                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:300,fontSize:48,lineHeight:"62px",color:"#DADADA",whiteSpace:"nowrap"}}>2,554</p>
+                    <p data-n="Value" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:300,fontSize:48,lineHeight:"62px",color:"#DADADA",whiteSpace:"nowrap"}}>{fmt(monthly)}</p>
                   </div>
                   <p data-n="Unit" style={{margin:0,flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"rgba(189,189,189,0.6)",whiteSpace:"nowrap"}}>/ month</p>
                 </div>

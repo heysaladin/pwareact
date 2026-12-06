@@ -1,0 +1,240 @@
+- generic [ref=f2e2]:
+  - banner [ref=f2e3]:
+    - generic [ref=f2e4]:
+      - img "فـزارع Mouzare" [ref=f2e6]
+      - navigation [ref=f2e7]:
+        - link "الرئيسية" [ref=f2e8] [cursor=pointer]:
+          - /url: "#"
+        - link "المتجر" [ref=f2e9] [cursor=pointer]:
+          - /url: "#"
+        - link "طلباتي" [ref=f2e10] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=f2e11]:
+        - button "1 سلة التسوق" [ref=f2e12]:
+          - generic [ref=f2e13]: "1"
+          - generic [ref=f2e18]: سلة التسوق
+        - button "حسابي" [ref=f2e19]
+  - generic [ref=f2e24]:
+    - generic [ref=f2e26]:
+      - heading "ملخص الطلب" [level=2] [ref=f2e31]
+      - generic [ref=f2e32]:
+        - generic [ref=f2e33]:
+          - img "خزان رش مبيدات بسعة 2000 لتر" [ref=f2e35]
+          - generic [ref=f2e36]:
+            - paragraph [ref=f2e37]: خزان رش مبيدات بسعة 2000 لتر
+            - paragraph [ref=f2e38]: براند عربي - محرك طلب التراكتور
+            - paragraph [ref=f2e39]:
+              - text: 1 × 25,000
+              - img "SAR" [ref=f2e40]
+        - generic [ref=f2e43]:
+          - img "جرار زراعي 100 حصان" [ref=f2e45]
+          - generic [ref=f2e46]:
+            - paragraph [ref=f2e47]: جرار زراعي 100 حصان
+            - paragraph [ref=f2e48]: 4×4 - متعدد الاستخدامات
+            - paragraph [ref=f2e49]:
+              - text: 1 × 120,000
+              - img "SAR" [ref=f2e50]
+        - generic [ref=f2e53]:
+          - img "محراث أقراص زراعي" [ref=f2e55]
+          - generic [ref=f2e56]:
+            - paragraph [ref=f2e57]: محراث أقراص زراعي
+            - paragraph [ref=f2e58]: عرض 2.5 متر - للمحاصيل المختلفة
+            - paragraph [ref=f2e59]:
+              - text: 1 × 18,500
+              - img "SAR" [ref=f2e60]
+      - generic [ref=f2e63]:
+        - generic [ref=f2e64]:
+          - generic [ref=f2e65]:
+            - text: 163,500
+            - img "SAR" [ref=f2e66]
+          - generic [ref=f2e69]: إجمالي السلة
+        - generic [ref=f2e70]:
+          - generic [ref=f2e71]:
+            - text: 32,700
+            - img "SAR" [ref=f2e72]
+          - generic [ref=f2e75]: الدفعة المقدمة (20%)
+        - generic [ref=f2e76]:
+          - generic [ref=f2e77]:
+            - text: 130,800
+            - img "SAR" [ref=f2e78]
+          - generic [ref=f2e81]: المبلغ المطلوب تمويله
+      - generic [ref=f2e86]:
+        - generic [ref=f2e87]: خدمة عملاء مميزة
+        - generic [ref=f2e94]: توصيل لجميع مناطق المملكة
+        - generic [ref=f2e102]: دعم قطاع الزراعة في السعودية
+      - paragraph [ref=f2e110]: مستقبل الزراعةيبدأ من هنا
+    - generic [ref=f2e112]:
+      - generic [ref=f2e114]:
+        - generic [ref=f2e115]:
+          - generic [ref=f2e121]: استكشاف العروض
+          - generic [ref=f2e122]: مكتمل
+        - generic [ref=f2e123]:
+          - generic [ref=f2e130]: التحقق من الهوية
+          - generic [ref=f2e131]: مكتمل
+        - generic [ref=f2e132]:
+          - generic [ref=f2e139]: العقود والإفصاحات
+          - generic [ref=f2e140]: مكتمل
+        - generic [ref=f2e141]:
+          - generic [ref=f2e148]: التحقق من البيانات
+          - generic [ref=f2e149]: مكتمل
+        - generic [ref=f2e150]:
+          - generic [ref=f2e157]: العروض المؤهلة
+          - generic [ref=f2e158]: مكتمل
+        - generic [ref=f2e159]:
+          - generic [ref=f2e166]: تفاصيل العرض
+          - generic [ref=f2e167]: مكتمل
+        - generic [ref=f2e168]:
+          - generic [ref=f2e169]: "7"
+          - generic [ref=f2e173]: مقارنة العروض
+          - generic [ref=f2e174]: قيد التنفيذ
+        - generic [ref=f2e175]:
+          - generic [ref=f2e176]: "8"
+          - generic [ref=f2e179]: إرسال الطلب
+          - generic [ref=f2e180]: بانتظار التنفيذ
+      - generic [ref=f2e181]:
+        - generic [ref=f2e182]:
+          - link "رجوع" [ref=f2e183] [cursor=pointer]:
+            - /url: /tractor/eligible-offers
+          - button "مساعدة" [ref=f2e186]
+          - link "إلغاء المقارنة" [ref=f2e189] [cursor=pointer]:
+            - /url: /tractor/eligible-offers
+        - img "Tamawal" [ref=f2e195]
+      - heading "قارن واختر أفضل عرض تمويلي" [level=1] [ref=f2e196]
+      - paragraph [ref=f2e197]: قارن بين عروض التمويل من الجهات المشاركة واختر العرض الأنسب لاحتياجاتك.
+      - table [ref=f2e200]:
+        - rowgroup [ref=f2e201]:
+          - row [ref=f2e202]:
+            - columnheader "البيانات الأساسية" [ref=f2e203]
+            - columnheader "الأكثر ملاءمة البنك الأهلي السعودي مختار" [ref=f2e205]:
+              - generic [ref=f2e206]:
+                - generic [ref=f2e207]: الأكثر ملاءمة
+                - img "البنك الأهلي السعودي" [ref=f2e209]
+                - button "مختار" [ref=f2e210]
+            - columnheader [ref=f2e213]:
+              - generic [ref=f2e214]:
+                - img "مصرف الإنماء" [ref=f2e216]
+                - button "اختيار" [ref=f2e217]
+            - columnheader [ref=f2e218]:
+              - generic [ref=f2e219]:
+                - img "بنك الرياض" [ref=f2e221]
+                - button "اختيار" [ref=f2e222]
+            - columnheader [ref=f2e223]:
+              - generic [ref=f2e224]:
+                - img "تمويل الأولى" [ref=f2e226]
+                - button "اختيار" [ref=f2e227]
+        - rowgroup [ref=f2e228]:
+          - row [ref=f2e229]:
+            - cell "النسبة السنوية" [ref=f2e230]
+            - cell "4.69%" [ref=f2e235]
+            - cell "5.19%" [ref=f2e236]
+            - cell "5.49%" [ref=f2e237]
+            - cell "5.29%" [ref=f2e238]
+          - row [ref=f2e239]:
+            - cell "القسط الشهري" [ref=f2e240]
+            - cell [ref=f2e245]:
+              - generic [ref=f2e246]:
+                - text: "380"
+                - img "ر.س" [ref=f2e247]
+            - cell [ref=f2e250]:
+              - generic [ref=f2e251]:
+                - text: "392"
+                - img "ر.س" [ref=f2e252]
+            - cell [ref=f2e255]:
+              - generic [ref=f2e256]:
+                - text: "401"
+                - img "ر.س" [ref=f2e257]
+            - cell [ref=f2e260]:
+              - generic [ref=f2e261]:
+                - text: "396"
+                - img "ر.س" [ref=f2e262]
+          - row [ref=f2e265]:
+            - cell "إجمالي السداد" [ref=f2e266]
+            - cell [ref=f2e271]:
+              - generic [ref=f2e272]:
+                - text: 22,800
+                - img "ر.س" [ref=f2e273]
+            - cell [ref=f2e276]:
+              - generic [ref=f2e277]:
+                - text: 23,520
+                - img "ر.س" [ref=f2e278]
+            - cell [ref=f2e281]:
+              - generic [ref=f2e282]:
+                - text: 24,060
+                - img "ر.س" [ref=f2e283]
+            - cell [ref=f2e286]:
+              - generic [ref=f2e287]:
+                - text: 23,760
+                - img "ر.س" [ref=f2e288]
+          - row [ref=f2e291]:
+            - cell "الدفعة المقدمة" [ref=f2e292]
+            - cell [ref=f2e297]:
+              - generic [ref=f2e298]:
+                - text: 4,772
+                - img "ر.س" [ref=f2e299]
+            - cell [ref=f2e302]:
+              - generic [ref=f2e303]:
+                - text: 4,772
+                - img "ر.س" [ref=f2e304]
+            - cell [ref=f2e307]:
+              - generic [ref=f2e308]:
+                - text: 4,772
+                - img "ر.س" [ref=f2e309]
+            - cell [ref=f2e312]:
+              - generic [ref=f2e313]:
+                - text: 4,772
+                - img "ر.س" [ref=f2e314]
+          - row [ref=f2e317]:
+            - cell "المدة" [ref=f2e318]
+            - cell "60 شهر" [ref=f2e323]
+            - cell "60 شهر" [ref=f2e324]
+            - cell "60 شهر" [ref=f2e325]
+            - cell "60 شهر" [ref=f2e326]
+          - row [ref=f2e327]:
+            - cell "الرسوم الإدارية" [ref=f2e328]
+            - cell [ref=f2e333]:
+              - generic [ref=f2e334]:
+                - text: "0"
+                - img "ر.س" [ref=f2e335]
+            - cell [ref=f2e338]:
+              - generic [ref=f2e339]:
+                - text: "0"
+                - img "ر.س" [ref=f2e340]
+            - cell [ref=f2e343]:
+              - generic [ref=f2e344]:
+                - text: "250"
+                - img "ر.س" [ref=f2e345]
+            - cell [ref=f2e348]:
+              - generic [ref=f2e349]:
+                - text: "0"
+                - img "ر.س" [ref=f2e350]
+          - row [ref=f2e353]:
+            - cell "إمكانية السداد المبكر" [ref=f2e354]
+            - cell "نعم" [ref=f2e358]
+            - cell "نعم" [ref=f2e363]
+            - cell "نعم" [ref=f2e368]
+            - cell "نعم" [ref=f2e373]
+          - row [ref=f2e378]:
+            - cell "التأمين الشامل" [ref=f2e379]
+            - cell "نعم" [ref=f2e383]
+            - cell "غير شامل" [ref=f2e388]
+            - cell "نعم" [ref=f2e393]
+            - cell "غير شامل" [ref=f2e398]
+          - row [ref=f2e403]:
+            - cell "الخدمات الرقمية" [ref=f2e404]
+            - cell "متقدمة" [ref=f2e408]
+            - cell "جيدة" [ref=f2e409]
+            - cell "جيدة" [ref=f2e410]
+            - cell "قياسية" [ref=f2e411]
+          - row [ref=f2e412]:
+            - cell "تقييم العملاء" [ref=f2e413]
+            - cell "4.8" [ref=f2e417]
+            - cell "4.5" [ref=f2e446]
+            - cell "4.3" [ref=f2e475]
+            - cell "4.1" [ref=f2e504]
+      - generic [ref=f2e531]:
+        - link "العودة إلى العروض →" [ref=f2e532] [cursor=pointer]:
+          - /url: /tractor/eligible-offers
+        - generic [ref=f2e533]:
+          - button "حفظ المقارنة" [ref=f2e534]
+          - link "إنشاء الطلب" [ref=f2e535] [cursor=pointer]:
+            - /url: /tractor/success

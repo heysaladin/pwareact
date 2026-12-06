@@ -1,0 +1,112 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - img "Mouzare" [ref=e6]
+      - navigation [ref=e7]:
+        - link "الرئيسية" [ref=e8] [cursor=pointer]:
+          - /url: "#"
+        - link "المتجر" [ref=e9] [cursor=pointer]:
+          - /url: "#"
+        - link "طلباتي" [ref=e10] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=e11]:
+        - button "3 سلة التسوق" [ref=e12]:
+          - generic [ref=e13]: "3"
+          - generic [ref=e18]: سلة التسوق
+        - button "حسابي" [ref=e19]
+  - main [ref=e24]:
+    - generic [ref=e26]:
+      - heading "ملخص الطلب" [level=2] [ref=e31]
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - img "خزان رش مبيدات بسعة 2000 لتر" [ref=e35]
+          - generic [ref=e36]:
+            - paragraph [ref=e37]: خزان رش مبيدات بسعة 2000 لتر
+            - paragraph [ref=e38]: براند عربي - محرك طلب التراكتور
+            - paragraph [ref=e39]:
+              - text: 1 × 25,000
+              - img "SAR" [ref=e40]
+        - generic [ref=e43]:
+          - img "جرار زراعي 100 حصان" [ref=e45]
+          - generic [ref=e46]:
+            - paragraph [ref=e47]: جرار زراعي 100 حصان
+            - paragraph [ref=e48]: 4×4 - متعدد الاستخدامات
+            - paragraph [ref=e49]:
+              - text: 1 × 120,000
+              - img "SAR" [ref=e50]
+        - generic [ref=e53]:
+          - img "محراث أقراص زراعي" [ref=e55]
+          - generic [ref=e56]:
+            - paragraph [ref=e57]: محراث أقراص زراعي
+            - paragraph [ref=e58]: عرض 2.5 متر - للمحاصيل المختلفة
+            - paragraph [ref=e59]:
+              - text: 1 × 18,500
+              - img "SAR" [ref=e60]
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - text: 163,500
+            - img "SAR" [ref=e66]
+          - generic [ref=e69]: إجمالي السلة
+        - generic [ref=e70]:
+          - generic [ref=e71]:
+            - text: 32,700
+            - img "SAR" [ref=e72]
+          - generic [ref=e75]: الدفعة المقدمة (20%)
+        - generic [ref=e76]:
+          - generic [ref=e77]:
+            - text: 130,800
+            - img "SAR" [ref=e78]
+          - generic [ref=e81]: المبلغ المطلوب تمويله
+      - generic [ref=e86]:
+        - generic [ref=e87]: خدمة عملاء مميزة
+        - generic [ref=e94]: توصيل لجميع مناطق المملكة
+        - generic [ref=e102]: دعم قطاع الزراعة في السعودية
+      - paragraph [ref=e110]: مستقبل الزراعةيبدأ من هنا
+    - generic [ref=e112]:
+      - img "Tamawal" [ref=e115]
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - heading "ENTER YOUR VERIFIED ID" [level=1] [ref=e118]
+          - paragraph [ref=e119]: To continue, enter your National ID or Iqama number to verify your identity with Tamawal.
+        - generic [ref=e120]:
+          - generic [ref=e121]:
+            - generic [ref=e122]:
+              - generic [ref=e123]: National ID / Iqama number *
+              - generic [ref=e124]:
+                - textbox "1XXXXXXXXX" [ref=e125]
+                - generic [ref=e126] [cursor=pointer]: "?"
+              - paragraph [ref=e127]: Must match the ID registered with Absher.
+            - generic [ref=e128]:
+              - paragraph [ref=e129]: HOW VERIFICATION WORKS
+              - generic [ref=e130]:
+                - generic [ref=e131]:
+                  - generic [ref=e132]: "1"
+                  - generic [ref=e133]:
+                    - paragraph [ref=e134]: Enter your ID
+                    - paragraph [ref=e135]: Your National ID or Iqama number registered with Absher.
+                - generic [ref=e136]:
+                  - generic [ref=e137]: "2"
+                  - generic [ref=e138]:
+                    - paragraph [ref=e139]: Approve in Nafath
+                    - paragraph [ref=e140]: Open the Nafath app and confirm the verification number we show you.
+                - generic [ref=e141]:
+                  - generic [ref=e142]: "3"
+                  - generic [ref=e143]:
+                    - paragraph [ref=e144]: Confirm mobile ownership
+                    - paragraph [ref=e145]: We verify your mobile number through a secure government channel.
+          - generic [ref=e146]:
+            - generic [ref=e150]:
+              - paragraph [ref=e151]: Secure verification
+              - paragraph [ref=e152]: Your information is encrypted and shared only with authorized government services to verify your identity.
+            - generic [ref=e154]:
+              - generic [ref=e155]:
+                - img "Nafath" [ref=e156]
+                - text: نفاذ Nafath
+              - paragraph [ref=e157]: Verification powered by Nafath — the national unified access platform.
+      - generic [ref=e158]:
+        - generic [ref=e159]: You can stop at any time — nothing is submitted until you confirm your order.
+        - generic [ref=e164]:
+          - button "CANCEL" [ref=e165]
+          - link "CONTINUE →" [ref=e166] [cursor=pointer]:
+            - /url: /mouzare-interest/confirm-order

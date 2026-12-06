@@ -12,7 +12,78 @@
   min-height: 100vh;
   background-color: #07141A;
 }
+html:has(.tamawal-ceer),
+body:has(.tamawal-ceer) {
+  background-color: #07141A;
+}
 .tamawal-ceer-screen {
-  width: 1440px;
-  margin: 0 auto;
+  width: 100%;
+}
+
+@keyframes ceerFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.ceer-fade-in {
+  animation: ceerFadeIn 0.3s ease;
+}
+
+.ceer-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  position: absolute;
+  left: 0; top: 0; width: 100%; height: 100%;
+  background: transparent;
+  outline: none;
+  cursor: pointer;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+.ceer-slider::-webkit-slider-runnable-track {
+  background: transparent;
+  height: 14px;
+}
+.ceer-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  background: #DADADA;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+  margin-top: 0;
+}
+.ceer-slider::-moz-range-track {
+  background: transparent;
+  height: 14px;
+}
+.ceer-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  background: #DADADA;
+  border: none;
+  border-radius: 0;
+  cursor: pointer;
+}
+.ceer-input {
+  background: transparent;
+  border: none;
+  outline: none;
+  font-family: var(--font-ceer-text);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 16px;
+  color: #DADADA;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+.ceer-input::placeholder {
+  color: rgba(189,189,189,0.4);
+}
+.ceer-input::-webkit-outer-spin-button,
+.ceer-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }

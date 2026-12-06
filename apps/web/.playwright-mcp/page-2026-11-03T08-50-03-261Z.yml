@@ -1,0 +1,6 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e3]:
+    - img "Ceer Electric Vehicle" [ref=f4e17]
+    - link "Continue" [ref=f4e18] [cursor=pointer]:
+      - /url: /ceer/00-explore-financing
+  - alert [ref=f4e19]

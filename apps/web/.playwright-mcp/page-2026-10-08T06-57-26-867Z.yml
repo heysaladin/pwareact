@@ -1,0 +1,8 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - img "Lucid" [ref=e5]
+      - img "Lucid Air" [ref=e7]
+    - link "Continue" [ref=e8] [cursor=pointer]:
+      - /url: /ceer-tamawal/00-explore-financing
+  - alert [ref=e9]

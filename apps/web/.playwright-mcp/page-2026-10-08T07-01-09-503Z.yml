@@ -1,0 +1,113 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e4]:
+      - img "Lucid" [ref=e5]
+      - link "← Back to CEER" [ref=e6] [cursor=pointer]:
+        - /url: /ceer-tamawal
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - img "Lucid Air"
+      - paragraph [ref=e9]: EXOBOT SUV
+      - paragraph [ref=e10]: Premium AWD – 2026
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - generic [ref=e13]: 🎨 Exterior
+          - generic [ref=e14]: Quantum Grey
+        - generic [ref=e15]:
+          - generic [ref=e16]: 💺 Interior
+          - generic [ref=e17]: Onyx Black
+        - generic [ref=e18]:
+          - generic [ref=e19]: ✳️ Wheels
+          - generic [ref=e20]: 21" Alloy Sport
+        - generic [ref=e21]:
+          - generic [ref=e22]: 🔋 Battery
+          - generic [ref=e23]: 108 kWh
+        - generic [ref=e24]:
+          - generic [ref=e25]: 📏 Range
+          - generic [ref=e26]: 610 km
+      - generic [ref=e27]:
+        - generic [ref=e28]:
+          - generic [ref=e29]: Vehicle price (incl. VAT)
+          - generic [ref=e30]: SAR 228,750
+        - generic [ref=e31]:
+          - generic [ref=e32]: Down payment (20%)
+          - generic [ref=e33]: SAR 45,750
+      - generic [ref=e34]:
+        - generic [ref=e35]: Amount to finance
+        - generic [ref=e36]: SAR 183,000
+      - generic [ref=e37]:
+        - generic [ref=e38]: Tenure
+        - generic [ref=e39]: 60 Months
+      - generic [ref=e40]:
+        - generic [ref=e41]: Total payable (SNB)
+        - generic [ref=e42]: SAR 218,880
+    - generic [ref=e43]:
+      - generic [ref=e44]: 🛡️
+      - generic [ref=e45]:
+        - paragraph [ref=e46]: Your data is secure
+        - paragraph [ref=e47]: We use bank-level encryption to protect your information.
+    - generic [ref=e48]:
+      - paragraph [ref=e50]: نفاذ Nafath
+      - paragraph [ref=e51]: Verification powered by Nafath — government-trusted identity services.
+  - generic [ref=e53]:
+    - generic [ref=e54]:
+      - img "Tamawal" [ref=e55]
+      - button "Toggle theme" [ref=e56]
+    - generic [ref=e61]:
+      - heading "Explore Your Financing Options" [level=1] [ref=e62]
+      - paragraph [ref=e63]: Provide a few details to get an indicative estimate tailored to you.
+      - generic [ref=e64]:
+        - generic [ref=e65]:
+          - generic [ref=e66]: Monthly salary
+          - generic [ref=e67]:
+            - generic [ref=e68]: 💳
+            - textbox "Enter amount" [ref=e69]
+            - generic [ref=e70]: SAR
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - text: Existing monthly credit commitments
+            - generic [ref=e73]: i
+          - generic [ref=e74]:
+            - generic [ref=e75]: 💳
+            - textbox "Enter amount" [ref=e76]
+            - generic [ref=e77]: SAR
+      - generic [ref=e78]:
+        - generic [ref=e79]: Down payment
+        - generic [ref=e80]:
+          - generic [ref=e81]: 20%
+          - generic [ref=e82]: SAR 79,800
+      - generic [ref=e83]:
+        - slider [ref=e84] [cursor=pointer]: "20"
+        - generic [ref=e85]:
+          - generic [ref=e86]: 0%
+          - generic [ref=e87]: 10%
+          - generic [ref=e88]: 20%
+          - generic [ref=e89]: 30%
+          - generic [ref=e90]: 40%
+          - generic [ref=e91]: 50%
+      - generic [ref=e92]: Financing term
+      - generic [ref=e93]:
+        - button "24 Months" [ref=e94] [cursor=pointer]
+        - button "36 Months" [ref=e95] [cursor=pointer]
+        - button "48 Months" [ref=e96] [cursor=pointer]
+        - button "60 Months" [ref=e97] [cursor=pointer]
+      - generic [ref=e98]:
+        - generic [ref=e99]:
+          - heading "Indicative Estimate" [level=3] [ref=e100]
+          - generic [ref=e101]:
+            - generic [ref=e102]: Vehicle Price (incl. VAT)
+            - generic [ref=e103]: SAR 399,000
+          - generic [ref=e104]:
+            - generic [ref=e105]: Down Payment (20%)
+            - generic [ref=e106]: "- SAR 79,800"
+          - generic [ref=e107]:
+            - generic [ref=e108]: Amount to Finance
+            - generic [ref=e109]: SAR 319,200
+        - generic [ref=e110]:
+          - paragraph [ref=e111]: Estimated Monthly Payment From
+          - paragraph [ref=e112]: SAR 9,608 / month
+          - paragraph [ref=e113]: This is an indicative estimate only.
+      - link "View Indicative Offers →" [ref=e115] [cursor=pointer]:
+        - /url: /ceer-tamawal/01-preliminary-offers
+        - text: View Indicative Offers
+        - generic [ref=e116]: →

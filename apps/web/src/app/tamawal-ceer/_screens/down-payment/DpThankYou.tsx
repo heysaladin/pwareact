@@ -3,9 +3,9 @@ import Link from 'next/link';
 // Generated from Figma node 261:79818 (DP · Thank you — down payment received)
 export default function DpThankYou() {
   return (
-    <div data-n="DP · Thank you — down payment received" style={{width:1440,minHeight:1500,position:"relative",backgroundColor:"#07141A",overflow:"hidden",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
-      <div data-n="Container (Order Summary Page)" style={{width:1440,height:75,flexShrink:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"center",boxSizing:"border-box"}}>
-        <div data-n="Container" style={{width:1440,height:75,flexShrink:0,position:"relative",borderBottom:"1px solid rgba(215,218,212,0.2)",boxSizing:"border-box",display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
+    <div data-n="DP · Thank you — down payment received" style={{width:"100%",minHeight:1500,position:"relative",backgroundColor:"#07141A",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
+      <div data-n="Container (Order Summary Page)" style={{width:"100%",height:75,flexShrink:0,position:"relative",display:"flex",justifyContent:"space-between",alignItems:"center",boxSizing:"border-box"}}>
+        <div data-n="Container" style={{width:"100%",height:75,flexShrink:0,position:"relative",borderBottom:"1px solid rgba(215,218,212,0.2)",boxSizing:"border-box",display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
           <div data-n="Navigation:margin" style={{flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",padding:"0px 0px 0px 20px",boxSizing:"border-box"}}>
             <div data-n="Navigation" style={{height:74,flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",boxSizing:"border-box"}}>
               <img alt="" data-n="Home" src="/tamawal-ceer/svg/261-79823.svg" style={{height:74,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
@@ -45,14 +45,14 @@ export default function DpThankYou() {
           </div>
         </div>
       </div>
-      <div data-n="Body" style={{height:3388,alignSelf:"stretch",flexShrink:0,position:"relative",backgroundColor:"#FFFFFF"}}>
-        <div data-n="AppRoot" style={{position:"absolute",left:0,top:0,width:1440,height:3423,backgroundColor:"#07141A"}}>
+      <div data-n="Body" style={{height:3388,alignSelf:"stretch",flexShrink:0,position:"relative",backgroundColor:"#07141A",display:"flex",justifyContent:"center"}}>
+        <div data-n="AppRoot" style={{position:"relative",width:1440,flexShrink:0,height:3423,backgroundColor:"#07141A"}}>
           <div data-n="CxStorefront" style={{position:"absolute",left:0,top:0,width:1440,height:3298,backgroundColor:"#07141A",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
             <div data-n="CxPageLayout" style={{height:0,alignSelf:"stretch",flexShrink:0,position:"relative",backgroundImage:"linear-gradient(0deg, #212738 0%, #F1F1F1 0%)"}} />
             <div data-n="CxPageLayout" style={{alignSelf:"stretch",flexShrink:0,position:"relative",backgroundColor:"#07141A",display:"flex",flexDirection:"column",alignItems:"flex-start",boxSizing:"border-box"}}>
               <div data-n="CxPageSlot" style={{height:0,flexShrink:0,position:"relative",display:"flex",justifyContent:"center",alignItems:"flex-start",boxSizing:"border-box"}}>
                 <div data-n="AppMultiSiteHeader" style={{flex:"1 0 0",minWidth:0,alignSelf:"stretch",position:"relative"}}>
-                  <div data-n="AppCeerHeader" style={{position:"absolute",left:0,top:0,width:1223,height:75,borderBottom:"1px solid rgba(215,218,212,0.2)",boxSizing:"border-box",display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
+                  <div data-n="AppCeerHeader" style={{display:"none",position:"absolute",left:0,top:0,width:1223,height:75,borderBottom:"1px solid rgba(215,218,212,0.2)",boxSizing:"border-box",display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
                     <div data-n="Navigation" style={{width:421.99,height:74,flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",padding:"0px 0px 0px 20px",boxSizing:"border-box"}}>
                       <img alt="" data-n="Home" src="/tamawal-ceer/svg/261-79880.svg" style={{height:74,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
                       <div data-n="Container" style={{height:74,flexShrink:0,position:"relative",borderRight:"1px solid rgba(215,218,212,0.2)",boxSizing:"border-box",display:"flex",gap:8,justifyContent:"center",alignItems:"center",padding:"0px 26px 0px 26px"}}>

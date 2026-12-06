@@ -1,0 +1,29 @@
+- generic [active] [ref=e1]:
+  - paragraph [ref=e2]: Tamawal
+  - heading "White Friday" [level=1] [ref=e3]
+  - paragraph [ref=e4]: Exclusive offer — limited time only
+  - paragraph [ref=e6]: "[Hero Image Placeholder]"
+  - heading "Get your car loan this White Friday" [level=2] [ref=e7]
+  - paragraph [ref=e8]: Don't miss our special White Friday offer. Apply for a car loan through Tamawal and enjoy exclusive rates available for a limited time.
+  - link "Apply Now" [ref=e9] [cursor=pointer]:
+    - /url: http://referrals.tamawal.sa/hello
+  - paragraph [ref=e10]: Offer Details
+  - paragraph [ref=e11]: "[Placeholder — insert offer details, terms, and conditions here]"
+  - generic [ref=e12]:
+    - generic [ref=e13]:
+      - link [ref=e14] [cursor=pointer]:
+        - /url: https://www.linkedin.com/company/tamawal
+        - img "linkedin" [ref=e15]
+      - link [ref=e16] [cursor=pointer]:
+        - /url: https://x.com/Tamawal_sa
+        - img "twitter" [ref=e17]
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - img "SAMA Licenced" [ref=e20]
+        - paragraph [ref=e21]:
+          - text: Tamawal® is supervised and regulated by the Saudi Central Bank under
+          - link "license No. 98/N M/202504" [ref=e23] [cursor=pointer]:
+            - /url: https://www.sama.gov.sa/en-US/LicenseEntities/Pages/FinanceLicencedEntities.aspx
+      - link [ref=e25] [cursor=pointer]:
+        - /url: http://referrals.tamawal.sa/hello
+        - img "twitter" [ref=e26]

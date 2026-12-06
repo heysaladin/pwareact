@@ -1,0 +1,252 @@
+- generic [ref=f17e3]:
+  - banner
+  - main [ref=f17e4]:
+    - generic [ref=f17e5]:
+      - generic [ref=f17e7]:
+        - navigation [ref=f17e8]:
+          - generic "Home" [ref=f17e9]:
+            - img "CEER logo" [ref=f17e10]
+            - img "CEER logo" [ref=f17e11]
+          - generic [ref=f17e12] [cursor=pointer]: EXPLORE EXOBOT
+          - generic [ref=f17e16] [cursor=pointer]: DISCOVER
+        - generic [ref=f17e20]:
+          - generic [ref=f17e21] [cursor=pointer]:
+            - img "Language selector" [ref=f17e22]
+            - img "Language selector" [ref=f17e23]
+            - generic [ref=f17e24]: SA - EN
+          - img [ref=f17e25] [cursor=pointer]
+          - img [ref=f17e26] [cursor=pointer]
+          - button "Build yours" [ref=f17e27]
+      - generic [ref=f17e35]:
+        - generic [ref=f17e39]:
+          - generic [ref=f17e41]:
+            - heading "YOUR EXOBOT" [level=1] [ref=f17e42]
+            - generic [ref=f17e43]: TOTAL ⃁ 399,000
+          - generic [ref=f17e46]:
+            - generic [ref=f17e51]:
+              - text: YOUR BUILD DETAILS
+              - generic [ref=f17e52]: CEER Build Code VVGYQR
+            - generic [ref=f17e55]:
+              - generic:
+                - log
+                - generic:
+                  - generic:
+                    - generic: BODY STYLESUV
+                    - combobox "BODY STYLE" [disabled]
+            - generic [ref=f17e57]:
+              - generic:
+                - log
+                - generic:
+                  - generic:
+                    - generic: VARIANTEXOBOT First Edition
+                    - combobox "VARIANT" [disabled]
+            - generic [ref=f17e61]:
+              - log [ref=f17e63]
+              - generic [ref=f17e65]:
+                - generic [ref=f17e66]: EXTERIORSelect
+                - combobox "EXTERIOR" [ref=f17e67]
+            - generic [ref=f17e77]:
+              - log [ref=f17e79]
+              - generic [ref=f17e81]:
+                - generic [ref=f17e82]: INTERIORSelect
+                - combobox "INTERIOR" [ref=f17e83]
+            - button "PROCEED" [ref=f17e92] [cursor=pointer]
+          - generic [ref=f17e94]:
+            - generic [ref=f17e95]: SUMMARY
+            - generic [ref=f17e99]:
+              - generic [ref=f17e100]: Driveline
+              - generic [ref=f17e101]: Tri-Motor AWD
+            - generic [ref=f17e102]:
+              - generic [ref=f17e103]: Maximum Power
+              - generic [ref=f17e104]: 625kW / 850hp
+            - generic [ref=f17e105]:
+              - generic [ref=f17e106]: Acceleration (0-100km/h)
+              - generic [ref=f17e107]: 2.9 seconds
+            - generic [ref=f17e108]:
+              - generic [ref=f17e109]: Estimated NEDC Range
+              - generic [ref=f17e110]: 560 km
+        - complementary [ref=f17e111]:
+          - generic [ref=f17e113]:
+            - generic [ref=f17e114]:
+              - heading "RESERVATION" [level=2] [ref=f17e115]
+              - paragraph [ref=f17e116]:
+                - text: Already a customer?
+                - button "Please login →" [ref=f17e117] [cursor=pointer]
+            - generic [ref=f17e118]:
+              - button "VERIFY IDENTITY" [ref=f17e119] [cursor=pointer]
+              - img "Separator" [ref=f17e121]
+              - button "PAYMENT DETAILS" [ref=f17e122]
+            - generic [ref=f17e124]:
+              - generic [ref=f17e125]:
+                - heading "Personal Details" [level=3] [ref=f17e126]
+                - generic [ref=f17e127]: "*Required field"
+              - generic [ref=f17e128]:
+                - generic [ref=f17e129]:
+                  - generic [ref=f17e130]:
+                    - generic [ref=f17e131]:
+                      - text: First name
+                      - generic [ref=f17e132]: "*"
+                    - textbox "First name *" [ref=f17e133]
+                  - generic [ref=f17e134]:
+                    - generic [ref=f17e135]:
+                      - text: Last name
+                      - generic [ref=f17e136]: "*"
+                    - textbox "Last name *" [ref=f17e137]
+                - generic [ref=f17e138]:
+                  - generic [ref=f17e139]:
+                    - text: Email
+                    - generic [ref=f17e140]: "*"
+                  - textbox "Email *" [ref=f17e141]
+                - generic [ref=f17e142]:
+                  - generic [ref=f17e143]:
+                    - generic [ref=f17e144]: Gender
+                    - combobox "Gender" [ref=f17e145] [cursor=pointer]:
+                      - option "Select Gender" [disabled] [selected]
+                      - option "Male"
+                      - option "Female"
+                  - generic [ref=f17e146]:
+                    - generic [ref=f17e147]: Date of Birth
+                    - generic [ref=f17e148]:
+                      - textbox "Date of Birth" [ref=f17e149] [cursor=pointer]:
+                        - /placeholder: DD/MM/YYYY
+                      - textbox [ref=f17e150] [cursor=pointer]
+                - generic [ref=f17e151]:
+                  - generic [ref=f17e152]:
+                    - text: Mobile
+                    - generic [ref=f17e153]: "*"
+                  - generic [ref=f17e156] [cursor=pointer]:
+                    - generic [ref=f17e157]:
+                      - img "Saudi Arabia" [ref=f17e158]
+                      - generic [ref=f17e159]: SA
+                    - textbox "Mobile * Saudi Arabia SA" [ref=f17e161]:
+                      - /placeholder: 5XXXXXXXX
+                - generic [ref=f17e162]:
+                  - generic [ref=f17e163]:
+                    - generic [ref=f17e164] [cursor=pointer]:
+                      - checkbox "I agree to the Terms and Conditions and Privacy Policy *" [ref=f17e165]
+                      - generic [ref=f17e166]:
+                        - text: I agree to the Terms and Conditions and
+                        - link "Privacy Policy" [ref=f17e167]:
+                          - /url: https://ceermotors.com/privacy-policy
+                        - text: "*"
+                    - generic [ref=f17e168] [cursor=pointer]:
+                      - checkbox "I consent to receiving marketing communications from CEER Motors" [ref=f17e169]
+                      - generic [ref=f17e170]: I consent to receiving marketing communications from CEER Motors
+                  - button "Save & Continue" [ref=f17e171] [cursor=pointer]
+      - generic [ref=f17e177]:
+        - generic [ref=f17e179]:
+          - heading "Subscribe for exclusive updates and early access to what comes next." [level=3] [ref=f17e181]
+          - generic [ref=f17e182]:
+            - generic [ref=f17e183]:
+              - textbox "Your Email" [ref=f17e185]
+              - button "Subscribe" [ref=f17e186] [cursor=pointer]
+            - paragraph [ref=f17e188]: I agree to receive Newsletter and updates.
+        - generic [ref=f17e190]:
+          - generic [ref=f17e191]:
+            - heading "THE EXOBOT" [level=4] [ref=f17e192]
+            - list [ref=f17e193]:
+              - listitem [ref=f17e194]:
+                - link "EXOBOT Sedan" [ref=f17e195] [cursor=pointer]:
+                  - /url: https://ceermotors.com/exobot/sedan/
+              - listitem [ref=f17e196]:
+                - link "EXOBOT SUV" [ref=f17e197] [cursor=pointer]:
+                  - /url: https://ceermotors.com/exobot/suv/
+              - listitem [ref=f17e198]:
+                - link "EXOBOT First Edition" [ref=f17e199] [cursor=pointer]:
+                  - /url: https://ceermotors.com/exobot/first-edition/
+              - listitem [ref=f17e200]:
+                - link "Learn more about EXOBOT" [ref=f17e201] [cursor=pointer]:
+                  - /url: https://ceermotors.com/exobot/
+              - listitem [ref=f17e202]:
+                - link "Exobot Tour" [ref=f17e203] [cursor=pointer]:
+                  - /url: https://ceermotors.com/exobot/tour/
+              - listitem [ref=f17e204]:
+                - link "CEER Business" [ref=f17e205] [cursor=pointer]:
+                  - /url: https://ceermotors.com/business/en-sa
+          - generic [ref=f17e206]:
+            - heading "LEARN MORE" [level=4] [ref=f17e207]
+            - list [ref=f17e208]:
+              - listitem [ref=f17e209]:
+                - link "Why go electric?" [ref=f17e210] [cursor=pointer]:
+                  - /url: https://ceermotors.com/why-go-electric/
+              - listitem [ref=f17e211]:
+                - link "About Ceer" [ref=f17e212] [cursor=pointer]:
+                  - /url: https://ceermotors.com/our-company/
+              - listitem [ref=f17e213]:
+                - link "Our story" [ref=f17e214] [cursor=pointer]:
+                  - /url: https://ceermotors.com/our-story/
+              - listitem [ref=f17e215]:
+                - link "News & updates" [ref=f17e216] [cursor=pointer]:
+                  - /url: https://ceermotors.com/news/
+              - listitem [ref=f17e217]:
+                - link "FAQ" [ref=f17e218] [cursor=pointer]:
+                  - /url: https://ceermotors.com/contact-us/#faqs
+              - listitem [ref=f17e219]:
+                - link "Contact us" [ref=f17e220] [cursor=pointer]:
+                  - /url: https://ceermotors.com/contact-us/
+              - listitem [ref=f17e221]:
+                - link "Careers" [ref=f17e222] [cursor=pointer]:
+                  - /url: https://jobs.ceermotors.com/
+              - listitem [ref=f17e223]:
+                - link "Supplier Portal" [ref=f17e224] [cursor=pointer]:
+                  - /url: https://login-pcp.ceermotors.com/login.do
+          - generic [ref=f17e225]:
+            - heading "CONNECT WITH US:" [level=4] [ref=f17e226]
+            - generic [ref=f17e228]:
+              - paragraph [ref=f17e229]: Headquarters
+              - 'link "p: 8001000020" [ref=f17e230] [cursor=pointer]':
+                - /url: tel:8001000020
+              - 'link "e: support@ceermotors.com" [ref=f17e231] [cursor=pointer]':
+                - /url: mailto:support@ceermotors.com
+              - paragraph [ref=f17e232]: "a: Riyadh, Saudi Arabia"
+              - paragraph [ref=f17e233]: Media
+              - generic [ref=f17e234]: "e:"
+              - link "media@ceermotors.com" [ref=f17e235] [cursor=pointer]:
+                - /url: mailto:media@ceermotors.com
+          - generic [ref=f17e237]:
+            - heading "DOWNLOAD OUR COMPANION APP" [level=4] [ref=f17e238]
+            - generic [ref=f17e239]:
+              - link "Google Play" [ref=f17e240] [cursor=pointer]:
+                - /url: https://play.google.com/store/apps/details?id=com.ceermotors.companion
+                - img "Google Play" [ref=f17e241]
+              - link "App Store" [ref=f17e242] [cursor=pointer]:
+                - /url: https://apps.apple.com/us/app/ceer/id6758992381
+                - img "App Store" [ref=f17e243]
+          - generic [ref=f17e244]:
+            - heading "Follow us" [level=4] [ref=f17e245]
+            - list [ref=f17e246]:
+              - listitem [ref=f17e247]:
+                - link "facebook" [ref=f17e248] [cursor=pointer]:
+                  - /url: https://www.facebook.com/ceermotors/
+                  - img "facebook" [ref=f17e249]
+              - listitem [ref=f17e250]:
+                - link "instagram" [ref=f17e251] [cursor=pointer]:
+                  - /url: https://instagram.com/ceer?igshid=YmMyMTA2M2Y=
+                  - img "instagram" [ref=f17e252]
+              - listitem [ref=f17e253]:
+                - link "linkedin" [ref=f17e254] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/ceer-motors/
+                  - img "linkedin" [ref=f17e255]
+              - listitem [ref=f17e256]:
+                - link "x" [ref=f17e257] [cursor=pointer]:
+                  - /url: https://twitter.com/ceer
+                  - img "x" [ref=f17e258]
+              - listitem [ref=f17e259]:
+                - link "youtube" [ref=f17e260] [cursor=pointer]:
+                  - /url: https://www.youtube.com/@ceermotors
+                  - img "youtube" [ref=f17e261]
+        - generic [ref=f17e263]:
+          - generic [ref=f17e264]:
+            - img "Ceer" [ref=f17e265]
+            - generic [ref=f17e266]: © 2026 Ceer. All rights reserved.
+          - generic "Partners" [ref=f17e267]:
+            - img "PIF" [ref=f17e268]
+            - img "Foxconn" [ref=f17e269]
+          - navigation "Footer policies" [ref=f17e270]:
+            - link "Terms of Use" [ref=f17e271] [cursor=pointer]:
+              - /url: https://ceermotors.com/terms-of-use/
+            - link "Privacy Policy" [ref=f17e272] [cursor=pointer]:
+              - /url: https://ceermotors.com/privacy-policy/
+            - link "Cookie Policy" [ref=f17e273] [cursor=pointer]:
+              - /url: https://ceermotors.com/cookie-policy/
+  - contentinfo

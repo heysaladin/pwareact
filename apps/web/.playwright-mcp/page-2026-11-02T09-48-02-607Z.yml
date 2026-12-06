@@ -1,0 +1,145 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - img "Tamawal" [ref=e6]
+        - navigation [ref=e7]:
+          - link "Personal" [ref=e8] [cursor=pointer]:
+            - /url: "#"
+          - link "Business" [ref=e9] [cursor=pointer]:
+            - /url: "#"
+          - link "How it works" [ref=e10] [cursor=pointer]:
+            - /url: "#how-it-works"
+          - link "FAQ" [ref=e11] [cursor=pointer]:
+            - /url: "#faq"
+      - generic [ref=e12]:
+        - button "عربي" [ref=e13]
+        - link "Sign in" [ref=e14] [cursor=pointer]:
+          - /url: "#"
+        - link "Get Started" [ref=e15] [cursor=pointer]:
+          - /url: /tamweel-web/hub
+  - generic [ref=e16]:
+    - generic [ref=e18]:
+      - heading "Compare. Apply. Get Funded." [level=1] [ref=e20]: Compare. Apply.Get Funded.
+      - paragraph [ref=e21]: Tamawal connects you to 15+ Saudi banks in one place. Get real financing offers in minutes — no paperwork, no branch visits.
+      - generic [ref=e23]:
+        - img "QR Code" [ref=e24]
+        - generic [ref=e25]:
+          - paragraph [ref=e26]: Get the app
+          - paragraph [ref=e27]: Scan to download on iOS & Android
+    - img "Tamawal user with car and Riyadh skyline" [ref=e31]
+  - generic [ref=e33]:
+    - paragraph [ref=e34]: TRUSTED BY 15+ BANKS & FINANCE COMPANIES
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - img "quara" [ref=e38]
+        - img "alraedah" [ref=e39]
+        - img "nayifat" [ref=e40]
+        - img "osoul" [ref=e41]
+        - img "osoul" [ref=e42]
+        - img "alraedah" [ref=e43]
+        - img "osoul" [ref=e44]
+      - generic [ref=e45]:
+        - img "quara" [ref=e46]
+        - img "alraedah" [ref=e47]
+        - img "nayifat" [ref=e48]
+        - img "osoul" [ref=e49]
+        - img "osoul" [ref=e50]
+        - img "alraedah" [ref=e51]
+        - img "osoul" [ref=e52]
+  - paragraph [ref=e54]: Tamawal makes financing effortless. Built on trust, regulated by SAMA, and designed so you can compare real offers in minutes — wherever life takes you.
+  - generic [ref=e56]:
+    - img "Credit cards" [ref=e58]
+    - img "Property keys" [ref=e60]
+    - img "Tamawal user" [ref=e62]
+    - img "Car financing" [ref=e64]
+  - generic [ref=e66]:
+    - heading "Financing, compared. Decided in minutes." [level=2] [ref=e68]:
+      - text: Financing, compared.
+      - generic [ref=e69]: Decided in
+      - text: minutes.
+    - paragraph [ref=e70]: Four simple steps from comparing to cash in your account.
+  - generic [ref=e73]:
+    - generic:
+      - img "Licensed by SAMA"
+    - generic [ref=e76]:
+      - paragraph [ref=e77]: Download
+      - heading "Download the App" [level=3] [ref=e78]
+      - paragraph [ref=e79]: Get the full Tamawal experience on your phone. Available on iOS and Android.
+      - generic [ref=e80]:
+        - img "App Store" [ref=e81]
+        - img "Google Play" [ref=e82]
+    - generic [ref=e84]:
+      - paragraph [ref=e86]: Find the best loan for you
+      - generic [ref=e87]:
+        - generic [ref=e88]:
+          - paragraph [ref=e89]: Select Loan Type
+          - generic [ref=e90]:
+            - button "Personal Loan" [ref=e91]
+            - button "Real Estate" [ref=e92]
+            - button "Car Loan" [ref=e93]
+            - button "Card Finance" [ref=e94]
+        - generic [ref=e95]:
+          - generic [ref=e96]:
+            - paragraph [ref=e97]: Your Monthly Salary
+            - paragraph [ref=e98]: "*"
+          - generic [ref=e99]:
+            - img "SAR" [ref=e100]
+            - generic [ref=e101]: 7,000.00
+          - generic [ref=e102]:
+            - generic [ref=e103]:
+              - img "SAR" [ref=e104]
+              - text: 1 K
+            - slider [ref=e105]: "7000"
+            - generic [ref=e106]:
+              - img "SAR" [ref=e107]
+              - text: 100 K
+        - generic [ref=e108]:
+          - paragraph [ref=e109]: Do you have active loans?
+          - generic [ref=e110]:
+            - button "YES" [ref=e111]
+            - button "NO" [ref=e112]
+        - generic [ref=e113]:
+          - paragraph [ref=e114]: Select Loan Purpose
+          - button "Renovation & Home Improvements" [ref=e116] [cursor=pointer]
+      - button "Continue" [disabled] [ref=e121]
+  - generic [ref=e126]:
+    - heading "Questions you might ask" [level=2] [ref=e127]
+    - generic [ref=e128]:
+      - button "What is Tamawal and how does it work?" [ref=e130]
+      - button "Where can I use Tamawal?" [ref=e136]
+      - button "Can I apply for financing both online and via the app?" [ref=e142]
+      - button "How do I sign up for Tamawal?" [ref=e148]
+      - button "What financing products are available on Tamawal?" [ref=e154]
+      - button "Will checking my eligibility affect my credit score?" [ref=e160]
+      - button "How do I complete my financing application?" [ref=e166]
+      - button "What happens if my application is not approved?" [ref=e172]
+      - button "Is my personal information secure with Tamawal?" [ref=e178]
+  - contentinfo [ref=e183]:
+    - generic [ref=e184]:
+      - generic [ref=e185]:
+        - img "Tamawal" [ref=e186]
+        - paragraph [ref=e187]: Licensed financial aggregator regulated by the Saudi Central Bank (SAMA).
+      - generic [ref=e188]:
+        - generic [ref=e189]:
+          - paragraph [ref=e190]: PLATFORM
+          - link "Hub" [ref=e191] [cursor=pointer]:
+            - /url: "#"
+          - link "How it Works" [ref=e192] [cursor=pointer]:
+            - /url: "#"
+          - link "Download" [ref=e193] [cursor=pointer]:
+            - /url: "#"
+        - generic [ref=e194]:
+          - paragraph [ref=e195]: COMPANY
+          - link "About Us" [ref=e196] [cursor=pointer]:
+            - /url: "#"
+          - link "Brand" [ref=e197] [cursor=pointer]:
+            - /url: "#"
+          - link "Materials" [ref=e198] [cursor=pointer]:
+            - /url: "#"
+    - generic [ref=e199]:
+      - paragraph: Tamawal®
+    - generic [ref=e200]:
+      - paragraph [ref=e201]: © 2026 Tamawal. All rights reserved.
+      - paragraph [ref=e202]: Regulated by SAMA
+  - generic: Download the App

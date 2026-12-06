@@ -1,0 +1,193 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link [ref=e6] [cursor=pointer]:
+            - /url: /
+          - img "Tamawal" [ref=e9]
+        - navigation [ref=e10]:
+          - link "كيف يعمل" [ref=e280] [cursor=pointer]:
+            - /url: "#how-it-works"
+          - link "المميزات" [ref=e281] [cursor=pointer]:
+            - /url: "#features"
+          - link "تحميل" [ref=e282] [cursor=pointer]:
+            - /url: "#download"
+          - link "الأسئلة الشائعة" [ref=e283] [cursor=pointer]:
+            - /url: "#faq"
+        - generic [ref=e15]:
+          - button "EN" [active] [ref=e284]
+          - link "تسجيل الدخول" [ref=e285] [cursor=pointer]:
+            - /url: "#"
+          - link "ابدأ الآن" [ref=e286] [cursor=pointer]:
+            - /url: /tamweel-web/hub
+    - generic [ref=e19]:
+      - generic [ref=e21]:
+        - generic [ref=e22]: منصة التمويل الأولى في المملكة
+        - heading "قارن. قدّم. احصل على تمويلك." [level=1] [ref=e287]: قارن. قدّم.احصل على تمويلك.
+        - paragraph [ref=e25]: تامول يربطك بأكثر من 15 بنكاً سعودياً في مكان واحد. احصل على عروض تمويل حقيقية في دقائق — بدون أوراق ولا زيارة فروع.
+        - generic [ref=e26]:
+          - link "تحقق من أهليتي" [ref=e288] [cursor=pointer]:
+            - /url: /tamweel-web/hub
+          - link "حمّل التطبيق" [ref=e289] [cursor=pointer]:
+            - /url: "#download"
+        - generic [ref=e31]:
+          - generic [ref=e290]: مجاني تمامًا
+          - generic [ref=e293]: لا تأثير على التصنيف
+          - generic [ref=e296]: مرخص من ساما
+          - generic [ref=e299]: نتائج في 3 دقائق
+      - img "Tamawal App" [ref=e47]
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - paragraph [ref=e51]: كيف يعمل
+        - heading "بسيط. شفاف. سريع." [level=2] [ref=e302]
+      - generic [ref=e53]:
+        - button "تمويل سيارة" [ref=e303]
+        - button "قروض شخصية" [ref=e304]
+        - button "عقار" [ref=e305]
+        - button "بطاقات ائتمان" [ref=e306]
+        - button "قروض تجارية" [ref=e307]
+        - button "ضمان عقاري" [ref=e308]
+        - button "تمويل إيجاري" [ref=e309]
+        - button "تمويل صغير" [ref=e310]
+        - button "إعادة تمويل سيارة" [ref=e311]
+        - button "قروض طلابية" [ref=e312]
+      - generic [ref=e64]:
+        - generic [ref=e65]:
+          - generic [ref=e313]:
+            - generic [ref=e314]: ٠١
+            - heading "أخبرنا بما تحتاج" [level=3] [ref=e315]
+            - paragraph [ref=e316]: أجب على بعض الأسئلة السريعة حول احتياجاتك التمويلية. يستغرق أقل من دقيقتين.
+          - generic [ref=e318]:
+            - generic [ref=e319]: ٠٣
+            - heading "قارن العروض الحقيقية" [level=3] [ref=e320]
+            - paragraph [ref=e321]: اطلع على عروض حقيقية بمعدلات وشروط ومدفوعات شهرية حقيقية جنباً إلى جنب.
+        - generic [ref=e76]:
+          - generic [ref=e323]:
+            - generic [ref=e324]: ٠٢
+            - heading "نتحقق من أهليتك" [level=3] [ref=e325]
+            - paragraph [ref=e326]: يحلل تامول ملفك الشخصي مقابل معايير أكثر من 15 بنكاً — دون أي استعلام ائتماني.
+          - generic [ref=e328]:
+            - generic [ref=e329]: ٠٤
+            - heading "قدّم واحصل على التمويل" [level=3] [ref=e330]
+            - paragraph [ref=e331]: اختر أفضل عرض وتقدم مباشرةً. احصل على التمويل في غضون 24 ساعة.
+    - generic [ref=e87]:
+      - generic [ref=e90]:
+        - generic [ref=e91]:
+          - paragraph [ref=e92]: الخطوة الأولى
+          - heading "قدّم بأمان مع تامول" [level=2] [ref=e333]
+          - paragraph [ref=e94]: بياناتك محمية بتشفير على مستوى البنوك. تقدّم مرة واحدة وصل إلى جميع شركاء البنوك — بأمان وخصوصية.
+          - generic [ref=e95]:
+            - generic [ref=e334]: هوية موثّقة عبر نجم
+            - generic [ref=e338]: لا تشارك بياناتك دون موافقتك
+            - generic [ref=e342]: منصة مرخصة من ساما
+        - img "قدّم بأمان مع تامول" [ref=e346]
+      - generic [ref=e113]:
+        - img "قارن العروض" [ref=e347]
+        - generic [ref=e117]:
+          - paragraph [ref=e118]: الخطوة الثانية
+          - heading "قارن العروض" [level=2] [ref=e348]
+          - paragraph [ref=e120]: شاهد عروضاً حقيقية من بنوك متعددة جنباً إلى جنب — المعدلات والدفعات الشهرية والتكلفة الإجمالية في مكان واحد.
+          - generic [ref=e121]:
+            - generic [ref=e349]: أكثر من 15 بنكاً شريكاً
+            - generic [ref=e353]: معدلات حقيقية لا تقديرية
+            - generic [ref=e357]: رتّب حسب الدفعة الشهرية أو التكلفة الكلية
+      - generic [ref=e136]:
+        - generic [ref=e137]:
+          - paragraph [ref=e138]: الخطوة الثالثة
+          - heading "احصل على أموالك" [level=2] [ref=e361]
+          - paragraph [ref=e140]: اقبل العرض الذي اخترته، وقّع رقمياً، وتلقّ الأموال مباشرة في حسابك — في غضون 24 ساعة.
+          - generic [ref=e141]:
+            - generic [ref=e362]: توقيع رقمي 100%
+            - generic [ref=e366]: تحويل بنكي سريع
+            - generic [ref=e370]: تتبع الحالة بشكل فوري
+        - img "احصل على أموالك" [ref=e374]
+      - generic [ref=e159]:
+        - img "حسّن درجة ائتمانك" [ref=e375]
+        - generic [ref=e163]:
+          - paragraph [ref=e164]: مميزات إضافية
+          - heading "حسّن درجة ائتمانك" [level=2] [ref=e376]
+          - paragraph [ref=e166]: تابع درجة ائتمانك، احصل على نصائح مخصصة، وابنِ ملفاً مالياً أقوى — كل ذلك داخل تامول.
+          - generic [ref=e167]:
+            - generic [ref=e377]: تتبع مجاني لدرجة الائتمان
+            - generic [ref=e381]: نصائح مدعومة بالذكاء الاصطناعي
+            - generic [ref=e385]: افتح الباب لمعدلات أفضل مع الوقت
+    - generic [ref=e182]:
+      - generic [ref=e183]:
+        - generic [ref=e185]:
+          - paragraph [ref=e186]: تحميل
+          - heading "حمّل التطبيق" [level=3] [ref=e389]
+          - paragraph [ref=e188]: احصل على تجربة تامول الكاملة على هاتفك. متاح على iOS وAndroid.
+          - generic [ref=e189]:
+            - img "App Store" [ref=e190]
+            - img "Google Play" [ref=e191]
+        - img "Download app" [ref=e193]
+      - generic [ref=e194]:
+        - paragraph [ref=e195]: أدوات
+        - heading "آلة حساب القرض" [level=3] [ref=e390]
+        - paragraph [ref=e197]: قدّر دفعتك الشهرية قبل أن تتقدم.
+        - generic [ref=e198]:
+          - generic [ref=e199]:
+            - generic [ref=e200]: مبلغ القرض
+            - generic [ref=e201]:
+              - generic [ref=e202]: SAR
+              - spinbutton [ref=e203]: "50000"
+          - generic [ref=e204]:
+            - generic [ref=e205]: المدة
+            - generic [ref=e206]:
+              - button "1Y" [ref=e207]
+              - button "2Y" [ref=e208]
+              - button "3Y" [ref=e209]
+              - button "5Y" [ref=e210]
+          - generic [ref=e211]:
+            - generic [ref=e212]:
+              - paragraph [ref=e213]: الدفعة الشهرية التقديرية
+              - paragraph [ref=e214]: SAR 1,388
+            - link "قدّم الآن" [ref=e391] [cursor=pointer]:
+              - /url: /tamweel-web/hub
+    - generic [ref=e217]:
+      - generic [ref=e218]:
+        - paragraph [ref=e219]: الأسئلة الشائعة
+        - heading "الأسئلة الشائعة" [level=2] [ref=e392]
+      - generic [ref=e221]:
+        - button "هل تامول مجاني للاستخدام؟" [ref=e394]
+        - button "هل يؤثر التحقق من الأهلية على درجة الائتمان؟" [ref=e400]
+        - button "ما البنوك التي يتعاون معها تامول؟" [ref=e406]
+        - button "كم يستغرق الحصول على عرض؟" [ref=e412]
+        - button "هل بياناتي آمنة مع تامول؟" [ref=e418]
+    - contentinfo [ref=e252]:
+      - generic [ref=e253]:
+        - generic [ref=e254]:
+          - img "Tamawal" [ref=e255]
+          - paragraph [ref=e256]: مجمّع تمويل مرخص يخضع لرقابة البنك المركزي السعودي (ساما).
+        - generic [ref=e257]:
+          - generic [ref=e258]:
+            - paragraph [ref=e259]: المنصة
+            - list [ref=e260]:
+              - listitem [ref=e423]:
+                - link "المحور" [ref=e424] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e425]:
+                - link "كيف يعمل" [ref=e426] [cursor=pointer]:
+                  - /url: "#how-it-works"
+              - listitem [ref=e427]:
+                - link "تحميل" [ref=e428] [cursor=pointer]:
+                  - /url: "#download"
+          - generic [ref=e267]:
+            - paragraph [ref=e268]: الشركة
+            - list [ref=e269]:
+              - listitem [ref=e429]:
+                - link "من نحن" [ref=e430] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e431]:
+                - link "الهوية البصرية" [ref=e432] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e433]:
+                - link "المواد" [ref=e434] [cursor=pointer]:
+                  - /url: "#"
+      - generic:
+        - paragraph: tamawal
+      - generic [ref=e277]:
+        - paragraph [ref=e278]: © 2026 تامول. جميع الحقوق محفوظة.
+        - paragraph [ref=e279]: مرخص من ساما
+  - alert [ref=e435]

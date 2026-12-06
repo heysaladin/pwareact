@@ -1,16 +1,52 @@
+'use client';
 import Link from 'next/link';
+import { useState } from 'react';
+
+function CloseConfirmPopup({ onContinue, onClose }: { onContinue: () => void; onClose: () => void }) {
+  return (
+    <div style={{position:"fixed",inset:0,zIndex:300,display:"flex",alignItems:"center",justifyContent:"center",backgroundColor:"rgba(0,0,0,0.6)"}}>
+      <div data-n="Container" style={{width:640,backgroundColor:"#07141A",display:"flex",flexDirection:"column",gap:40,alignItems:"center",justifyContent:"center",padding:64,boxSizing:"border-box",position:"relative"}}>
+        <img alt="" src="/tamawal-ceer/svg/close-confirm-info.svg" style={{width:56,height:56,flexShrink:0,display:"block"}} />
+        <div style={{display:"flex",flexDirection:"column",gap:24,alignItems:"center",width:"100%"}}>
+          <p style={{margin:0,fontFamily:"var(--font-ceer-headline)",fontWeight:300,fontSize:32,lineHeight:"normal",color:"#DADADA",textTransform:"uppercase",whiteSpace:"nowrap"}}>WARNING</p>
+          <p style={{margin:0,fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:16,lineHeight:"24px",color:"rgba(189,189,189,0.6)",textAlign:"center",width:"100%"}}>Are you sure you want to exit and leave all the search configurations and results of this offer?</p>
+        </div>
+        <div style={{display:"flex",gap:20,alignItems:"center",justifyContent:"center",width:490}}>
+          <div onClick={onContinue} style={{cursor:"pointer",width:155,height:53,position:"relative",flexShrink:0}}>
+            <img alt="" src="/tamawal-ceer/png/close-confirm-btn-continue.png" style={{position:"absolute",inset:0,width:"100%",height:"100%",display:"block",maxWidth:"none",objectFit:"cover"}} />
+            <p style={{margin:0,position:"absolute",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"normal",color:"#1D2D33",textTransform:"uppercase",whiteSpace:"nowrap",left:"50%",top:"50%",transform:"translate(-50%,-50%)"}}>CONTINUE</p>
+          </div>
+          <div onClick={onClose} style={{cursor:"pointer",width:189,height:50,position:"relative",flexShrink:0}}>
+            <img alt="" src="/tamawal-ceer/png/close-confirm-btn-close.png" style={{position:"absolute",inset:0,width:"100%",height:"100%",display:"block",maxWidth:"none",objectFit:"cover"}} />
+            <p style={{margin:0,position:"absolute",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:10,lineHeight:"normal",color:"#DADADA",textTransform:"uppercase",whiteSpace:"nowrap",left:"50%",top:"50%",transform:"translate(-50%,-50%)"}}>CLOSE</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 // Generated from Figma node 261:71933 (D)
-export default function RiPreliminarySearch() {
+export default function RiPreliminarySearch({ onClose }: { onClose?: () => void }) {
+  const [showConfirm, setShowConfirm] = useState(false);
+
+  const handleCloseClick = () => {
+    if (onClose) setShowConfirm(true);
+  };
+
   return (
-    <div data-n="D" style={{width:1440,minHeight:960,position:"relative",backgroundColor:"#3E4551",display:"flex",gap:16,justifyContent:"flex-end",alignItems:"flex-start",boxSizing:"border-box"}}>
+    <>
+    <div data-n="D" className="ceer-fade-in" style={{width:"100%",minHeight:"100vh",position:"relative",backgroundColor:"rgba(0,0,0,0.4)",display:"flex",gap:16,justifyContent:"flex-end",alignItems:"flex-start",boxSizing:"border-box"}}>
       <div data-n="OVERLAY" style={{flexShrink:0,position:"relative",display:"flex",alignItems:"flex-start",boxSizing:"border-box"}}>
-        <Link href="/tamawal-ceer/register-interest/02-reservation-paid" style={{display:"contents"}}><img alt="" data-n="Header" src="/tamawal-ceer/svg/261-71935.svg" style={{width:65,height:65,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} /></Link>
-        <div data-n="Tamawal flow" style={{width:1080,flexShrink:0,position:"relative",backgroundColor:"#07141A",border:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",flexDirection:"column",alignItems:"flex-start"}}>
+        {onClose
+          ? <img alt="" data-n="Header" src="/tamawal-ceer/svg/261-71935.svg" onClick={handleCloseClick} style={{width:65,height:65,position:"fixed",top:0,right:1080,display:"block",maxWidth:"none",cursor:"pointer",zIndex:201}} />
+          : <Link href="/tamawal-ceer/register-interest/02-reservation-paid" style={{display:"contents"}}><img alt="" data-n="Header" src="/tamawal-ceer/svg/261-71935.svg" style={{width:65,height:65,flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} /></Link>
+        }
+        <div data-n="Tamawal flow" style={{width:1080,minHeight:"100vh",flexShrink:0,position:"relative",backgroundColor:"#07141A",border:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",flexDirection:"column",alignItems:"flex-start"}}>
           <div data-n="Header" style={{width:1078,marginLeft:1,flexShrink:0,position:"relative",borderBottom:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",gap:16,alignItems:"center",padding:"16px 20px 16px 20px"}}>
             <img alt="" data-n="Tamawal logo" src="/tamawal-ceer/svg/I261-71937-32-1875.svg" style={{flexShrink:0,position:"relative",display:"block",maxWidth:"none"}} />
           </div>
-          <div data-n="Body" style={{width:1078,marginLeft:1,flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:30,alignItems:"flex-start",padding:"40px 32px 40px 32px",boxSizing:"border-box"}}>
+          <div data-n="Body" style={{width:"100%",flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:30,alignItems:"flex-start",padding:"40px 32px 40px 32px",boxSizing:"border-box"}}>
             <div data-n="Titles bloc" style={{alignSelf:"stretch",flexShrink:0,position:"relative",display:"flex",flexDirection:"column",gap:8,alignItems:"flex-start",boxSizing:"border-box"}}>
               <p data-n="Headline" style={{margin:0,alignSelf:"stretch",flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-headline)",fontWeight:400,fontSize:32,lineHeight:"36px",color:"#DADADA",textTransform:"uppercase"}}>Explore your financing options</p>
               <p data-n="Lead" style={{margin:0,alignSelf:"stretch",flexShrink:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:14,lineHeight:"23px",color:"rgba(189,189,189,0.6)"}}>Provide a few details to get an indicative estimate tailored to you.</p>
@@ -257,7 +293,7 @@ export default function RiPreliminarySearch() {
               </div>
             </div>
           </div>
-          <div data-n="Footer" style={{width:1078,marginLeft:1,flexShrink:0,position:"relative",borderTop:"1px solid rgba(189,189,189,0.2)",boxSizing:"border-box",display:"flex",justifyContent:"space-between",alignItems:"center",padding:"24px 32px 24px 32px"}}>
+          <div data-n="Footer" style={{width:"100%",position:"sticky",bottom:0,borderTop:"1px solid rgba(189,189,189,0.2)",backgroundColor:"#07141A",boxSizing:"border-box",display:"flex",justifyContent:"space-between",alignItems:"center",padding:"24px 32px 24px 32px",zIndex:201}}>
             <p data-n="Disclaimer" style={{margin:0,flex:"1 0 0",minWidth:0,position:"relative",fontFamily:"var(--font-ceer-text)",fontWeight:400,fontSize:12,lineHeight:"16px",color:"rgba(189,189,189,0.6)"}}>Your information is encrypted and never shared without your consent.</p>
             <div data-n="Actions" style={{flexShrink:0,position:"relative",overflow:"hidden",display:"flex",gap:16,alignItems:"flex-start",boxSizing:"border-box"}}>
               <Link href="/tamawal-ceer/register-interest/04-indicative-offers" data-n="Primary" style={{textDecoration:"none",cursor:"pointer",width:253,height:52,flexShrink:0,position:"relative",display:"flex",gap:12,justifyContent:"center",alignItems:"center",padding:"12px 32px 12px 32px",boxSizing:"border-box"}}>
@@ -279,5 +315,12 @@ export default function RiPreliminarySearch() {
         </div>
       </div>
     </div>
+    {showConfirm && (
+      <CloseConfirmPopup
+        onContinue={() => setShowConfirm(false)}
+        onClose={() => { setShowConfirm(false); onClose?.(); }}
+      />
+    )}
+    </>
   );
 }
