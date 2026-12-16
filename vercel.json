@@ -1,6 +1,6 @@
 {
-  "installCommand": "npx --yes pnpm@11.1.1 install",
-  "buildCommand": "cd ../.. && npx --yes pnpm@11.1.1 turbo run build --filter=web",
+  "installCommand": "pnpm install",
+  "buildCommand": "cd ../.. && pnpm turbo run build --filter=web",
   "outputDirectory": ".next",
   "framework": "nextjs"
 }
