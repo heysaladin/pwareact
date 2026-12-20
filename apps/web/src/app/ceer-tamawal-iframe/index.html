@@ -58,6 +58,7 @@
 .dso[data-paid] .dso-cta{isolation:isolate;background:#1d2d33;color:#1d2d33}
 .dso[data-paid] .dso-cta::before{content:"";position:absolute;inset:1px;z-index:-1;background:#cfcfcf;clip-path:polygon(9.6px 0,100% 0,100% calc(100% - 9.6px),calc(100% - 9.6px) 100%,0 100%,0 9.6px)}
 .dso[data-paid] .dso-cta{position:relative}
+.dso[data-flow="components"] .dso-footer{display:none}
 .dso[data-paid] .dso-cta .dso-l{display:none}
 .dso[data-paid] .dso-cta .dso-d{display:block}
 .dso[data-paid][data-theme="dark"] .dso-cta{background:#dadada;color:#dadada}
@@ -106,6 +107,7 @@
   <div class="dtb-tabs">
     <button type="button" class="dtb-tab" data-flow="calculator" onclick="dtbOpenFlow('calculator')">Calculator</button>
     <button type="button" class="dtb-tab" data-flow="register" onclick="dtbOpenFlow('register')">Register Interest</button>
+    <button type="button" class="dtb-tab" data-flow="components" onclick="dtbOpenFlow('components')">Proposed Components</button>
   </div>
 </div>
 <button type="button" class="dtb-fab" aria-label="Open demo bar" onclick="dtbToggle(true)"><span class="dtb-mark"><svg width="62" height="18" viewBox="0 0 62 18" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -199,7 +201,7 @@ function dtbToggle(open) {
   document.getElementById('dtb').classList.toggle('is-closed', !open);
 }
 // Kit build lives in public/ceer-kit-tamawal (from ceer-kit-tamawal-CODE, vite.embed.config.ts).
-var DTB_SCREENS = { calculator: 'calculator-flow', register: 'register-flow' };
+var DTB_SCREENS = { calculator: 'calculator-flow', register: 'register-flow', components: 'proposed-components' };
 var DTB_SCHEMES = { light: 'light-1', dark: 'dark-1' };
 var dtbTheme = 'light';
 var dtbFlow = null;
@@ -225,6 +227,8 @@ function dtbOpenFlow(flow) {
   // CEER footer: Unpaid on Calculator, Paid on Register Interest (after payment).
   if (flow) {
     var paid = flow === 'register';
+    // Proposed Components is a component page, not a step of the purchase: no CEER footer.
+    document.getElementById('dso').setAttribute('data-flow', flow);
     // Background page: order summary (Calculator) or Purchase Flow · Financing options (Register Interest, 628:218765).
     document.body.classList.toggle('is-register', paid);
     document.getElementById('dso').toggleAttribute('data-paid', paid);
