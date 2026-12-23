@@ -70,6 +70,28 @@
 .dso[data-paid][data-theme="dark"] .dso-cta .dso-l{display:block}
 .dso[data-paid][data-theme="dark"] .dso-cta .dso-d{display:none}
 .dtb-tab.is-active{color:#dadada!important;box-shadow:inset 0 -2px 0 #ff8204}
+/* Ribbon menu: kit dropdown Panel, SimpleCheckbox and Button (primary / secondary), dark-1 tokens. */
+.dtb-ribbon{position:relative;display:flex;height:100%}
+.dtb-ribbon-panel{position:absolute;top:100%;right:0;z-index:1;display:flex;flex-direction:column;gap:20px;width:343px;max-width:calc(100vw - 32px);padding:20px;border:1px solid #bdbdbd33;background:#07141a;box-shadow:0 3px 7px rgba(0,0,0,0.1),0 12px 12px rgba(0,0,0,0.09),0 28px 17px rgba(0,0,0,0.05),0 49px 20px rgba(0,0,0,0.01);text-transform:none;letter-spacing:normal}
+.dtb-ribbon-panel[hidden]{display:none}
+.dtb-ribbon-list{display:flex;flex-direction:column;gap:12px}
+.dtb-check{position:relative;display:inline-flex;align-items:center;gap:15px;cursor:pointer;color:#dadada;font-family:CEER_Text,sans-serif;font-size:12px;line-height:16px}
+.dtb-check input{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);border:0}
+.dtb-check__box{position:relative;display:inline-block;flex:none;width:18px;height:18px;border:1px solid #dadada}
+.dtb-check input:checked+.dtb-check__box::after{content:"";position:absolute;left:5px;top:5px;width:6px;height:6px;background:#dadada}
+.dtb-check input:focus-visible+.dtb-check__box{outline:2px solid #ff8204;outline-offset:3px}
+.dtb-check__swatch{flex:none;width:18px;height:18px}
+.dtb-check__label{transition:opacity .2s ease}
+.dtb-check input:not(:checked)~.dtb-check__label{opacity:.6}
+.dtb-check:hover input:not(:checked)~.dtb-check__label{opacity:.85}
+.dtb-ribbon-actions{display:flex;gap:12px;padding-top:20px;border-top:1px solid #bdbdbd33}
+.dtb .dtb-btn{position:relative;isolation:isolate;flex:1;display:inline-flex;align-items:center;justify-content:center;height:52px;padding:12px 32px;color:var(--btn-ink);font-family:CEER_Headline,sans-serif;font-size:10px;line-height:13px;text-transform:uppercase;--c:10px;--bw:1px;transition:opacity .2s ease}
+.dtb-btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--btn-fill);clip-path:polygon(var(--c) 0,100% 0,100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,0 100%,0 var(--c))}
+.dtb-btn--primary{--btn-fill:#dadada;--btn-ink:#1d2d33}
+.dtb-btn--secondary{--btn-fill:#dadada;--btn-ink:#dadada}
+.dtb-btn--secondary::before{--i:calc(var(--c) - 0.59px);clip-path:polygon(evenodd,var(--c) 0,100% 0,100% calc(100% - var(--c)),calc(100% - var(--c)) 100%,0 100%,0 var(--c),var(--c) 0,calc(var(--bw) + var(--i)) var(--bw),var(--bw) calc(var(--bw) + var(--i)),var(--bw) calc(100% - var(--bw)),calc(100% - var(--bw) - var(--i)) calc(100% - var(--bw)),calc(100% - var(--bw)) calc(100% - var(--bw) - var(--i)),calc(100% - var(--bw)) var(--bw),calc(var(--bw) + var(--i)) var(--bw))}
+.dtb-btn:hover{opacity:.82}
+.dtb-btn:focus-visible{outline:2px solid #ff8204;outline-offset:3px}
 .dtb-fab{position:fixed;left:24px;bottom:24px;z-index:2003;width:34px;height:34px;padding:8px;border:none;border-radius:34px;background:#fff;box-shadow:0 4px 12px rgba(0,0,0,.35);cursor:pointer;align-items:flex-start;justify-content:flex-start}
 @media (max-width:767px){
 :root:has(#dtb:not(.is-closed)){--dtb-h:92px}
@@ -83,6 +105,9 @@
 .dtb-tabs{width:100%;height:44px}
 .dtb-tab{flex:1;padding:0 8px}
 .dtb-fab{left:16px}
+.dtb-ribbon{flex:1}
+.dtb-ribbon .dtb-tab{width:100%}
+.dtb-ribbon-panel{position:fixed;top:var(--dtb-h);right:16px}
 }
 </style>
 <div class="dtb" id="dtb">
@@ -112,6 +137,22 @@
     <button type="button" class="dtb-tab" data-flow="calculator" onclick="dtbOpenFlow('calculator')">Calculator</button>
     <button type="button" class="dtb-tab" data-flow="register" onclick="dtbOpenFlow('register')">Register Interest</button>
     <button type="button" class="dtb-tab" data-flow="components" onclick="dtbOpenFlow('components')">Proposed Components</button>
+    <div class="dtb-ribbon">
+      <button type="button" class="dtb-tab" id="dtbRibbonTab" aria-haspopup="dialog" aria-expanded="false" aria-controls="dtbRibbon" onclick="dtbRibbonToggle()">Ribbon</button>
+      <div class="dtb-ribbon-panel" id="dtbRibbon" role="dialog" aria-label="Ribbon" hidden>
+        <div class="dtb-ribbon-list">
+        <label class="dtb-check"><input type="checkbox" value="orange" checked><span class="dtb-check__box" aria-hidden="true"></span><span class="dtb-check__swatch" style="background:#ff8204" aria-hidden="true"></span><span class="dtb-check__label">Recommended</span></label>
+        <label class="dtb-check"><input type="checkbox" value="green"><span class="dtb-check__box" aria-hidden="true"></span><span class="dtb-check__swatch" style="background:#16a34a" aria-hidden="true"></span><span class="dtb-check__label">Pre-approved, you're eligible</span></label>
+        <label class="dtb-check"><input type="checkbox" value="yellow"><span class="dtb-check__box" aria-hidden="true"></span><span class="dtb-check__swatch" style="background:#ffdd33" aria-hidden="true"></span><span class="dtb-check__label">Ends in 3 days</span></label>
+        <label class="dtb-check"><input type="checkbox" value="blue"><span class="dtb-check__box" aria-hidden="true"></span><span class="dtb-check__swatch" style="background:#0063f5" aria-hidden="true"></span><span class="dtb-check__label">New, sponsored</span></label>
+        <label class="dtb-check"><input type="checkbox" value="red"><span class="dtb-check__box" aria-hidden="true"></span><span class="dtb-check__swatch" style="background:#d91c1c" aria-hidden="true"></span><span class="dtb-check__label">Not eligible</span></label>
+        </div>
+        <div class="dtb-ribbon-actions">
+          <button type="button" class="dtb-btn dtb-btn--secondary" onclick="dtbRibbonToggle(false)">Cancel</button>
+          <button type="button" class="dtb-btn dtb-btn--primary" onclick="dtbRibbonApply()">Apply</button>
+        </div>
+      </div>
+    </div>
   </div>
 </div>
 <button type="button" class="dtb-fab" aria-label="Open demo bar" onclick="dtbToggle(true)"><span class="dtb-mark"><svg width="62" height="18" viewBox="0 0 62 18" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -210,6 +251,31 @@ var DTB_SCHEMES = { light: 'light-1', dark: 'dark-1' };
 var dtbTheme = 'light';
 var dtbFlow = null;
 var dtbLoaded = null;
+// Ribbon menu: which offer-row ribbon colours the kit shows. Recommended (orange) only by default.
+var dtbRibbons = ['orange'];
+function dtbRibbonToggle(open) {
+  var panel = document.getElementById('dtbRibbon');
+  if (open === undefined) open = panel.hidden;
+  // Cancel / reopen: the checkboxes show the applied state again.
+  if (open) panel.querySelectorAll('input').forEach(function(el) { el.checked = dtbRibbons.indexOf(el.value) !== -1; });
+  panel.hidden = !open;
+  document.getElementById('dtbRibbonTab').setAttribute('aria-expanded', open ? 'true' : 'false');
+  document.getElementById('dtbRibbonTab').classList.toggle('is-active', open);
+}
+function dtbRibbonApply() {
+  dtbRibbons = [];
+  document.querySelectorAll('#dtbRibbon input:checked').forEach(function(el) { dtbRibbons.push(el.value); });
+  var frame = document.getElementById('dsoFrame');
+  if (frame.contentWindow) frame.contentWindow.postMessage({ type: 'ceer:ribbons', ribbons: dtbRibbons }, '*');
+  dtbRibbonToggle(false);
+}
+document.addEventListener('click', function(e) {
+  var menu = document.querySelector('#dtb .dtb-ribbon');
+  if (!document.getElementById('dtbRibbon').hidden && !menu.contains(e.target)) dtbRibbonToggle(false);
+});
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape' && !document.getElementById('dtbRibbon').hidden) dtbRibbonToggle(false);
+});
 function dtbSetTheme(theme) {
   dtbTheme = theme;
   document.querySelectorAll('#dtb .dtb-theme button').forEach(function(el) {
@@ -225,7 +291,7 @@ function dtbOpenFlow(flow) {
   var frame = document.getElementById('dsoFrame');
   if (flow && flow !== dtbLoaded) {
     dtbLoaded = flow;
-    frame.src = '/ceer-kit-tamawal/embed.html?screen=' + DTB_SCREENS[flow] + '&theme=' + DTB_SCHEMES[dtbTheme];
+    frame.src = '/ceer-kit-tamawal/embed.html?screen=' + DTB_SCREENS[flow] + '&theme=' + DTB_SCHEMES[dtbTheme] + '&ribbons=' + dtbRibbons.join(',');
   }
   dtbFlow = flow;
   // CEER footer: Unpaid on Calculator, Paid on Register Interest (after payment).
@@ -242,7 +308,7 @@ function dtbOpenFlow(flow) {
   }
   document.getElementById('dsoWrap').classList.toggle('dso-open', !!flow);
   document.getElementById('dso').setAttribute('aria-hidden', flow ? 'false' : 'true');
-  document.querySelectorAll('#dtb .dtb-tab').forEach(function(el) {
+  document.querySelectorAll('#dtb .dtb-tab[data-flow]').forEach(function(el) {
     el.classList.toggle('is-active', el.getAttribute('data-flow') === flow);
   });
 }
@@ -251,6 +317,7 @@ document.addEventListener('click', function(e) {
 });
 document.getElementById('dsoFrame').addEventListener('load', function() {
   this.contentWindow.postMessage({ type: 'ceer:theme', theme: DTB_SCHEMES[dtbTheme] }, '*');
+  this.contentWindow.postMessage({ type: 'ceer:ribbons', ribbons: dtbRibbons }, '*');
 });
 // "View my reservation" / "Back to CEER" in the iframe: close the slide-out, then reload the flow from its start.
 window.addEventListener('message', function(e) {
